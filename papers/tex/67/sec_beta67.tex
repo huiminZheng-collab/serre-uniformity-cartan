@@ -1,0 +1,292 @@
+\subsection{Mixed heights and the fixed divisors at level 67}
+\label{sec:beta67}
+
+Put $p=67$, $q=269$ and $g=160$. Write $Y_D$ for the sum of the
+inner CM points of discriminant $D$ over the ideal classes, and
+$O_D$ for the full sum of the outer points associated with the
+trace-zero action, counting both classes when the order has
+class number two. Let $T_m$ count all order $m$ subgroups.
+Set $B_q=(q+1)-T_q$, $G_D=[B_qY_D]$,
+$\kappa=q^{-1}\log_J$ and $v_D=\bar\kappa G_D$.
+
+\paragraph{The integral Hecke algebra.}
+Take $A=T_3$. Its characteristic polynomial $P$ on the
+differential lattice is squarefree modulo $q$. Therefore
+$\mathcal A=\mathbf Z_q[A]$ is finite \'etale. Each local factor
+of the lattice is torsion-free of rank one over the corresponding
+unramified discrete valuation ring, by the multiplicity-one
+characteristic polynomial. This holds also on the dual lattice.
+In particular the integral centralizer is $\mathcal A$, which
+therefore equals the integral Hecke algebra.
+
+Let $\lambda_i^{(b)}$ extract coefficient $i$ at the cusp with
+root $5^b$ over $\mathbf F_q$, and put $\lambda_i=\lambda_i^{(1)}$.
+The Tate formula for $67\nmid m$ gives
+\[
+  \lambda_i T_m
+      =\sum_{a\mid(i,m)} a\,\lambda_{im/a^2}^{(a^2/m)}.
+\]
+For $ae=m$ the $e$ translations retain only indices divisible
+by $e$, with pullback factor $a/e$ on the differential.
+The three matrices of rows $\lambda_i A^j$, $0\le j<160$,
+have ranks $160,159,159$ for $i=1,2,3$. Hence the first row
+functional alone determines each $T_m$ modulo $q$ in the power
+basis. We check all three functionals, using $33$ cusp expansions
+through coefficient $600$ for $m\le 200$, as well as the Hecke
+product identities whose index product is at most $200$.
+The $184$ nonsquares in this range prime to $67$ span modulo
+$q$, hence over $\mathbf Z_q$ by Nakayama's lemma.
+
+\paragraph{The mixed pairings, including the elliptic point.}
+Take discriminants
+\[
+         D\in\{-4,-23,-47,-55\}.
+\]
+These are pairwise coprime negative fundamental discriminants
+inert at $67$ and split at $269$. The class numbers are
+$1,3,5,4$. In particular
+$4q=26^2+4\cdot10^2=18^2+47\cdot4^2=14^2+55\cdot4^2$.
+The classes of discriminant $-23$ form a single cubic orbit
+at $q$. The full divisor $Y_D$ is Frobenius stable in each
+case. By the Eichler--Shimura relation, $B_qY_D$ has degree
+zero in every residue disc. For distinct types the reductions
+are disjoint even after isogenies, since they are ordinary with
+different endomorphism algebras. Thus the local $q$-term of a
+mixed pairing belongs to $q^2\mathbf Z_q$ by
+\cite[Proposition 2.6 and Corollary 2.7]{Jaswal121}.
+
+For a pair $D_1,D_2$ write $\Delta=D_1D_2$,
+$w_i=\#\mathcal O_{D_i}^{\times}$,
+$M_x=(\Delta n^2-x^2)/4$ and $f(v)=(v^{q-1}-1)/q\bmod q$
+for primes $v\ne q$. We apply \cite[Theorem 1.3(a),(b)]{Jaswal121}
+with level exponent one, since $67\equiv3\bmod4$. Use the
+ideal multiplicity $R(x)$, unique obstructing prime over $v$,
+and exponent $b(x)$ there. Let $H(n)$ be the sum for
+$0<x<n\sqrt\Delta$, $x\equiv n\Delta\bmod 2$, $67^2\mid M_x$,
+with this unique obstruction, of
+\[
+  \frac{w_1w_2}{4}\, f(v)R(x)
+          \begin{cases}
+            (b(x)+1)/2,&v\ne67,\\
+            (b(x)-1)/2,&v=67.
+          \end{cases}
+\]
+The signs of $x$ are combined. The factor $w_1w_2/4$ is $2$
+for a pair containing $-4$ and $1$ otherwise. For the even
+case write $\Delta=4d$, $x=2z$ and use
+$M_x=dn^2-z^2$, $\nu_x=z+n\sqrt d$ in the real quadratic
+field. The prime $2$ is ramified there, so the norm exponent
+is the full exponent at the unique prime over $2$.
+At $67$ the real quadratic field is split, and $67\nmid n\Delta$
+shows that at most one of the two primes divides $\nu_x$.
+Dividing $M_x$ by $67^2$ subtracts two from that one exponent.
+Obstructing exponent one gives horizontal length zero.
+
+\paragraph{The term without the divisibility restriction.}
+The extra $1/66$ in the function $g_1$ of
+\cite[Theorem 1.3(b)]{Jaswal121} must be taken over all
+obstructions at $67$, including those with $67^2\nmid M_x$.
+The term $x=0$ contributes neither to this sum nor to $H(n)$.
+Order the supersingular invariants, with $s^2=2$, by
+\[
+  53,\quad66,\quad45+30s,\quad63+32s,\quad63-32s,\quad45-30s .
+\]
+Let $E=\operatorname{diag}(2,1,1,1,1,1)$ and
+$u=E^{-1}\mathbf1$. Let $S_m$ count order $m$ subgroups
+between the supersingular curves, sources indexing columns.
+The component columns $c_D$ of $Y_D$, by reduction of the class
+polynomials, are
+\[
+ \begin{array}{c|rrrrrr}
+ -4 &1&0&0&0&0&0\\
+ -23&0&1&1&0&0&1\\
+ -47&0&1&1&1&1&1\\
+ -55&0&0&1&1&1&1
+ \end{array}
+\]
+By \cite[Lemma 12.2]{Jaswal121} with constant weight the
+weighted signed sum $(w_1w_2/8)\sum_x R(x)$ for obstructions
+at $67$ is half the number of degree $n$ isogenies between
+the respective reduced CM curves, summed over the classes.
+A kernel leading to the $i$th target admits $2E_{ii}$ choices
+of the isomorphism to that target. This gives
+$c_{D_1}^{t} E S_n c_{D_2}$. In particular the special-fibre
+automorphism weight and the characteristic-zero unit factors
+above have distinct origins.
+
+Set $d_D=((q+1)I-S_q)c_D$. Moving $B_q$ by duality in the
+pairings away from $q$, and using $T_q^2=T_{q^2}+q$, gives
+\[
+ q^{-1}h(G_{D_1},T_m G_{D_2})\equiv
+ H(m)-2H(mq)+H(mq^2)
+        +\frac{f(67)}{66}\,d_{D_1}^t E S_m d_{D_2}\pmod q .
+\]
+Here $f(67)=19$ and $-\log_q(v)/q\equiv f(v)\bmod q$.
+All projected values after division by $q$ are integral.
+A progression sieve and a direct integer factorization agree
+on $2250$ horizontal sums, namely $m,mq$ for every one of the
+$184$ indices and $mq^2$ for seven indices in all six pairs.
+
+As a check use the model of
+\cite[Theorem 3.4 and Figure 6]{EdixhovenParent2022}.
+The central component of multiplicity $33$ meets the
+multiplicity-one component at $53=1728\bmod67$ directly,
+five components of multiplicity $68$, and the ordinary chain
+of multiplicities $22,11$. Each of the five components also
+meets a tail of multiplicity $34$ and a surviving component
+of multiplicity one. Thus the central square is
+$-(1+5\cdot68+22)/33=-11$. For the total pullback of surviving
+component $j$ write $\alpha$ for the central coefficient.
+The ordinary chain coefficients are $2\alpha/3,\alpha/3$,
+and on branch $i>1$ the two contracted coefficients are
+$2(\alpha+\delta_{ij}),\alpha+\delta_{ij}$. Orthogonality to
+the central component gives $\alpha=6/E_{jj}$. The minimal
+intersection matrix is
+\[
+        I_{67}=12uu^t-66E^{-1}.
+\]
+A principal cofactor is $-113848416\equiv185\bmod269$,
+so the component group has order prime to $q$. Since
+$I_{67}E d_D/66=-d_D$, the same vertical term results by
+solving the intersection system. It is counted only once.
+The matrices $S_m$ satisfy $S_m^tE=E S_m$ by duality.
+We use the Brandt module correspondence with the prime-level
+cuspidal Hecke module and the degree character adjoined.
+Here $S_2$ has simple spectrum and is read off by
+modular-polynomial multiplicities. The resulting matrices of
+all primes up to $53$ also agree directly with the modular
+polynomials, and the all-subgroups Hecke recurrence supplies
+the composite indices.
+
+\paragraph{One cyclic logarithm suffices.}
+Index the four discriminants by their absolute values. Let
+$V_a$ have rows $\kappa(G_{-a})A^i$, $0\le i<g$, and write
+$M_{ab}$ for the matrix of the mixed pairings of
+$A^iG_{-a}$ and $A^jG_{-b}$, divided by $q$. We first use the
+rank bound and the integral logarithm lattice as in
+Proposition~\ref{prop:beta-large}, with $\det(1-T_q)=199\bmod q$. The matrix $V_4$ has rank
+$160$ modulo $q$, so its rows form an integral basis. Write
+$\beta$ for the matrix of the divided height in the $\kappa$
+coordinates, initially only over $\mathbf Q_q$.
+
+Self-adjointness gives a Hankel matrix $M_{ab}$.
+Recover the first $160$ moments in the power basis from the
+$184$ mixed values above, verify every remaining equation and
+extend to index $318$ by $P$. All six mixed matrices have rank
+$160$ modulo $q$. Their initial moments are
+\[
+\begin{array}{c|rrrrrr}
+ (a,b)&0&1&2&3&4&5\\\hline
+ (4,23)&149&135&241&44&251&219\\
+ (4,47)&205&40&249&68&162&100\\
+ (4,55)&25&205&266&172&225&95\\
+ (23,47)&247&106&204&256&126&144\\
+ (23,55)&263&69&159&200&153&177\\
+ (47,55)&230&138&23&65&75&113
+\end{array}
+\]
+For any two distinct $a,b\in\{23,47,55\}$ the identity
+$M_{ij}=V_i\beta V_j^t$ over $\mathbf Q_q$ implies
+\[
+       V_4\beta V_4^t=M_{4a}M_{ba}^{-1}M_{b4}.
+\]
+Indeed $M_{ba}$ is invertible, so every factor in its square
+matrix factorization is invertible over $\mathbf Q_q$.
+On the right the inverse is even integral, by the computed
+rank. This proves integrality and unimodularity of $\beta$
+without assuming that $V_a$ or $V_b$ is invertible over
+$\mathbf Z_q$. The three reconstructions agree in all
+$25600$ entries. The first six entries of the first row of
+$\beta$ modulo $q$ are $173,202,101,99,186,101$.
+Moreover $V_a=M_{a4}(V_4\beta V_4^t)^{-1}V_4$ predicts
+the complete auxiliary logarithms, providing an independent
+check against direct calculations. All $480$ predicted entries agree, and the six matrices recovered directly as $V_a^{-1} M_{ab} V_b^{-t}$ are identical.
+
+\paragraph{Fixed divisors, including the cyclic correspondence of index eight.}
+Let $C_n$ count cyclic subgroups. For $n=2,6,7$ this is $T_n$.
+Every noncyclic order-eight subgroup contains the full
+two-torsion, and hence is the inverse image of an order-two
+subgroup under multiplication by two. The scalar map acts
+trivially on Cartan structures. Thus
+\[
+        C_8=T_8-T_2=T_2^3-5T_2,\qquad \deg C_8=12 .
+\]
+Write $F_n$ for the pullback of $C_n$ by the diagonal.
+The fixed divisors and their degrees are
+\[
+\begin{array}{c|r|l|r}
+ n &\operatorname{Tr} C_n& F_n &\deg F_n\\\hline
+2&-14&Y_{-4}+O_{-8}&34\\
+6&-28&Y_{-24}+2Y_{-23}+2Y_{-15}+O_{-24}&80\\
+7&-28&2Y_{-24}+2Y_{-19}+O_{-28}+O_{-7}&72\\
+8&-25&2Y_{-23}+2Y_{-16}+O_{-32}&74
+\end{array}
+\]
+Here no divisor $a$ of $n$ has $a\equiv\pm n/a\bmod67$,
+so there is no fixed cusp, as in
+\cite[Remark 5.3.6]{HLLMP2026}.
+For trace $t$ with $t^2<4n$, enumerate
+$t^2-4n=f^2D$. In the integral basis $1,(D+\sqrt D)/2$
+the endomorphism is primitive precisely when
+$\gcd(f,(t-fD)/2)=1$. This is equivalent to a cyclic kernel
+by the elementary divisors of the endomorphism on the CM lattice.
+For $n=8$, as $|t|$ runs from $0$ to $5$ the primitive orders
+have discriminants
+\[
+          -32,\ -31,\ -28,\ -23,\ -16,\ -7 .
+\]
+At nonzero trace the endomorphism must lie in the Cartan.
+Only $-23$ and $-16$ in this list at nonzero trace are inert,
+and for each the two conjugate elements give distinct kernels.
+At trace zero the order $-32$ is split at $67$ and gives only
+the outer structures. The excluded order $-8$ at trace zero
+would give an element divisible by $2$.
+For all four indices the outer structures correspond to
+anticommutation with the trace-zero action. There are $33$ per
+split class and $34$ per inert class. At trace zero the inert
+case also gives the inner point. For curves with only scalar
+automorphisms each fixed branch has multiplicity one, since
+the ratio of conjugate eigenvalues is not one. At the inner
+point of discriminant $-4$ for $C_2$ the four elements of
+norm two are associates. The unique kernel contributes once:
+the ratio of eigenvalues is $\pm\sqrt{-1}$ and its square,
+the derivative on the coarse chart, is $-1$.
+The degrees agree with $2(\deg C_n-\operatorname{Tr}C_n)$.
+
+There are useful checks already on the CM divisors:
+\[
+ T_2Y_{-4}=Y_{-4}+2Y_{-16},\qquad
+ O_{-32}=(T_2-1)O_{-8},\qquad
+ O_{-28}=(T_2-2)O_{-7}.
+\]
+At $-4$ the two descending kernels are exchanged by the extra
+automorphism. At $-8$ and $-7$ there are respectively one and
+two horizontal kernels, permuting the outer structures.
+Every descending target has a unique ascending kernel.
+Scaling the trace-zero generator by two does not affect
+anticommutation on $67$-torsion.
+
+\paragraph{The two relevant specializations.}
+At $67$ the two rational components correspond to $53,66$.
+If the point and its centre are on the same component, the
+vertical correction for their difference is zero. The
+horizontal norm calculation applies by
+\cite[Proposition 5.3.9]{HLLMP2026} to all four indices, each
+less than $67^2/4$ and prime to $67$. The cyclic part at eight
+is an effective summand of $T_8$, so also has no diagonal
+component on the smooth open.
+
+Reducing the four centres at $269$ gives the invariants
+$114,204,5,142$ of Section~1. In particular the coarse
+parameter at the inner point over $114$ must account for the
+elliptic stabilizer of order two. There is a coincidence of
+$j$-invariants at $142$ for $-15$ and $-163$, but the complete
+points are distinct. Otherwise the two specialized elements
+$(1+\sqrt{-15})/2$ and $(1+\sqrt{-163})/2$ would belong to
+the same Cartan algebra on the $67$-torsion. Their commutator
+would factor through multiplication by $67$, hence have degree
+at least $67^2$ if nonzero. The degree norm gives the upper
+bound $4\cdot4\cdot41=656$, by the triangle inequality for
+the square root of degree. Vanishing would force the two
+different quadratic subfields of the quaternion algebra to
+commute, which is impossible.

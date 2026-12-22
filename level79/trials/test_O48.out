@@ -1,0 +1,93 @@
+axis setup -48 requested degree multiple 1
+axis torsion field -48 12
+axis Velu 2-2-3 chain -48 field 12
+chain selfmap traces [(0, 12)]
+axis candidate -48 M (55, 37, 14, 24) H (31, 74, 28, 48) H2 (31, 0, 0, 31) det 12 tr 0
+axis -48 degree 12 H (31, 74, 28, 48) marks 0 39
+-48 0.75 weights [(25, 208), (101, 209), (124, 188)] (56, 0)
+-48 26.95 torsion jets (3120, 318, 2) lambda^2 [1, 0]
+-48 28.48 contracted logs
+-48 29.98 contracted Cartier
+-48 30.53 all contractions
+3.61 cubic coefficients verified 1482 1252 266
+chart j [[138, 6]] expected [[138, 6]]
+3.81 j chart and denominator nonzero at 1
+First tangent [104  93 259 181] [  3 250 280 254]
+chart j [[138, 6]] expected [[138, 6]]
+3.84 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+3.88 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+3.91 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+3.94 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+3.97 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.02 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.05 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.08 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.09 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.12 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.16 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.19 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.22 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.25 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.28 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.3 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.33 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.36 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.39 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.42 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.45 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.47 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.5 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.53 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.56 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.59 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.62 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.66 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.69 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.72 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.75 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.78 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.81 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.84 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.88 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.91 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.94 j chart and denominator nonzero at 1
+chart j [[138, 6]] expected [[138, 6]]
+4.97 j chart and denominator nonzero at 1
+-48 35.55 Cartier PASS
+PASS 39 marked representatives, j values, Wronskian tangent and Cartier. Trace prefix [286, 30, 68, 65, 168, 260, 54, 261, 287, 122]

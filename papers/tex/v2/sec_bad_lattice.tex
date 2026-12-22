@@ -1,0 +1,114 @@
+\section{The level-\texorpdfstring{$41$}{41} logarithm, height, and bad fiber}\label{sec:bad_lattice}
+
+Write $X=\Xns(41)$, $J=\Jac(X)$, and $q=83$. Denote the usual Hecke operator by $T_n$, and the correspondence using only cyclic kernels by $C_n$. On the Jacobian,
+\[
+ C_n=\sum_{d^2\mid n}\mu(d)T_{n/d^2}.
+\]
+We use the Coleman--Gross height $h$ with cyclotomic logarithm $\log_q\colon\Q_q^\times\to q\Z_q$ ($\log_q(q)=0$) and the Hecke-stable splitting used in \cite{Jaswal121}. For any unit $r\in\Z_q^\times$, $\log_q(r)=\frac{1}{q-1}\log(1+q\fq_q(r))$ where $\fq_q(r):=(r^{q-1}-1)/q\in\Z_q$ is the Fermat quotient; since $q-1\equiv -1\pmod q$, one has $q^{-1}\log_q(r)\equiv -\fq_q(r)\pmod{q\Z_q}$. With the local height normalization $h_v=-i_v\log_q v$ at each finite prime $v\ne q$ (where $i_v$ is the regular-model intersection including vertical correction), the two minus signs cancel modulo~$q$: $q^{-1}h_v(D_1,D_2)\equiv +i_v(D_1,D_2)\fq_q(v)\pmod q$.
+
+\subsection{Rank and the integral logarithm}
+The $q$-independent rank calculation uses the Hecke-equivariant Chen isogeny \cite{Chen} and the Fricke-plus newspace of level $41^2$. Its eight orbits have dimensions $2,3,3,4,4,8,12,18$. A normalized constituent $f=\sum_n a_n e^{2\pi i n z}$ has sign $-1$ and
+\begin{equation}\label{eq:central-derivative}
+ L'(f,1)=2\sum_{n\ge1}\frac{a_n}{n}\,\Gamma(0,2\pi n/p),\qquad p=41.
+\end{equation}
+For this identity, split the completed Mellin integral at $1/p$, apply the Fricke transformation in the lower interval, and differentiate at $1$. With $a=2\pi/p$, the tail after $N$ terms has absolute value at most $4e^{-a(N+1)}/(a(N+1)(1-e^{-a}))$, by Deligne's coefficient bound $|a_n|\le n^{1/2}d(n)\le 2n$ and the integral defining $\Gamma(0,x)$. At $N=120$ this is less than $1.35\cdot10^{-8}$. Evaluating at all embeddings with exact coefficients and certified intervals gives $L'(f,1)>0.63$ throughout the newspace. Gross--Zagier and Kolyvagin--Logachev then give $\rk J(\Q)=54$ in the same dimension; see \cite{DograLeFourn} for the rank-one application to these newform factors.
+
+Put $L=H^0(X_{\Z_q},\Omega^1)$ and $A=\Z_q[T_3]$ acting on $L$. Exact Hecke characteristic polynomials give
+\[
+ \#J(\F_q)\equiv\det(1-T_q\mid L)\equiv78\pmod q,\qquad
+ \operatorname{charpol}(T_3\bmod q)\ \text{squarefree}.
+\]
+The first equality follows from Eichler--Shimura. The second test gives a finite \'etale rank-$54$ algebra $A$ and a free rank-one $A$-module $L$: on the special fiber each distinct irreducible factor of the characteristic polynomial contributes one copy of its residue field, and these generators lift. The same applies to $L^\vee$. Every Hecke operator centralizes $A$ and hence acts through $A$. The integral cohomology and component hypotheses used for the height computations of \cite[\S2]{Jaswal121} hold here. In particular the geometric component group at $41$ is $\Z/4\Z\oplus(\Z/40\Z)^2$ by \cite[Proposition 3.13]{EdixhovenParent2022}.
+
+\begin{proposition}\label{prop:saturated83}
+The map
+\[
+ \kappa=q^{-1}\log\colon J(\Q)\otimes\Z_q\longrightarrow L^\vee
+\]
+is an isomorphism. For either $D=-19$ or $D=-67$, the class $G_D=[(q+1-T_q)y_D]$ generates its source over $A$.
+\end{proposition}
+
+\begin{proof}
+The divisor defining $G_D$ reduces to a divisor of degree zero in each residue disc. Indeed $q$ is split in the corresponding CM field, the reduction is ordinary, and the canonical-lift $q$-isogeny branches all have the same target as the source in the special fiber. Here the rational Cartan point is fixed by both Frobenius maps on the special fiber. The proof of \cite[Lemma 5.2]{Jaswal121} applies to both points, since the prime-to-$q$ Cartan data extend across the ordinary deformations and $j$ is an integral parameter. If $A_s(\omega;y)$ are the coefficients in the normalized canonical coordinate of that lemma, it gives
+\[
+ \kappa(G_D)(\omega)\bmod q=c_{q,y}A_{q-2}(\omega;y),\qquad
+ c_{q,y}=a_q(E_y)^{-2}\in\F_q^\times .
+\]
+The normalization follows from the factor $(\Omega^{-2}b_1)^{q-1}$ in the lemma, where $\Omega^{q-1}$ is the Hasse invariant of the algebraic differential and $b_1$ is a unit. The two factors here are $12$ and $48$ for $D=-19,-67$ respectively.
+
+For clarity we give the construction of the space on which the jet test is made. For $R=\F_{41}[i]$ with $i^2=3$, use the weight-two forms
+\[
+ F_{a,\rho}=\sum_{x\in R^\times}
+  (\zeta^{aN(x)}+\zeta^{-aN(x)})e_x(e_{\rho x}+e_{\bar\rho x}),
+ \qquad \rho\in R^\times ,
+\]
+where $e_x$ is the weight-one Eisenstein series for the designated torsion point. Multiplication by $u\in R^\times$ sends $\zeta$ to $\zeta^{N(u)}$ and reindexes $x$. Conjugation exchanges the two summands in parentheses and in the last factor. Thus the resulting differentials descend, with at most simple poles at cusps. Their rank is $73=h^0(K_X+\mathrm{Cusps})$. The kernel of their cusp residues has dimension $54$, and the $T_3$ characteristic polynomial on it agrees coefficientwise with the classical newform calculation.
+
+The jet recursion is the one in \cite[Proposition 5.3]{Jaswal121}, initialized by the algebraic slope formula $e(P)=-41^{-1}\sum_{k=1}^{39}\mathrm{slope}(P,kP)$ on a short Weierstrass model and by $E_2^*=s_2 E_6/E_4$. The values of $s_2$ are $69,65$. They can be obtained from the slope and curvature of the first nontrivial CM branch of the corresponding classical modular polynomial. If $H_r$ is its first nonzero homogeneous term and $\epsilon$ the slope, its curvature is $-2H_{r+1}(1,\epsilon)/\partial_YH_r(1,\epsilon)$. The coefficient of degree $81$ of each jet, restricted to each irreducible $T_3$ factor, is nonzero. The scripts and tests for the restrictions are specified in Appendix~\ref{app:certificate}.
+
+Since $q\nmid\#J(\F_q)$, the logarithm divided by $q$ is integral on $J(\Q_q)$, by reducing to the kernel of reduction with a unit multiple. Also $J(\Q_q)$ has no $q$-torsion because this kernel is identified by the logarithm with a free lattice. The preceding nonvanishing makes $\kappa(AG_D)$ surjective modulo $q$, hence surjective by Nakayama. Equality of the ranks finishes the proof.
+\end{proof}
+
+\subsection{The height pairing modulo \texorpdfstring{$83$}{83}}
+\label{subsec:height83}
+Write $\beta$ for the bilinear form on $L^\vee$ defined by $q^{-1}h$ via $\kappa$. The mixed CM calculations below show it is integral. The two ordinary reductions used for $G_{-19}$ and $G_{-67}$ have different endomorphism fields, so their respective prime-to-$41q$ Hecke images have disjoint reduction supports. The divisors have degree zero in each reduction disc. The good local term at $q$ of their pairing belongs to $q^2\Z_q$ by \cite[Corollary 2.7]{Jaswal121}. Hence for $\bar\beta=\beta\bmod q$, Hecke self-adjointness gives
+\begin{align}
+ \bar\beta(\alpha\kappa G_{-19},\eta\kappa G_{-67})&=\mathcal H(\alpha\eta),\label{eq:height-pairing83}\\
+ \mathcal H(T_m)&\equiv-\sum_{v\ne q}i_v(B_qy_{-19},T_mB_qy_{-67})
+                    \frac{\log_q v}{q}\pmod q,\qquad B_q=q+1-T_q.\notag
+\end{align}
+The notation in the first line is for the reductions of the indicated vectors. A basis of the algebra modulo $q$ is found by testing the coordinate columns of $T_m$ in the exact newform fields. At $q=83$ the $54$ selected, nonsquare degrees $m$ coprime to $41q$ are at most $62$. The same vectors lift to an integral basis by Proposition~\ref{prop:saturated83}.
+
+We give the local intersection input to \eqref{eq:height-pairing83}. For $v\ne q,41$ we apply \cite[Theorem 1.3(a)]{Jaswal121} with fundamental discriminants $D_1=-19,D_2=-67$. Write $m_x=(D_1D_2n^2-x^2)/4$ for the norm in that formula. The terms use the theorem's unit factor and weights $R(x)(b(x)+1)/2$, supported on the congruence $41^2\mid m_x$. At $41$, on the smooth moduli model of \cite{LSV2026}, the horizontal term uses weights $R(x)(b(x)-1)/2$. To see the change, lift a prime-to-$41$ kernel uniquely. Gross's canonical-lift endomorphism criterion~\cite{GrossCanonical} for the reduction over $W/41^r$ has image $\mathcal O_{1,41}+41^{r-1}R_0$, where $R_0$ is the local endomorphism ring and $W$ the unramified coefficient ring. Matching the two Cartan embeddings on $E[41]$ requires the CM generator to agree with one in $\mathcal O_{1,41}$ modulo $41R_0$. An endomorphism killing $E[41]$ factors through the fppf quotient $[41]$. Thus the additional matching condition is $\mathcal O_{1,41}+41^rR_0$, equivalent to one more step of the unlevelled lift. The unlevelled length in \cite[Lemma 12.4]{Jaswal121} is $(b(x)+1)/2$. The smooth-model length formula \cite[Lemma 3.11]{LSV2026} therefore subtracts one from that length, counting only positive lengths. Both CM orders at $41$ are maximal unramified quadratic orders, including after the prime-to-$41$ Hecke action.
+
+The horizontal projection formula for the two $B_q$ actions reduces the calculation to the three degrees $m,mq,mq^2$ with coefficients $1,-2,1$ modulo $q$: indeed, $T_q^2-T_{q^2}=q\,\mathrm{id}$ holds as correspondences on $\Xns(p)$ itself ($\gcd(q,p)=1$) because the unique non-cyclic subgroup $E[q]\subset E[q^2]$ acts as scalar multiplication $[q]\in Z(\Cns(p))$ on $E[p]$, fixing every coarse point of $\Xns(p)$, whence $B_q^2=((q+1)\mathrm{id}-T_q)^2\equiv \mathrm{id}-2T_q+T_{q^2}\pmod q$. The vertical term at $41$ uses the matrix $I$ of \eqref{eq:I41} below. Let $S_n$ be the matrix of $T_n$ on components, computed by modular polynomials and Hecke recursion. For $k=1,2$ put $d_k=((q+1)\operatorname{Id}-S_q)e_{j(y_{D_k})\bmod41}$. Solve $Iv_1=-d_1$. The vertical term is $v_1^{\mathsf t}S_m d_2$. The matrix commutation $S_n I=I S_n^{\mathsf t}$ and the column sums are checked in the certificate. All denominators are units at $q$. This verifies integrality of $\beta$ on the two Hecke generators and their translates and supplies the linear functional in \eqref{eq:height-pairing83}. As sample values, $\mathcal H(T_2,T_3,T_5,T_6)=(48,51,18,67)$; sixteen extra Hecke degrees give the same values by evaluating the resulting functional and by direct intersections.
+
+\subsection{Fixed divisors and the vertical correction at \texorpdfstring{$41$}{41}}
+\label{subsec:41models}
+Index the minimal-model components by $(0,3,28,32)$, the respective supersingular $j$-values. For $n=2,3,6,8,10$ the traces and fixed-divisor multidegrees used below are as follows. The multidegree refers to the intersections of the closure of the generic fixed divisor with the four components.
+\begin{center}
+\begin{tabular}{@{}rrrl@{}}
+\toprule
+$n$&$\deg C_n$&$\Tr(C_n\mid L)$&$\md(\Fix C_n)$\\
+\midrule
+$2$&$3$&$-8$&$(2,6,8,6)$\\
+$3$&$4$&$-12$&$(4,10,8,10)$\\
+$6$&$12$&$-12$&$(4,14,14,16)$\\
+$8$&$12$&$-10$&$(4,12,14,14)$\\
+$10$&$18$&$-6$&$(4,14,14,16)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+A noncuspidal fixed branch is a primitive norm-$n$ element $\alpha$ in a CM order with trace $t$ and $D f^2=t^2-4n$, modulo changes of the target isomorphism by units. Primitivity is $\gcd(a,b)=1$ for $\alpha=a+b\omega_D$, since a noncyclic kernel contains full prime torsion for some prime. If the mod-$41$ action is in the Cartan then it determines that Cartan and requires an inert order. In the outer coset the trace is zero. In this case a trace-zero generator of the fixed Cartan, with square a given nonsquare, must anticommute with $\alpha$. For a split $\alpha$ it has two off-diagonal entries with prescribed product, giving $40/2$ choices up to sign. For a nonsplit $\alpha$ it is multiplication by an element of prescribed norm followed by conjugation, giving $42/2$ choices. At $D=-3$, the outer orbit is divided by $3$ under the additional geometric automorphisms, giving seven choices. Every such generic branch has multiplicity one: its tangent on the elliptic deformation is $\bar\alpha/\alpha$ or its inverse and the exponent arising from the coarse quotient is the order of the stabilizer modulo signs. If the resulting tangent were $1$, multiplying by an elliptic unit would make $\alpha$ a rational scalar and $n$ a square. The resulting fixed degree equals, in every row, the independently computed $2\deg C_n-2\Tr(C_n\mid L)$, the diagonal intersection from the cohomological trace formula. This leaves no cusp contribution.
+
+In the regular model of \cite[Figure 7]{EdixhovenParent2022}, the Igusa component $A_0$ has multiplicity $20$, and at supersingular $s$ a component $D_s$ joins $A_0,E_s,F_s$. The three multiplicities are $(14,7,1)$ at $s=0$ and $(42,21,1)$ otherwise. Only the $F_s$ remain on the minimal model. For the pullback of $F_j$, the coefficients $a_j,x_{s,j},y_{s,j}$ at $A_0,D_s,E_s$ satisfy
+\[
+ y_{s,j}=x_{s,j}/2,\quad x_{0,j}=2(a_j+\delta_{0j})/3,\quad
+ x_{s,j}=2(a_j+\delta_{sj})\ (s\ne0),\quad -7a_j+\sum_s x_{s,j}=0 .
+\]
+These equations give $(a_j)_j=(2,6,6,6)$. They follow by intersecting with the contracted components and using that the divisor of $41$ has zero intersection with every component. In particular $F_s^2$ before contraction is $-14$ or $-42$ according as $s=0$ or $s\ne0$. Intersecting with $F_s$ after the total pullback yields
+\begin{equation}\label{eq:I41}
+ I=\begin{pmatrix}
+ -12&4&4&4\\4&-28&12&12\\4&12&-28&12\\4&12&12&-28
+ \end{pmatrix}.
+\end{equation}
+
+The inert central CM points are unramified sections of $F_s$ at their supersingular reductions. The split outer points reduce at the ordinary locus of $A_0$; their total horizontal degree there is $20,40,40$ for $n=2,8,10$ respectively. An orbit of degree $e$ there intersects $A_0$ with length $e/20$. The inert outer points specialize on $E_s$ by \cite[Propositions 5.2.1 and 5.2.5]{HLLMP2026}. The nonsplit inertia torus acts transitively on the $21$ outer choices with stabilizer of order two modulo scalars, or on seven coarse choices at $D=-3$. Their degrees match the multiplicities of $E_s$ in the rows used here, yielding intersection length one for each orbit. The two $C_3$ orbits specialize to $E_0,E_3$, and the two $C_6$ orbits to $E_{28},E_{32}$. Combining these lengths with $a_j,y_{s,j}$ and the Hilbert-class-polynomial reductions of the central points gives the table.
+
+\subsection{Horizontal cancellation at the bad prime}
+On the noncuspidal smooth open of the minimal model, add a cyclic kernel of degree $n$ prime to $41$. The moduli description of \cite[Proposition 2.20]{LSV2026} gives a regular coarse model for these data and the two finite flat projections $\pi_1,\pi_2$. Finiteness follows by first adding a fine level prime to $41n$, adding the finite \'etale kernel there, and taking invariants of the finite algebra over the target. Flatness follows from regularity of source and target of the same dimension. The second projection uses the dual kernel. A rational section meets this open: on the regular model all branches of multiplicity greater than one and their nodes with $F_s$ have intersection with the total fiber greater than one. The surviving smooth points have supersingular $j$ and are noncuspidal.
+
+The special fiber on this open has no diagonal component for the degrees used here. At equal source and target supersingular $j$, identify the two elliptic curves. An endomorphism $\alpha$ of norm $n$ with $a=\operatorname{Lie}(\alpha)$ acts on the affine Cartan parameter with linear coefficient $a/a^{41}$, by the conjugation formula of \cite[\S2]{LSV2026}. If the coarse map agreed identically with the identity, its two lifts would differ by a fixed geometric automorphism, since there are finitely many and the affine parameter line is irreducible. Compose $\alpha$ with that automorphism's inverse. The multiplier would then be $1$, making $\Trd(\alpha)^2-4n\equiv0\pmod{41}$. This negative discriminant has absolute value at most $4n<41$ in the rows under consideration. For the corresponding general diagonal argument see \cite[Proposition 5.3.9]{HLLMP2026}.
+
+In the completion at the reduction of a section $y$, let $u$ be a relative parameter. In the summands with the same second reduction, the inverse diagonal has equation $\pi_2^*u-\pi_1^*u$. Its norm along $\pi_1$ cuts out the closure of $\Fix C_n$ because the inverse diagonal has no special-fiber component. Formation of this norm commutes with evaluation at $y$. Its value then has valuation $i_h(y,C_n(y))$, so $i_h(y,\Fix C_n)=i_h(y,C_n(y))$. Symmetry gives $i_h(y,C_n(z))=i_h(z,C_n(y))$. Therefore the entire horizontal part of
+\[
+ i_{41}\bigl(z-y,\Fix Z-Z(y)-Z(z)\bigr)
+\]
+cancels for each of the signed correspondences $Z$ we use. All the pairwise intersections have disjoint generic supports in the application: when $z\ne y$ lies in the mod-$q$ residue disc of $y$ and $\bar y\notin C_n(\bar y)$ for each constituent $C_n$ of $Z$, every point in $\supp(\Fix Z-Z(y)-Z(z))$ reduces modulo~$q$ outside the residue disc of $\bar y$, whereas $y$ and $z$ reduce to $\bar y$. At good primes $v\ne q$ the same cancellation is the diagonal calculation of \cite[Lemma 3.1]{Jaswal121}.
+
+If $y$ and $z$ reduce to components $i$ and $j$ at $41$, respectively, write $Iv=e_i-e_j$. The surviving local intersection is
+\begin{equation}\label{eq:vertical41}
+ w_Z=v^{\mathsf t}\bigl(\md(\Fix Z)-B_Z(e_i+e_j)\bigr).
+\end{equation}
+Here $B_Z$ counts cyclic kernels from the component indexing its column to the component indexing its row. For finite flat maps on the smooth open, these counts give the generic ranks over the components and thus the fiber lengths at special coarse points as well. The formula is independent of a constant added to $v$ because $\Tr Z=0$ gives total degree zero. It gives the full local height contribution $-w_Z\log_q 41$.

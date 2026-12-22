@@ -1,0 +1,5 @@
+# Preserve the original bytes of computational inputs and their checksums.
+* -text
+*.zip binary
+*.pdf binary
+*.bin binary

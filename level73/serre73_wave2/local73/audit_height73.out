@@ -1,0 +1,5 @@
+43 31 independent horizontal comparisons 426 direct beta checks 211 nonzero vertical 153
+43 83 independent horizontal comparisons 426 direct beta checks 211 nonzero vertical 210
+31 83 independent horizontal comparisons 426 direct beta checks 211 nonzero vertical 153
+unique obstruction statistics Counter({'other': 161419, '2': 19585, 'ram': 1721, '73': 1356})
+PASS

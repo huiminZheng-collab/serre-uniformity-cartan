@@ -1,0 +1,63 @@
+\section{Evaluation and computational certificates}\label{app:certificate}
+
+\subsection{Artin--Schreier pencils for reduced differentials of the third kind}
+Let $D$ be a degree-zero rational divisor on $X=\Xns(p)$ ($p\in\{41,43\}$) and write $\bar D$ for its reduction on the good special fiber over $\F_q$ ($q=83$ for $p=41$, $q=173$ for $p=43$). Put $N=\#J(\F_q)$, which is coprime to~$q$ at both levels. Over the special fiber there is a rational function $f$ with $\operatorname{div}f=N\bar D$, and $N^{-1}df/f$ is the unique Cartier-fixed logarithmic differential with residue divisor $\bar D$ (since $1-C$ is invertible on $H^0(X_{\F_q},\Omega^1)$). Lifting $f$ with divisor supported above $\bar D$ as in \cite[Lemma 2.8 and Proposition 2.6]{Jaswal121} shows that $N^{-1}df/f$ equals the reduction of $\omega_D$ on every residue disc disjoint from $\supp(\bar D)$.
+
+We evaluate $\nu=\bar\omega_D$ at the target point $P=\bar y_D$ without constructing $f$. In a uniformizer $u$ at $P$, we construct $g\in\F_q(X)$ with principal part $1/u+h_P^q-h_P$ at $P$, principal parts of the form $h_R^q-h_R$ at all its other poles, and regular on $\supp(\bar D)$. Cartier invariance $\operatorname{res}(h_R^q\nu)=\operatorname{res}(h_R\nu)^q$ and the residue theorem yield
+\[
+ (\nu/du)(P)=-\sum_R \operatorname{ord}_R(\bar D)
+                  \operatorname{Tr}_{k(R)/\F_q} g(R).
+\]
+Put $M=K_X+\mathrm{Cusps}$ and choose a basepoint-free pencil $s,t\in H^0(M)$ with $s(P)=0$, $t(P)\ne0$, and neither vanishing on $\supp(\bar D)$, testing basepoint-freeness via surjectivity of $sH^0(2M)+tH^0(2M)\to H^0(3M)$ on $q$-expansions across all $d_p$ cusps. The coordinate $u=s/t$ makes $R=\mathcal O(X\setminus\{t=0\})$ free over $\F_q[u]$ of rank $\deg M$:
+\begin{itemize}[leftmargin=2em]
+\item At level $p=41$ ($g=54$, $20$ cusps, $q=83$): $\deg M=126$, $h^0(M)=73$, and the graded $\F_{83}[u]$-basis has degrees $0$ ($\times 1$), $1$ ($\times 71$), and $2$ ($\times 54$).
+\item At level $p=43$ ($g=60$, $21$ cusps, $q=173$): $\deg M=139$, $h^0(M)=80$ (cusp truncation bound $24$), and the graded $\F_{173}[u]$-basis has degrees $0$ ($\times 1$), $1$ ($\times 78$), and $2$ ($\times 60$, indices \texttt{79:139}), with $3M$-multiplication table dimension $1\cdot 4+78\cdot 3+60\cdot 2=358$.
+\end{itemize}
+Reducedness of the $u=0$ fiber is certified via a multiplication matrix with squarefree characteristic polynomial, yielding the target idempotent $e_P$. Solving for $w\in R/uR$ so that
+\[
+ G\equiv w^q-u^{q-1}w+u^{q-1}e_P\pmod{u^q}
+\]
+lies in $t^{-q}H^0(qM)$ imposes the vanishing of the $u^{q-1}$-coefficients on the $g$ basis elements of degree~$2$ ($u^{82}$ on $54$ elements at $p=41$; $u^{172}$ on $60$ elements at $p=43$), producing a full-rank $g\times\deg M$ linear system in every run. Any solution gives $g=G/u^q$, and $(\nu/du)(P)$ is rescaled by $(du/dj)(P)$ (including the unramified $u_{\mathrm{def}}^2$ normalization at $y_{-4}$ for $p=43$ and $A^3$ normalization at $y_{-3}$ for $p=41$). In the fast matrix recursion for $w^q\bmod u^q$, each IEEE-754 \texttt{float64} step accumulates at most $4\cdot\deg M$ products of integers in $[0,q-1]$, bounded by $4\cdot 126\cdot 82^2=3{,}388{,}896$ at level~$41$ and by $4\cdot 139\cdot 172^2=16{,}451{,}488$ at level~$43$; since both bounds lie strictly below $2^{53}=9{,}007{,}199{,}254{,}740{,}992$, every \texttt{float64} reduction modulo~$q$ is exact integer arithmetic. At least two independent pencil seeds (three seeds on $D=-16,-11,-4$ at level~$43$, plus an independent $y_{-4}$-free linearity check $Z_1-2Z_3$ at $D=-67$) certify every $\nu_Z$.
+
+\subsection{Fixed divisors and global \texorpdfstring{$q$}{q}-adic logarithms}
+Write $H_D$ for the Heegner divisor of discriminant $D$ ($y_D=H_D$ when $h(D)=1$) and $O_D$ for the outer trace-zero fixed divisor. At level $p=41$, the fixed divisors of $C_2,C_3,C_6,C_8,C_{10}$ are
+\begin{align*}
+ \Fix C_2 &= 2y_{-7}+O_{-8}, &
+ \Fix C_3 &= 2y_{-11}+y_{-12}+y_{-3}+O_{-12}+O_{-3},\\
+ \Fix C_6 &= 2H_{-15}+H_{-24}+O_{-24}, &
+ \Fix C_8 &= (T_2-1)\Fix C_2,\\
+ \Fix C_{10} &= 2H_{-15}+2H_{-24}+O_{-40}. & &
+\end{align*}
+At level $p=43$, the fixed divisors of $C_2,C_3,C_5,C_7,C_8$ are those in Table~\ref{tab:bad43}:
+\[
+ \Fix C_2=y_{-4}+O_{-8},\quad
+ \Fix C_3=2y_{-11}+O_{-12}+O_{-3},\quad
+ \Fix C_5=2y_{-4}+2y_{-11}+2y_{-16}+O_{-20},
+\]
+\[
+ \Fix C_7=2H_{-24}+O_{-7}+O_{-28},\qquad
+ \Fix C_8=2y_{-16}+2H_{-23}+2H_{-31}+(T_2-1)O_{-8}.
+\]
+Hecke translates $C_n(y_D)$ are decomposed via cyclic isogeny kernels and transported Cartan structures (for example, at level~$43$, $C_3(y_{-4})=2H_{-36}$, $C_7(y_{-4})=2H_{-196}$, and $C_8(y_{-4})=2H_{-64}+2H_{-256}$, reflecting division by $[i]\in\Aut(E_0)/\{\pm 1\}\subset C_{y_{-4}}$).
+
+To compute $\overline{\kappa[D_Z]}$, we evaluate $\overline{\kappa[B_q D_Z]}$ by small Coleman integrals and apply $(I-\bar T_q)^{-1}$. Expanding the classical modular polynomial around a matched Frobenius source $j'_0$ and target parameter $s=j-j_0$,
+\[
+ \Phi_q(j'_0,j_0+s)=s^{q+1}+\sum_{m=1}^{q+1}a_m s^{q+1-m},
+\]
+the coefficients $a_m$ lie in $q\Z_q$ (or its unramified quadratic extension), and Newton's identity gives $-\frac{1}{m}\sum_\ell s_\ell^m \equiv a_m\pmod{q^2}$ for $1\le m\le q+1$ (since $n-v_q(n)\ge 2$ for $n\ge 2$). Thus $\overline{\kappa[B_q D]}$ is obtained by contracting the weights $a_m/q\bmod q$ against $[s^{m-1}](\omega/dj)$ computed via Hensel lifting of the $p$-torsion polynomial $\psi_p$, with the $m=q$ jet coefficient independently verified by the Cartier relation $C(\omega)=\bar T_q\omega$ on every lift. At $p=41$, $G_{-3}$ is recovered consistently from $T_2 y_{-3}=3y_{-12}$ and $(T_3-1)y_{-3}=3y_{-27}$ (both operators invertible mod~$83$); at $p=43$, $G_{-4}$ and $G_{O_{-3}}$ are recovered from the rank-$60$ joint systems of Subsection~\ref{subsec:y4_joint}.
+
+\subsection{Ancillary files and reproducible replay}
+{\sloppy
+The ancillary directory \path{anc/} packages all finite-field tables, exact modular-symbol transcripts, source programs, and JSON output certificates for both levels. Running
+\[
+ \texttt{python -B -X utf8 anc/ancillary-replay.py}
+\]
+verifies all SHA-256 digests in \path{anc/manifest.json}, restores local transcript extensions, and executes the complete verification suite for both levels in a few seconds:
+\begin{itemize}[leftmargin=2em]
+\item \emph{Global Kummer descents and denominator bounds:} \path{level41_agent/sieve41.py}, \path{round5/tate_cusps41.py}, \path{level43_agent/sieve43.py}, \path{level43_agent/audit_cm43.py} (the $q=947$ CM/cusp audit), and \path{level43_agent/density43.py} (replaying the exact Chebotarev density $12\,347\,408\,011/43^{14}$ and the $15{,}807$-prime scan up to $10^7$ for Proposition~\ref{prop:denom43}). Passing \path{--full-enumeration} recomputes the complete finite-field tables at $q=83,739$ and $q=173,431$ from scratch.
+\item \emph{Mordell--Weil rank certificates:} \path{formal_immersion_calc/hec41.gp} and \path{certify_hec41.py} ($224$-bit Arb ball verification of all $54$ central derivatives at level~$41$), together with \path{level43_audit/hec43.gp}, \path{certify_hec43.py} ($128$- and $224$-bit Arb verification of all $60$ central derivatives at level~$43$), and \path{level43_audit/heegner43.gp}.
+\item \emph{Level-$41$ $83$-adic heights, bad fiber, and eight-disc closure:} \path{round2/valuation/} (\path{two_separators41.gp}, \path{cm_jets41.py}, \path{hecke_span41.gp}, \path{cm_height41.py}), \path{round3/bad41/} (\path{norms_and_traces.gp}, \path{component_matrices.gp}), \path{round4/pencil83.py}, \path{round4/height/cm_log83.py}, \path{round5/height/cm_targets83.py}, and the master verifier \path{round5/classify41.py} (\texttt{ALL\_EIGHT\_CLOSED}).
+\item \emph{Level-$43$ $173$-adic heights, five-row bad fiber, and four-disc closure:} \path{level43_agent/bad_vertical43.gp}, \path{level43_y67_and_59/verify_bad_potential.gp}, \path{level43_y67_and_59/gen_level43_y67_inputs.gp}, \path{level43_y67_and_59/close_y67_level43.py}, and \path{level43_complete_and_wave2/close_all_level43.py}. During default replay, \path{level43_complete_and_wave2/classify43.py} joins the complete $(173,431)$ finite-field Kummer tables directly to the four CM labels of Table~\ref{tab:labels43}, loads \path{level43_173_certificate.json}, solves the $p=43$ vertical potential equations exactly over $\Q$, verifies all $16$ holdout Hecke relations ($70\le m\le 87$) and reconstructs the $60\times 60$ pairing $\bar\beta_{43}$ from $G_{-23},G_{-31},T_3,\mathcal{H}_{-23,-31}$ (checking symmetry, rank $60/60$, and $\mathcal{H}_{-23,-67}$ control agreement), solves the rank-$60$ joint Hecke recoveries of $G_{-4}$ and $G_{O_{-3}}$, and verifies all eleven seed packets (including the $Z_1-2Z_3$ linearity packet at $D=-67$) and the four determinants $116,103,11,166\bmod 173$ (\texttt{ALL\_FOUR\_DISCS\_CLOSED}). Passing \path{--full-level43-regeneration} invokes \path{close_all_level43.py} (using portable \path{shutil.which("gp")} discovery) to regenerate all $173$-adic logarithms, heights, $\F_{173^{24}}$ isogeny checks, and rank-$60$ pencils end-to-end.
+\end{itemize}
+All computations use PARI/GP~2.15.5, Python~3.12, and \texttt{python-flint}~0.9; see the file \path{anc/ancillary-README.log} for complete command documentation.
+}

@@ -1,0 +1,184 @@
+\documentclass[11pt,reqno]{amsart}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage[expansion=false]{microtype}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=green!50!black,urlcolor=blue!60!black]{hyperref}
+\hypersetup{pdftitle={Rational points on the non-split Cartan modular curve of level 67},pdfsubject={Arithmetic of modular curves}}
+
+\setlength{\textwidth}{6.1in}
+\setlength{\oddsidemargin}{0.2in}
+\setlength{\evensidemargin}{0.2in}
+\setlength{\topmargin}{-0.1in}
+\setlength{\textheight}{8.6in}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{assumption}[theorem]{Hypothesis}
+
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Q}{\mathbf{Q}}
+\newcommand{\Z}{\mathbf{Z}}
+\newcommand{\F}{\mathbf{F}}
+\newcommand{\C}{\mathbf{C}}
+\newcommand{\R}{\mathbf{R}}
+\newcommand{\Pp}{\mathbf{P}}
+\newcommand{\OO}{\mathcal{O}}
+\newcommand{\TT}{\mathbb{T}}
+\newcommand{\Xns}{X_{\mathrm{ns}}^+}
+\newcommand{\Cns}{C_{\mathrm{ns}}^+}
+\newcommand{\GL}{\mathrm{GL}}
+\newcommand{\PGL}{\mathrm{PGL}}
+\newcommand{\SL}{\mathrm{SL}}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Jac}{\operatorname{Jac}}
+\newcommand{\Lie}{\operatorname{Lie}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Spf}{\operatorname{Spf}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Trd}{\operatorname{Trd}}
+\newcommand{\Nm}{\operatorname{Nm}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\Fix}{\operatorname{Fix}}
+\newcommand{\md}{\operatorname{md}}
+\newcommand{\fq}{\operatorname{fq}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\Cl}{\mathrm{Cl}}
+\newcommand{\Frob}{\mathrm{Frob}}
+\newcommand{\Ha}{\mathrm{Ha}}
+
+\title[The non-split Cartan curve at level 67]{Rational points on the non-split Cartan modular curve of level 67}
+\author{}
+\date{15 December 2026}
+\begin{document}
+\begin{abstract}
+We determine the rational points of the non-split Cartan
+normalizer curve of level $67$ by a computer-assisted calculation.
+There are four, all CM. We start with a modular-unit localization
+at $67$ and $269$. At the latter prime the Jacobian has a
+saturated logarithm of rank $160$. Mixed intersections for four
+ordinary CM types determine the height matrix from a single
+cyclic logarithm. We compute the local differentials by transporting
+a simple pole with three cyclic correspondences per disc. The
+calculation distinguishes two supersingular points with the same
+underlying invariant and includes the elliptic disc over $1728$.
+\end{abstract}
+\maketitle
+\begin{center}\small Computer-assisted working note for independent review\\
+Companion to the separation note and the four-level manuscript\end{center}
+
+\section{The four residue discs}
+Put $p=67$, $q=269$, $X=\Xns(p)$, and $J=\Jac(X)$. We use the
+smooth projective curve attached to the normalizer of the
+non-split Cartan. Let $y_D$ be the point whose Cartan is the
+CM algebra on $E[p]$ for a class-number-one order of
+discriminant $D$ inert at $p$. This algebra is Galois stable.
+\begin{theorem}\label{main}
+The full list of rational points is
+\[
+  X(\Q)=\{y_{-4},y_{-16},y_{-19},y_{-163}\}.
+\]
+\end{theorem}
+\begin{corollary}
+Every elliptic curve without complex multiplication over $\Q$
+has surjective mod-$67$ Galois representation.
+\end{corollary}
+\begin{proof}
+A proper image for this prime would be contained in a conjugate
+of the non-split Cartan normalizer by \cite[Theorem 2.3]{Lemos}.
+It would give a point excluded by Theorem~\ref{main}.
+\end{proof}
+
+The proof uses the quadratic Chabauty method of
+\cite{HLLMP2026,Jaswal121}, the coordinates of \cite{Four} and
+the Hecke trace calculation of \cite{Level61}.
+We recall precisely the input from the companion note
+\cite[Theorem 1.3 and the arithmetic localization section]{Separation}.
+For every $z\in X(\Q)$ we have a row of the following table,
+where the reduction at $q$ is the \emph{complete point}
+$\bar y_D$. The row number refers to the enumeration including cusps.
+\[
+\begin{array}{r|r|r|r|c|c}
+D& j(y_D)&j\bmod q&\text{row}&(s,x)&(\rho_2,\rho_4)\\\hline
+-4&1728&114&31&(53,0)&(15,42)\\
+-16&287496&204&305&(66,2)&(46,20)\\
+-19&-884736&5&244&(66,60)&(6,62)\\
+-163&-262537412640768000&142&221&(66,4)&(63,64)
+\end{array}
+\]
+Here $s$ labels the smooth component at $p$ and
+$x=(j-66)/p\bmod p$ over $66$, whereas
+$x=(j-1728)/(1728p^2)\bmod p$ over $53$. In particular
+$z$ and $y_D$ meet the same component. The elliptic parameter
+is obtained by descent of the even product in a rigidifying
+coordinate. It applies also when $v_p(j-1728)$ is odd and
+at least three.
+
+For convenience the entire final intersection can be repeated
+as follows. For each of the $557$ reductions at $q$ read
+$(\rho_2,\rho_4)$ from the two division-polynomial unit values,
+dividing their raw symbols by $27,20$ in $\F_p$. The vanishing
+of the local coefficient in character eight forces the
+bad-place parameter to be in $\{0,3\}$ over $53$ or
+$\{2,4,7,56,60\}$ over $66$. The comparison is
+$(\rho_2,\rho_4)=(52G_2,16G_4)$ with
+\[
+\begin{array}{c|ll}
+ s&G_2&G_4\\\hline
+ 53&39x+66&47x^2+39x+11\\
+ 66&50x^3+x^2+25x+3&12x^5+63x^4+29x^3+51x^2+36x+61 .
+\end{array}
+\]
+The two equalities leave $68$ and then four pairs with
+multiplicity. All four are realized by the displayed rational
+CM points. Alternatively the unit columns $2,4,18$
+at the two good primes $269,1609$ give successive pair counts
+$12823,192,4$, again with the same reductions at $269$.
+We need only the first comparison. It remains to rule out a
+second rational point in each disc, at every depth.
+
+\section{The rank and the integral logarithm}
+\input{rank67}
+
+We use row coordinates on the dual of the lattice $L$ of
+regular differentials, with Hecke action on the right.
+For a divisor $Y$ defined over $\Q$ put $B_q=(q+1)-T_q$,
+$G(Y)=[B_qY]$ and $v(Y)=\bar\kappa G(Y)$, where
+$\kappa=q^{-1}\log_J$. For an inert CM order, $Y_D$ is
+the full inner divisor, summed over ideal classes.
+\begin{proposition}\label{prop:beta-large}
+The map $\kappa$ identifies $J(\Q)\otimes\Z_q$ with $L^\vee$.
+For the integral Hecke-stable splitting of
+\cite[Lemmas 2.1 and 2.2]{Jaswal121} the cyclotomic height
+$h(U,V)=q\beta(\kappa U,\kappa V)$ has integral, unimodular
+matrix $\beta$.
+\end{proposition}
+\begin{proof}
+We have $\det T_q=211\bmod q$, so Cartier is invertible.
+Since $\#J(\F_q)\equiv\det(I-T_q)=199\bmod q$, the formal
+logarithm on $J(\Q_q)$ takes values in $q L^\vee$ and there
+is no rational $q$-torsion. The $T_3$ orbit of
+$v(Y_{-4})$ spans modulo $q$ by the local calculation below.
+Nakayama's lemma and the upper rank bound prove the first
+assertion. For the second apply the mixed matrix reconstruction
+in the next subsection. Its only input concerning the
+logarithm lattice is the first assertion.
+\end{proof}
+
+\input{sec_beta67}

@@ -1,0 +1,5 @@
+317 through j 0 80 0.27
+317 through j 100 209 5.45
+317 through j 200 336 9.94
+317 through j 300 382 13.23
+317 PASS psi5 391 rows 7038 values [(0, 165), (1, 147), (41, 5)] 14.02

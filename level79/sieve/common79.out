@@ -1,0 +1,15 @@
+D, j, trace [(-4, 143, -22), (-8, 75, 0), (-11, 200, 27), (-16, 294, -22), (-19, 11, 0), (-67, 84, -14), (-163, 75, 0)]
+-4 primitive norms [2, 5, 10, 13]
+-8 primitive norms [2, 3, 6, 9, 11]
+-11 primitive norms [3, 5, 9, 11, 15]
+-16 primitive norms [4, 5, 8, 13]
+-19 primitive norms [5, 7, 11]
+-67 primitive norms []
+common cyclic loop-free degrees [12, 14, 16]
+PASS norm test
+ell 7 q 65537 Fricke+ 273 rank 228
+mod 65537 traces [65514, 65470, 65477] rank with I 4
+ell 7 q 317 Fricke+ 273 rank 228
+mod 317 traces [294, 250, 257] rank with I 4
+cyclic traces [-23, -67, -60] fixed degrees [94, 182, 168]
+PASS conditional on rank79 Hecke input, purity and projection

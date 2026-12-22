@@ -1,0 +1,26 @@
+roots [15, 17, 21, 64, 69] parameters 395 relative channels (2, 4, 6, 8, 10, 12)
+317 reference (31, 63, 8, 49, 51, 53) (17, 21, 18, 51, 76, 53)
+317 paired rows, weights through 4 52
+317 paired rows, weights through 6 8
+317 paired rows, weights through 8 7
+317 small scale-free channel sets [[2, 4, 8], [2, 4, 10], [2, 6, 12], [2, 8, 10], [2, 8, 12]]
+317 through 2 count 75249
+317 through 4 count 900
+317 through 6 count 18
+317 through 8 count 7
+317 through 10 count 7
+317 through 12 count 7
+317 [(46, '11', (64, 18), 1), (75, '294', (15, 5), 16), (105, '75', (21, 22), 39), (162, '84', (64, 28), 1), (202, '143', (69, 0), 29), (216, '200', (17, 59), 34), (227, '75', (17, 78), 34)]
+1423 reference (70, 41, 72, 44, 1, 30) (17, 21, 18, 51, 76, 53)
+1423 paired rows, weights through 4 52
+1423 paired rows, weights through 6 8
+1423 paired rows, weights through 8 7
+1423 small scale-free channel sets [[2, 4, 8], [2, 4, 10], [2, 6, 12], [2, 8, 10], [2, 8, 12]]
+1423 through 2 count 211573
+1423 through 4 count 2572
+1423 through 6 count 40
+1423 through 8 count 9
+1423 through 10 count 7
+1423 through 12 count 7
+1423 [(194, '370', (64, 18), 1), (428, '1386', (17, 78), 34), (477, '305', (69, 0), 29), (533, '50', (15, 5), 16), (690, '885', (21, 22), 39), (974, '1193', (64, 28), 1), (1068, '1384', (17, 59), 34)]
+PASS relative formal-group sieve

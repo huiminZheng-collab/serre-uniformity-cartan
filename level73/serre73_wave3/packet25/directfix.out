@@ -1,0 +1,11 @@
+4.28 power span 648 648
+7.77 power span 1068 1068
+8.06 geometric supports 195 closed 100
+9.38 cubic Wronskian 1261 1068 1068
+13.97 simultaneous direct numerator system 1685 1296 1296
+26.88 Cartier from alternative cusps 227 193 193
+27.99 reclear F20 alone 1261 648 648
+28.39 F 20 1005 coefficients match
+28.58 F 20 values {'-7': 144, '-11': 214, '-28': 96, '-43': 243, '-163': 58}
+28.58 F 2 879 coefficients match
+28.74 F 2 values {'-11': 200, '-28': 254, '-43': 68, '-163': 241}

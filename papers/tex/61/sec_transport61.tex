@@ -1,0 +1,70 @@
+\subsection{Transport of the scaling by isogenies}
+\label{sec:transport61}
+The scales in Section~\ref{sec:calibrated61} can also be obtained
+from a single reference point. We state the rule more generally.
+
+\begin{proposition}\label{prop:transport61}
+Let $p\ge5$ be prime and let $E,E'$ be short Weierstrass models
+over $\mathbf F_{p^2}$ with $p^2$-power Frobenius equal to $[-p]$.
+Use odd parameters $T,T'$ over $\F_{p^2}$ with leading terms $-x/y$, and
+the same $\pi$, primitive $p$th root of unity and nonsquare for
+both leading-coordinate labellings. Write $d_E,d_{E'}$ for the
+norm scalings, defined modulo sign. For a separable isogeny
+$\phi:E\to E'$ of degree $n$ prime to $p$, write
+$T'\circ\phi=uT+O(T^2)$. Then
+\[
+       \frac{d_{E'}}{d_E}=\frac{n}{u^{p+1}}
+       \qquad\text{in }\mathbf F_p^\times/\{\pm1\}.
+\]
+\end{proposition}
+
+\begin{proof}
+For either special curve choose any lift of the two coefficients
+over the unramified quadratic ring. Since $[p](T)=-T^{p^2}$ in
+the special fibre, the argument of Lemma~\ref{lem:constant-scale61}
+applies with two variables for the changes in coefficients
+divided by $p$. Thus the pairing of two fixed leading labels
+is independent of these lifts. In the leading coordinates the
+multiplication Cartan is intrinsic, and fixing the Weil pairing
+specifies its norm form up to sign.
+
+The isogeny is defined over $\mathbf F_{p^2}$, by commuting
+$[-p]$ past it and cancelling the surjective Frobenius on the
+source. Lift its kernel on a chosen lift of $E$ by finite
+\'etaleness. The quotient is a lift of $E'$ after choosing a
+short Weierstrass equation reducing to the prescribed one.
+The map on leading labels is $\alpha\mapsto u\alpha$. It
+intertwines the two multiplication Cartans. In adapted bases
+of the same Weil pairing its determinant is $n\bmod p$ by
+compatibility of the pairing with the dual isogeny. A linear
+map intertwining the two Cartans multiplies the norm by its
+determinant up to sign, since it is a multiplication possibly
+followed by conjugation. Thus
+$d_{E'}(u\alpha)^{p+1}=\pm n d_E\alpha^{p+1}$ as claimed.
+\end{proof}
+
+For $p=61$ take $i^2=2$ in $\mathbf F_{61^2}$.
+Use the models of Lemma~\ref{lem:badlabel61} at $s=50,41,9$.
+The following two normalized V\'elu maps and changes of variable
+suffice. Here $r$ is the common $x$-coordinate of the nonzero
+kernel points, $(a',b')$ the quotient coefficients before
+rescaling, and $x\mapsto x/k$ the change to the target model.
+Thus $u^2=k$.
+\[
+\begin{array}{c|r|c|c|c|r|r}
+s\to t & n&r &(a',b')&k&k^{31}&n/k^{31}\\ \hline
+50\to41&2&4&(24,33)&44&17&36\\
+41\to9&3&1+4i&(30+4i,10+29i)&16+41i&35&21
+\end{array}
+\]
+In fact for source coefficients $a,b$ put
+$v=(n-1)(3r^2+a)$ and $w=0$ for $n=2$,
+$w=4(r^3+ar+b)$ for $n=3$. The normalized map on $x$ is
+$x+v/(x-r)+w/(x-r)^2$. Its target has coefficients
+$a-5v,b-7(rv+w)$. The code \path{codex61_global/transport61.py}
+checks both rational function identities and target changes.
+Starting at $c_{50}=1$, this yields $c_{41}=36\equiv-25$ and
+$c_9=36\cdot21\equiv24\bmod61$. Thus knowledge of the single
+reference point of discriminant $-11$ suffices for the same
+three-column localization, without using the other CM points
+to calibrate any scale.

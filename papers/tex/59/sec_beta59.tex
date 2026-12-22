@@ -1,0 +1,197 @@
+\subsection{Hecke coordinates and mixed heights at level 59}
+\label{sec:beta59}
+Here $p=59$, $q=709$, $g=121$. Use the notation
+$B_q=(q+1)-T_q$, $G_D=[B_qY_D]$, $v_D=\bar\kappa G_D$ and
+$\kappa=q^{-1}\log_J$. The operator used to parametrize the
+integral Hecke algebra is now
+\[
+       A=2T_2+3T_3.
+\]
+Its characteristic polynomial $P$ modulo $q$ is squarefree.
+This last condition fails for each of
+$T_2,T_3,T_5,T_7,T_{11},T_{13}$ separately. As in the previous
+levels, $\mathcal A=\mathbf Z_q[A]$ is finite \'etale, the regular
+differentials and their dual are free of rank one over it, and it
+equals the integral centralizer of $A$ in either lattice.
+
+\paragraph{An economical reconstruction of $T_m$.}
+We give the details because only small cusp expansions are needed
+for the mixed pairings. Write $\lambda_i$ for the row extracting
+coefficient $i$ at the cusp of root $20$ over $\mathbf F_{709}$.
+For each $i=1,2,3$, form the matrix with rows $\lambda_i A^j$,
+$0\le j<121$. The three ranks are $121,118,121$.
+For $m\le154$, $59\nmid m$, sum over all subgroups of order $m$
+in the Tate formula, including the noncyclic ones. Thus
+\[
+ \lambda_i T_m=\sum_{a\mid(i,m)}a\,
+     \lambda_{im/a^2}^{(a^2/m)} ,
+\]
+where superscript $b$ denotes the cusp with root $20^b$ and
+the exponent $b$ is taken modulo $59$. Indeed for $ae=m$
+the $e$ choices of translation kill all terms except indices
+divisible by $e$, and the pullback factor is $a/e$.
+As $T_m$ commutes with $A$, the equation at $i=1$ determines its
+unique polynomial in $A$ modulo $P$.
+The other two rows and all Hecke multiplication identities in this
+range agree. The $140$ nonsquares in this range give a coordinate
+matrix of rank $121$ over $\mathbf F_{709}$. In particular they span
+$\mathcal A$ over $\mathbf Z_q$ by Nakayama's lemma.
+
+\paragraph{Mixed arithmetic on three ordinary divisors.}
+Take $D=-7,-19,-163$. These are pairwise coprime odd fundamental
+discriminants, with two units, all inert at $59$. Each has class
+number one and
+\[
+     4q=6^2+7\cdot20^2=10^2+19\cdot12^2=37^2+163\cdot3^2 .
+\]
+Thus $q$ splits principally in each field. In any pair of distinct
+types the supports remain disjoint after isogenies over
+$\overline{\mathbf F}_q$, by the distinct ordinary endomorphism
+algebras. Each $B_qY_D$ has degree zero in every residue disc.
+Consequently the $q$-term of the mixed height belongs to
+$q^2\mathbf Z_q$ by \cite[Proposition 2.6 and Corollary 2.7]{Jaswal121}.
+
+For the other places apply \cite[Theorem 1.3(a),(b)]{Jaswal121}
+with level exponent one, since $59\equiv3\bmod4$.
+For a pair $(D_1,D_2)$ set $\Delta=D_1D_2$,
+$M_x=(\Delta n^2-x^2)/4$ and $f(v)=(v^{q-1}-1)/q\bmod q$.
+Let $H(n)$ be the sum over $0<x<n\sqrt\Delta$,
+$x\equiv n\bmod2$, $59^2\mid M_x$, with a unique prime of
+obstruction above $v\ne q$, of
+\[
+     f(v)R(x)
+     \begin{cases}
+       (b(x)+1)/2&v\ne59,\\
+       (b(x)-1)/2&v=59.
+     \end{cases}
+\]
+We use the ideal multiplicity $R(x)$ and exponent $b(x)$ of that
+theorem. The two signs of $x$ cancel its factor $2\cdot2/8$ and
+$x=0$ does not contribute. Since $59$ splits in the real quadratic
+field and $59\nmid n\Delta$, at most one prime above $59$ divides
+the element $(x+n\sqrt\Delta)/2$. Dividing $M_x$ first by $59^2$
+subtracts two from that one exponent. In particular, the length
+$(b(x)-1)/2$ vanishes at exponent one.
+
+There is also the term $1/58$ at $59$. This term must be taken
+without the divisibility test $59^2\mid M_x$.
+Order the components by $0,15,17,28,47,48$ and put
+$E=\operatorname{diag}(3,1,2,1,1,1)$, $u=E^{-1}\mathbf 1$.
+Let $S_n$ count all kernels of order $n$, sources indexing columns.
+The resulting component vectors of $Y_{-7},Y_{-19},Y_{-163}$
+are the respective unit vectors at $47,28,48$.
+By \cite[Lemma 12.2]{Jaswal121} with constant weight, the sum of
+$R(x)$ above $59$ for $x>0$ is half the number of isogenies between
+the reduced CM curves. A kernel with target $i$ gives $2E_{ii}$
+isomorphisms to that target. Thus the sum is $c_1^t E S_n c_2$,
+where $c_i$ are the corresponding component vectors.
+Write $d_i=((q+1)I-S_q)c_i$. Moving $B_q$ across the pairing by
+duality and using $T_q^2=T_{q^2}+q$ on these divisors gives
+\[
+ q^{-1}h(G_{D_1},T_mG_{D_2})
+ \equiv H(m)-2H(mq)+H(mq^2)
+   +\frac{f(59)}{58}d_1^t E S_m d_2 \pmod q.
+\]
+The sign uses $-\log_q(v)/q\equiv f(v)\bmod q$.
+These projected mixed values are integral. As a check, the last
+summand agrees with solving the vertical system for the degree-zero
+divisors using $I_{59}=12uu^t-58E^{-1}$, since
+$I_{59}Ed_1/58=-d_1$. We include this contribution only once.
+The Brandt matrices are computed using the prime-level weight-two
+Hecke module with the degree character adjoined. The operator at
+$2$ has simple spectrum there and its matrix on the six components
+is obtained by modular-polynomial multiplicities. The same direct
+test agrees for every prime up to $53$.
+
+\paragraph{Integral lattice and reconstruction.}
+We have $\det(1-T_q)=627\bmod q$. The three matrices $V_D$ with
+rows $v_D A^i$ for $0\le i<121$ each have rank $121$.
+With the Mordell--Weil rank bound this identifies $\kappa$ with
+an isomorphism of integral lattices. In particular each $G_D$
+generates the lattice over $\mathcal A$. Integrality of the mixed
+values on the spanning $T_m$, together with self-adjointness,
+gives integrality on the whole lattice exactly as in
+Proposition~\ref{prop:beta-large}.
+For each pair use the $m$-coordinates above to solve for the
+power moments $s_i$ of the mixed functional at $A^i$, and extend
+by $P$. The initial six moments starting at $i=0$ are
+\[
+\begin{array}{c|rrrrrr}
+(D_1,D_2)&s_0&s_1&s_2&s_3&s_4&s_5\\\hline
+(-7,-19)&582&98&138&380&603&276\\
+(-7,-163)&116&272&701&555&24&309\\
+(-19,-163)&323&376&539&231&481&22
+\end{array}
+\]
+All $19$ extra equations agree in each case. The matrices
+$V_{D_1}^{-1}(s_{i+j})_{0\le i,j<121}V_{D_2}^{-t}$
+coincide in all $14641$ entries and have rank $121$.
+
+\paragraph{Special fibre for the local test.}
+In \cite[Theorem 3.8, Figure 6]{EdixhovenParent2022} the central
+component has multiplicity $29$ and square $-9$.
+It meets the surviving component above $17$ directly. At $0$ the
+intermediate and tail multiplicities are $20,10$, and at the other
+four branches $60,30$. For the total pullback of the component
+indexed by $j$, write $\alpha_j$ for the central coefficient.
+For $i\ne17$ the intermediate coefficient is
+$2(\alpha_j+\delta_{ij})/E_{ii}$, with half this value on its tail.
+Orthogonality to the central component gives $\alpha_j=6/E_{jj}$.
+The resulting intersection matrix is $I_{59}$ above. The surviving
+components all have multiplicity one. Deleting the first row and
+column gives determinant $-22632992\equiv415\bmod709$. Thus
+the component group at the only bad prime has order prime to
+$709$, as required in the integral height formalism.
+
+Write $C_n$ for the cyclic correspondence, and $S_n^\circ$ for its
+matrix on components. To discard noncyclic subgroups use
+$S_n^\circ=\sum_{a^2\mid n}\mu(a)S_{n/a^2}$ and the same rule on
+differentials. In the trace enumeration $t^2-4n=f^2D$, primitivity
+is equivalent to $\gcd(f,(t-fD)/2)=1$ in the integral basis
+$1,(D+\sqrt D)/2$. For each index in the table the trace-zero
+outer order splits at $59$. Its $29$ outer points per class
+specialize on the ordinary central open and together meet that
+component with length one. Computing the inner part by reducing
+the inert class polynomials gives the diagonal of $S_n^\circ$.
+Here $a(n)$ counts outer classes.
+\[
+\begin{array}{c|r|c|c}
+ n&\operatorname{Tr} C_n&\operatorname{diag}(S_n^\circ)&a(n)\\ \hline
+ 2&-13&(0,0,1,0,2,0)&1\\
+ 6&-21&(0,2,0,4,0,2)&2\\
+ 8&-20&(0,2,0,0,2,2)&2\\
+10&-16&(0,2,2,2,2,2)&2\\
+11&-51&(0,2,0,2,4,2)&4\\
+13&-26&(2,4,2,4,6,4)&2\\
+14&-37&(0,2,0,2,2,0)&4\\
+18&-10&(0,6,4,6,10,8)&2
+\end{array}
+\]
+Thus the multidegree of the fixed divisor is
+$\operatorname{diag}(S_n^\circ)+6a(n)u$.
+For sections on the components indexed by $i,j$ let
+$v=E(e_j-e_i)/58$, so $I_{59}v=e_i-e_j$.
+For a trace-zero combination $Z$ use $S_Z$ and $a(Z)$ by linearity.
+Since $Eu=\mathbf 1$ and $(S_n^\circ)^t E=E S_n^\circ$, the
+vertical term is
+\[
+ v^t\bigl(\operatorname{diag}S_Z+6a(Z)u-S_Z(e_i+e_j)\bigr)=0 .
+\]
+The horizontal cancellation applies by the norm
+argument and \cite[Proposition 5.3.9]{HLLMP2026}, since all indices
+are prime to $59$ and less than $59^2/4$.
+
+Finally the following identities hold already on CM divisors:
+\[
+ O_{-32}=(T_2-1)O_{-8},\quad
+ O_{-72}=(T_3-2)O_{-8},\quad Y_{-63}=T_3Y_{-7}.
+\]
+In the order of discriminant $-8$, $2$ ramifies and $3$ splits,
+giving respectively one and two horizontal kernels. Each horizontal
+isogeny permutes the anticommuting structures as it commutes with
+the CM action. Each descending isogeny leads to a curve with a
+unique ascending kernel. On $59$-torsion, replacing $\sqrt{-2}$
+by $\ell\sqrt{-2}$ for $\ell=2,3$ preserves the anticommuting
+condition. This counts every descending target exactly once.
+For discriminant $-7$ the prime $3$ is inert, so all four kernels
+are descending and give the four inner targets exactly once.

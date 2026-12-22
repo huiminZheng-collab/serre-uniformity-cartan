@@ -1,0 +1,63 @@
+\subsection{Cartier coefficients for the norm scales}
+\label{sec:cartierscale61}
+
+There is also a direct way to read the relative normalizations
+from the two cubics, without evaluating the differentials of
+any isogenies. For $E:y^2=f(x)=x^3+ax+b$ write
+\[
+  \omega_E=\frac{dx}{2y},\qquad \eta_E=x\omega_E,\qquad
+  b_E=[x^{p-2}]f(x)^{(p-1)/2}.
+\]
+The subscript distinguishes $b_E$ from the constant term of $f$.
+
+\begin{lemma}\label{lem:cartierscale61}
+Under the hypotheses of Proposition~\ref{prop:transport61},
+$b_{E'}=n b_E/u^{p+1}$. In particular for either of the two
+isogenies above the ratio $b_{E'}/b_E$ computes $d_{E'}/d_E$
+modulo sign.
+\end{lemma}
+
+\begin{proof}
+Work over an algebraic closure. Write $\mathcal C$ for the
+Cartier operator on rational differentials. Since
+$\omega_E=f(x)^{(p-1)/2}dx/(2y^p)$, extraction of the powers
+of $x$ congruent to $p-1$ modulo $p$ gives
+\[
+ \mathcal C\omega_E=0,\qquad
+ \mathcal C\eta_E=b_E^{1/p}\omega_E.
+\]
+The first equality is supersingularity, and for the second the
+degree of $xf(x)^{(p-1)/2}$ is less than $2p-1$.
+
+Indeed $\phi^*\omega_{E'}=u\omega_E$. The function
+$x'\circ\phi$ has double poles at the kernel points, with
+principal part $u^{-2}T^{-2}$ in the parameter translated
+from the origin. There is no simple-pole term by oddness of the
+parameter and evenness of $x'$. Thus for some constant $c$,
+\[
+   x'(\phi(P))=u^{-2}\sum_{Q\in\ker\phi}x(P+Q)+c .
+\]
+For each nonzero kernel point $Q$, let
+$m_Q=(y(P)-y(Q))/(x(P)-x(Q))$. Differentiating the slope
+and using $x(P+Q)=m_Q^2-x(P)-x(Q)$ gives
+\[
+       dm_Q=(x(P)-x(P+Q))\omega_E .
+\]
+Consequently
+\[
+ \phi^*\eta_{E'}=\frac{n}{u}\eta_E+cu\,\omega_E
+                      -\frac1u\,d\sum_{Q\ne0}m_Q ,
+\]
+where the sum runs over the nonzero kernel points. Cartier
+commutes with separable pullback, kills exact differentials and
+is inverse-Frobenius semilinear. Applying it yields
+$u b_{E'}^{1/p}=(n b_E/u)^{1/p}$, as required.
+\end{proof}
+
+For the models at $s=50,41,9$, the respective coefficients
+$b_E$ are $54,53,15$. The two isogenies already exhibited
+therefore give the scales relative to $s=50$ as
+$1,53/54,15/54=1,36,24$ in $\mathbf F_{61}$, with each
+entry taken modulo sign. The program
+\path{codex61_beta/cartierscale.py} checks these extractions
+by direct multinomial sums and by polynomial multiplication.

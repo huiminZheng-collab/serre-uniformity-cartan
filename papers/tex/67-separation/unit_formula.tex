@@ -1,0 +1,35 @@
+\begin{lemma}\label{lem:unitcoeff}
+For an odd prime $p\ge5$, take even $2\le k\le p-3$, write
+$r=p-1-k$, let $B_r$ be the usual Bernoulli number and set
+\[
+ V_k(t)=\prod_{a=1}^{(p-1)/2}
+ \left(\left(\frac{(1+t)^a-1}{at}\right)^2
+             (1+t)^{1-a}\right)^{a^k}.
+\]
+Then in $\mathbf F_p[t]/(t^{p-1})$ one has
+\[
+ V_k(t)=\exp\left(-\frac{B_r}{r\cdot r!}\log(1+t)^r\right).
+\]
+Here $\log(1+t)^r$ denotes the $r$th power of the logarithm,
+and the exponential and logarithm are truncated in degree $p-2$.
+In particular $V_k=1$ in this ring if and only if $p\mid B_r$.
+\end{lemma}
+\begin{proof}
+Put $z=\log(1+t)$. Over $\mathbf Q$ the logarithm of the
+normalized factor inside parentheses is
+\[
+ 2\log\frac{e^{az}-1}{az}
+ -2\log\frac{e^z-1}{z}+(1-a)z
+ =
+ 2\sum_{\substack{n\ge2\\n\ \mathrm{even}}}
+        \frac{B_n(a^n-1)}{n\cdot n!}z^n .
+\]
+This follows by differentiating the logarithms. All coefficients
+needed through degree $p-2$ are $p$-integral, directly from
+the truncated series for $(e^z-1)/z$ and its inverse.
+In the sum over $a$, the multiplier
+$2\sum_{a=1}^{(p-1)/2}a^k(a^n-1)$ reduces to the difference of
+the two power sums over $\mathbf F_p^\times$. It is $-1$ if
+$n=r$ and zero otherwise in this degree range. Exponentiation
+gives the formula.
+\end{proof}

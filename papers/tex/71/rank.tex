@@ -1,0 +1,29 @@
+\section{The rank and the integral logarithm}
+\input{rank71}
+
+We use row coordinates on the dual of the lattice $L$ of
+regular differentials, with Hecke action on the right.
+For a divisor $Y$ defined over $\Q$ put $B_q=(q+1)-T_q$,
+$G(Y)=[B_qY]$ and $v(Y)=\bar\kappa G(Y)$, where
+$\kappa=q^{-1}\log_J$. For an inert CM order, $Y_D$ is
+the full inner divisor, summed over ideal classes.
+\begin{proposition}\label{prop:beta-large}
+The map $\kappa$ identifies $J(\Q)\otimes\Z_q$ with $L^\vee$.
+For the integral Hecke-stable splitting of
+\cite[Lemmas 2.1 and 2.2]{Jaswal121} the cyclotomic height
+$h(U,V)=q\beta(\kappa U,\kappa V)$ has integral, unimodular
+matrix $\beta$.
+\end{proposition}
+\begin{proof}
+We have $\det T_q=556\bmod q$, so Cartier is invertible.
+Since $\#J(\F_q)\equiv\det(I-T_q)=358\bmod q$, the formal
+logarithm on $J(\Q_q)$ takes values in $q L^\vee$ and there
+is no rational $q$-torsion. The $T_{13}$ orbit of
+$v(Y_{-4})$ spans modulo $q$ by the local calculation below.
+Nakayama's lemma and the upper rank bound prove the first
+assertion. For the second apply the mixed matrix reconstruction
+in the next subsection. Its only input concerning the
+logarithm lattice is the first assertion.
+\end{proof}
+
+\input{sec_beta71}

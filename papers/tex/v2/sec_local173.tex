@@ -1,0 +1,132 @@
+\section{\texorpdfstring{$173$}{173}-adic height pairing and local uniqueness at level \texorpdfstring{$43$}{43}}\label{sec:local173}
+
+We now complete the proof of Theorem~\ref{thm:main43} by showing via $173$-adic quadratic Chabauty that none of the four residue discs isolated by Proposition~\ref{prop:global43} contains a second rational point. Throughout this section, write $X=X_{43}=\Xns(43)$ ($g=60$), $J=J_{43}=\Jac(X)$, $q=173=4\cdot 43+1$, $L=H^0(X_{\Z_q},\Omega^1)\simeq\Z_q^{60}$, and $A=\Z_q[T_3]\subset\End_{\Z_q}(L)$.
+
+\subsection{Saturated \texorpdfstring{$60$}{60}-dimensional logarithm lattice and the \texorpdfstring{$173$}{173}-adic height pairing}
+Building the Eisenstein-product weight-$2$ differentials on $X_{\F_{173}}$ with $\nu=3$ and $\bar\zeta_{43}=6\in\F_{173}^\times$ as in Proposition~\ref{prop:saturated83} produces the $80$-dimensional space $H^0(K_X+\mathrm{Cusps})$, inside which the kernel of the $21$-cusp constant-term matrix is the $60$-dimensional cuspidal space $L\otimes\F_{173}$. Direct $q$-expansion Hecke evaluation, cross-checked against modular symbols on $S_2(\Gamma_0(43^2))^{\mathrm{new},+}$, gives
+\[
+ \#J(\F_{173}) \equiv \det(I_{60}-T_{173}\mid L\otimes\F_{173}) \equiv 86 \not\equiv 0 \pmod{173},
+\]
+and $\operatorname{charpol}(T_3\bmod 173)$ is squarefree.
+Thus $A$ is a finite \'etale rank-$60$ $\Z_q$-algebra, $L$ and $L^\vee$ are free rank-one $A$-modules, $J(\Q_q)[q^\infty]=0$, and $\kappa=q^{-1}\log_q\colon J(\Q)\otimes\Z_q\to L^\vee$ is well-defined and $A$-linear, while $B_{173}=(174-T_{173})$ acts invertibly on $L^\vee$ with mod-$173$ reduction $I_{60}-\bar T_{173}$.
+
+Among the four localized rational CM points on $X(\Q)$, $y_{-11}$ is supersingular at $173$, $y_{-4}$ sits at $j=1728$, and the two generic ordinary points $y_{-67}$ ($j\equiv 22$) and $y_{-16}$ ($j\equiv 143$) have individual $A$-module spans of dimensions $57$ and $59$ modulo~$173$. Their joint span already has full rank $60/60$, proving surjectivity of $\kappa$; to reconstruct the height pairing from a pair of single cyclic $A$-generators with odd fundamental discriminants, we introduce the auxiliary class-number-$3$ discriminants $D_1=-23$ and $D_2=-31$. Both are inert at~$43$ and split into principal ideals at~$173$ ($173=9^2+23\cdot 2^2=7^2+31\cdot 2^2$), so $y_{D_i}:=H_{D_i}\in\operatorname{Div}^3(X)(\Q)$ consists of three ordinary $\F_{173}$-rational branches.
+
+\begin{proposition}[Logarithm saturation and mod-$173$ height pairing on $\Xns(43)$]\label{prop:saturated173}
+\leavevmode
+\begin{enumerate}[label=(\alph*)]
+\item The rescaled logarithm $\kappa=q^{-1}\log_q$ is an $A$-module isomorphism $J(\Q)\otimes\Z_q\xrightarrow{\sim} L^\vee$, and each of $G_{-23}=[B_{173}y_{-23}]$ and $G_{-31}=[B_{173}y_{-31}]$ generates $J(\Q)\otimes\Z_q$ freely over $A$.
+\item For every integer $m\ge 1$ coprime to $43\cdot 173$, the divisors $B_{173}y_{-23}$ and $T_m B_{173}y_{-31}$ have degree zero in every mod-$173$ residue disc and strictly disjoint mod-$173$ reduction supports, so their local Coleman--Gross pairing at $q=173$ satisfies
+\[
+ h_{173}\bigl(B_{173}y_{-23},\,T_m B_{173}y_{-31}\bigr)\in 173^2\Z_{173}.
+\]
+Consequently, the symmetric bilinear form $\beta$ on $L^\vee$ defined by $h(P_1,P_2)=q\,\beta(\kappa P_1,\kappa P_2)$ is $\Z_{173}$-valued, and its mod-$173$ reduction $\bar\beta_{43}=\beta\bmod 173$ is nondegenerate (rank $60/60$) and determined by
+\begin{align*}
+ \bar\beta_{43}\bigl(\alpha\overline{\kappa G_{-23}},\,\eta\overline{\kappa G_{-31}}\bigr) &= \mathcal{H}_{-23,-31}(\alpha\eta),\\
+ \mathcal{H}_{-23,-31}(T_m) &\equiv \sum_{v\ne 173} i_v\bigl(y_{-23},B_{173}^2 T_m y_{-31}\bigr)\fq_{173}(v)\pmod{173}.
+\end{align*}
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Summing the $172$-jet Ramanujan ODE evaluations of Proposition~\ref{prop:saturated83} across the three $\F_{173}$-rational branches of $H_{-23}$ ($j\equiv 14,23,45$) and of $H_{-31}$ ($j\equiv 39,77,153$) gives $\rk_{\F_{173}}(A\cdot\overline{\kappa G_{-23}})=\rk_{\F_{173}}(A\cdot\overline{\kappa G_{-31}})=60$, so part~(a) follows from $\rk J(\Q)=60$ (Proposition~\ref{prop:rank_bad43}(a)) and Nakayama's lemma.
+
+For part~(b), because $(173)=\pi\bar\pi$ splits into principal ideals in $\OO_{-23}$ and $\OO_{-31}$ and $\pi$ induces $\Frob_{173}$ fixing each $\F_{173}$-rational Cartan point in $y_{D_i}$, all $174$ branches of $T_{173}$ above each branch of $y_{D_i}$ reduce modulo~$173$ to that same branch; hence $B_{173}y_{-23}$ and $T_m B_{173}y_{-31}=B_{173}(T_m y_{-31})$ have degree zero in every mod-$173$ residue disc. Moreover, every point in $\supp(B_{173}y_{-23})$ has ordinary reduction at~$173$ with reduced endomorphism algebra $\Q(\sqrt{-23})$, whereas every point in $\supp(T_m B_{173}y_{-31})$ has ordinary reduction with reduced endomorphism algebra $\Q(\sqrt{-31})\not\simeq\Q(\sqrt{-23})$; thus their mod-$173$ $j$-supports---and a fortiori their coarse $X(\overline{\F}_{173})$ supports---are strictly disjoint for every $m\ge 1$ (additionally verified computationally across all $m\le 105$ coprime to $43\cdot 173$). By~\cite[Proposition~2.6(a), Lemma~2.8, and Corollary~2.7]{Jaswal121}, $\omega_{T_m B_{173}y_{-31}}\in 173\,\Z_{173}[[\delta]]\,d\delta$ on each disc of $y_{-23}$, and integrating across the degree-zero canonical-lift differences of $B_{173}y_{-23}$ (whose parameter power sums lie in $173\Z_{173}$ by Newton's identity on $\Phi_{173}$) gives $h_{173}\in 173^2\Z_{173}$.
+
+At $v\ne 173$, $q^{-1}h_v=-i_v q^{-1}\log_q(v)\equiv +i_v\fq_{173}(v)\pmod{173}$, and $B_{173}^2\equiv \mathrm{id}-2T_{173}+T_{173^2}\pmod{173}$ as correspondences on $X$ (Subsection~\ref{subsec:height83}). Both $D_1=-23$ and $D_2=-31$ are odd fundamental discriminants inert at~$43$, so the horizontal intersection formula with LSV length $(b-1)/2$ at $v=43$ and $(b+1)/2$ at $v\nmid 43\cdot 173$ applies verbatim, while the vertical term at $v=43$ uses $I_{43}^{-1}$ from~\eqref{eq:I43} (whose denominators divide $42\in\Z_{173}^\times$). Evaluating across the first $60$ non-square degrees $m\le 69$ coprime to $43\cdot 173$ (which span $A\otimes\F_{173}$) proves $\Z_{173}$-integrality of $\beta$, passes all $16$ holdout Hecke relations for $70\le m\le 87$ (first ten values $(169,134,166,16,0,125,101,73,139,55)\bmod 173$), yields a $60\times 60$ matrix $\bar\beta_{43}$ with zero symmetry mismatches and full rank $60/60$, and matches the independent control pairing $\mathcal{H}_{-23,-67}(T_3^k)$ across all $60$ powers $0\le k<60$.
+\end{proof}
+
+\subsection{Unramified deformation at \texorpdfstring{$y_{-4}$}{y\_\{-4\}}, joint Hecke recoveries, and outer Cartan logs}\label{subsec:y4_joint}
+On the discs $D\in\{-67,-16,-11\}$, $j(y_D)\equiv 22,143,102\not\equiv 0,1728\pmod{173}$, so $j\colon X_{\Z_q}\to X(1)_{\Z_q}$ is \'etale and $\delta=j-j(y_D)$ is an integral formal uniformizer. At $D=-4$ ($j(y_{-4})=1728\equiv 171\pmod{173}$), inertness $\bigl(\frac{-4}{43}\bigr)=-1$ means that the order-$2$ projective automorphism $[i]\in\Aut(E_0)/\{\pm 1\}\simeq\Z/2\Z$ of $E_0\colon Y^2=X^3+X$ lies \emph{inside} the non-split Cartan subgroup $C_{y_{-4}}$ and stabilizes the level-$43$ Cartan structure. On the universal deformation $E_u\colon Y^2=X^3+X+u$, $[i]\colon(X,Y,u)\mapsto(-X,iY,-u)$ negates $u$ while preserving the Cartan structure at $u=0$, so the coarse uniformizer on $X_{\Z_q}$ at $y_{-4}$ is $u^2$. Since
+\[
+ \delta = j(E_u) - 1728 = \frac{-46656\,u^2}{4+27u^2} = -11664\,u^2 + O(u^4),
+ \qquad -11664 = -2^4\cdot 3^6 \equiv 99 \in \Z_{173}^\times,
+\]
+the coarse map $X_{\Z_q}\to X(1)_{\Z_q}$ is unramified at $y_{-4}$ and $\delta=j-1728$ is again an integral formal uniformizer on $\mathcal{D}_{\bar y_{-4}}(X_{\Z_q})\simeq\Spf\Z_q[[\delta]]$. Weight-$2$ cusp forms expand in $u$ as $F_i(u)=f_{1,i}u+f_{3,i}u^3+O(u^5)$, and the Kodaira--Spencer factor $du_{\mathrm{Ram}}/du=-3/(4+27u^2)$ gives $E_{y_{-4}}(\omega_i)=(\omega_i/dj)(y_{-4})=f_{1,i}/31104$, matching the independent Ramanujan ODE evaluation $g_{1,i}/(-41472)$ (where $j(u_{\mathrm{Ram}})-1728=-20736u_{\mathrm{Ram}}^2+O(u_{\mathrm{Ram}}^4)$) across all $60$ cuspidal tangents and all $80$ projective $2$-jets in $H^0(K_X+\mathrm{Cusps})$.
+
+To evaluate $\overline{\kappa[D_Z]}=(I_{60}-\bar T_{173})^{-1}\overline{\kappa[B_{173}D_Z]}$ across the fixed divisors of Table~\ref{tab:bad43}, we combine degree-$2$ ordinary Ramanujan jets at $H_{-24}$ and $H_{-36}$ with mod-$173^2$ $\Phi_{173}$ Newton-sum lifts (Appendix~\ref{app:certificate}) on $O_{-27},O_{-12},O_{-7},O_{-28},y_{-11},O_{-8},O_{-20}$---checking the Cartier identity $C(\omega)=\bar T_{173}\omega$ on every lift and verifying exact $60/60$ agreement between Newton lifts and ordinary jets on $H_{-24}$ and $H_{-36}$. Two special targets at $j=1728$ and $j=0$ require joint Hecke systems because $\rk(T_2-I_{60}\bmod 173)=\rk(T_3\bmod 173)=\rk(T_2\bmod 173)=\rk(T_3-I_{60}\bmod 173)=59$:
+\begin{itemize}[leftmargin=2em]
+\item \emph{Recovery of $G_{-4}=[B_{173}y_{-4}]$:} Dividing the $2$- and $3$-isogeny relations $(T_2-1)y_{-4}=2y_{-16}$ and $T_3 y_{-4}=2H_{-36}$ by $[i]\in\Aut(E_0)/\{\pm 1\}$ gives $(T_2-I_{60})G_{-4}=2G_{-16}$ and $T_3 G_{-4}=2G_{-36}$. Since $\ker(T_2-I_{60})\cap\ker(T_3)=0$ modulo~$173$, the stacked $60\times 120$ system has full rank $60/60$, uniquely determines $\overline{\kappa G_{-4}}$, and confirms $G_{-4}\mid_{A_1}=0$ on the $T_3=1$ eigenspace.
+\item \emph{Recovery of $G_{O_{-3}}=[B_{173}O_{-3}]$ and outer Hecke check:} The $2$- and $3$-isogeny images of the degree-$7$ outer divisor $O_{-3}$ satisfy $G_{O_{-3}}T_2=G_{O_{-12}}$ and $G_{O_{-3}}(T_3-I_{60})=G_{O_{-27}}$; since $\ker(T_2)\cap\ker(T_3-I_{60})=0$ modulo~$173$, this joint system likewise has full rank $60/60$ and uniquely recovers $\overline{\kappa G_{O_{-3}}}$. At discriminant $-7$, the two horizontal $2$-isogenies and one conductor-raising $2$-isogeny satisfy the outer Cartan identity $G_{O_{-7}}T_2=2G_{O_{-7}}+G_{O_{-28}}$ across all $60$ coordinates.
+\end{itemize}
+
+\subsection{BBM-free support disjointness and mod-\texorpdfstring{$173$}{173} self-loop exclusion}
+Fix $y=y_D$ ($D\in\{-67,-16,-11,-4\}$) and suppose $z\in X(\Q)\setminus\{y\}$ reduces to $\bar y$ modulo~$173$. First, by the purely local argument of Section~\ref{sec:local83}, because $\delta=j-j(y_D)$ is an integral formal uniformizer on $\mathcal{D}_{\bar y}(X_{\Z_q})\simeq\Spf\Z_q[[\delta]]$ on all four discs (including $D=-4$), evaluation $x\mapsto\delta(x)$ maps $\mathcal{D}_{\bar y}(X(\Q_q))$ bijectively onto $q\Z_q$; thus any $z\ne y$ in $\mathcal{D}_{\bar y}$ automatically satisfies $\tau=j(z)-j(y)=qt\in q\Z_q\setminus\{0\}$ ($t\in\Z_q\setminus\{0\}$) without assuming $z$ is non-CM, and mod-$173$ Cartan self-loop-freeness at $\bar y$ (proved next) forces $\supp(\Fix Z-Z(y)-Z(z))$ to reduce modulo~$173$ outside $\mathcal{D}_{\bar y}$, guaranteeing generic support disjointness from $z-y$. Second, one also checks independently of~\cite{BBM2013} that $z$ is non-CM: by Baker--Heegner--Stark~\cite{Baker1966,Heegner1952,Stark1967}, any rational CM $j$-invariant belongs to the thirteen class-number-one orders, whose reductions modulo~$173$ separate $\{171,102,143,22\}$ from the other nine values $\{0,85,42,24,159,17,17,13,150\}$---and whose reductions modulo~$431$ are all thirteen pairwise distinct residues $(0,4,73,242,419,125,19,107,241,374,112,101,316)$---so Proposition~\ref{prop:global43} forces $j(z)=j(y_D)$, where $y_D$ is the unique $\Q$-rational Cartan point in the fiber (Section~\ref{sec:local83}).
+
+We select two trace-zero correspondences per disc from $\operatorname{span}\{C_2,C_3,C_5,C_7,C_8\}$:
+\[
+\begin{aligned}
+ Z_1 &= 2C_2-C_8,& Z_3 &= 9C_2-4C_5 &&\text{at }D=-67;\\
+ Z_a &= 11C_2-8C_3,& Z_b &= 15C_2-8C_7 &&\text{at }D=-16\quad\text{($Z_1,Z_b$ at $D=-11$)};\\
+ Z_c &= 15C_3-11C_7,& Z_d &= 16C_3-11C_8 &&\text{at }D=-4.
+\end{aligned}
+\]
+We verify mod-$173$ Cartan self-loop-freeness on all four discs:
+\begin{itemize}[leftmargin=2em]
+\item \emph{Ordinary discs $D\in\{-67,-16,-4\}$:} Here $\End_{\overline{\F}_{173}}(\bar E_{y_D})=\OO_D$. At $D=-67$, $a^2+ab+17b^2\ge 17>8$ for $b\ne 0$ excludes primitive norms $2,5,8$. At $D=-16$ ($\OO_{-16}=\Z[2i]$), $a^2+4b^2$ takes none of $2,3,7$ for $\gcd(a,b)=1$. At $D=-4$ ($\OO_{-4}=\Z[i]$), $3$ and $7$ are inert in $\Z[i]$, while $a^2+b^2=8$ forces $(|a|,|b|)=(2,2)$ with $\gcd(a,b)=2$, corresponding to the non-cyclic kernel $E[2]$ rather than a cyclic $8$-isogeny; hence $C_3,C_7,C_8$ have no self-loops at $\bar y_{-4}$.
+\item \emph{Supersingular disc $D=-11$ ($j\equiv 102\pmod{173}$, using $Z_1,Z_b$ with $n\in\{2,7,8\}$):} We give two independent proofs. First, applying the quaternionic bound of Section~\ref{sec:local83} with $p=43$, $q=173$, $D=-11$, and $\gamma=\sqrt{-11}=2\omega_{-11}-1$, any centralizing self-loop $\alpha$ of degree $n\le 8$ satisfies $\deg[\alpha,\gamma]\le 4n|D|\le 352 < 173\cdot 43^2=319{,}877$, forcing $[\alpha,\gamma]=0$ and $\alpha\in\OO_{-11}$; any outer self-loop has $|\Trd(\alpha)|\le 2\sqrt{8}<43$, so $\Trd(\alpha)=0$, and its even anticommutator $\{\alpha,\gamma\}=\Trd(\alpha\gamma)=2\Trd(\alpha\omega_{-11})\in 86\Z$ satisfies $|\Trd(\alpha\gamma)|\le 2\sqrt{88}<86=2\cdot 43$, forcing $\{\alpha,\gamma\}=0$ and contradicting separability via $\Lie$; finally, $a^2+ab+3b^2\notin\{2,7,8\}$. Second, direct V\'elu isogeny enumeration on $\bar E_{y_{-11}}[43]$ over $\F_{173^{24}}$ verifies that $C_8(\bar y_{-11})=(T_2^3-5T_2)(\bar y_{-11})$ consists of $12$ distinct geometric Cartan points of multiplicity~$1$ (effective degree~$12$) and that $\bar y_{-11}\notin\supp C_n(\bar y_{-11})$ for $n=2,7,8$.
+\end{itemize}
+
+\subsection{Uniform \texorpdfstring{$\tau$}{tau}-division remainder bound and four-disc closure}
+
+By Proposition~\ref{prop:rank_bad43}(b), $w_Z(i,j)=0$ for every chosen $Z$ and every component pair at $v=43$, while good primes $v\nmid 43\cdot 173$ cancel by diagonal symmetry. Summing all local heights for $P=[z-y]$ and $D_Z=\Fix Z-2Z(y)$ therefore gives the exact $\Q_q$-identity
+\begin{equation}\label{eq:exact173}
+ \int_y^z \omega_{D_Z} - \int_y^z \omega_{Z(z-y)} = h(P,[D_Z]) - h(P,ZP).
+\end{equation}
+
+\begin{lemma}[Uniform power-series integration bound]\label{lem:val_bound}
+Let $q\ge 3$ be prime. For every integer $m\ge 1$ and every $\tau\in q\Z_q\setminus\{0\}$, one has $v_q(\tau^m/(m+1))\ge 1$ and $\lim_{m\to\infty} v_q(\tau^m/(m+1))=+\infty$. Consequently, for any $F(\delta)=\sum_{m\ge 0} c_m\delta^m\in\Z_q[[\delta]]$, $\tau^{-1}\int_0^\tau F(\delta)\,d\delta = c_0+\sum_{m\ge 1} c_m\tau^m/(m+1)\in c_0+q\Z_q$.
+\end{lemma}
+
+\begin{proof}
+By induction on $m\ge 1$, $q^m\ge 3^m > m+1$, so $v_q(m+1)\le\lfloor\log_q(m+1)\rfloor\le m-1$. Since $v_q(\tau)\ge 1$, we obtain $v_q(\tau^m/(m+1))=m\,v_q(\tau)-v_q(m+1)\ge m-(m-1)=1$ and $v_q(\tau^m/(m+1))\ge m-\lfloor\log_q(m+1)\rfloor\to+\infty$.
+\end{proof}
+
+\begin{theorem}[Term-by-term $\tau$-division congruence]\label{thm:tau_rem173}
+Define $E_y,\nu_Z,H_Z,Q_Z,L_Z=\nu_Z-H_Z\in\F_{173}$ as in Section~\ref{sec:local83} using $\bar\beta_{43}$. For every $z\in X(\Q)\setminus\{y\}$ with $\bar z=\bar y$ in $X(\F_{173})$ ($\tau=j(z)-j(y)=173t\ne 0$, $t\in\Z_{173}\setminus\{0\}$), dividing~\eqref{eq:exact173} by $\tau$ yields four $\Z_{173}$-integral terms satisfying modulo $173\Z_{173}$:
+\begin{align*}
+ \frac{1}{\tau}\int_y^z\omega_{D_Z}&\equiv\nu_Z,&
+ \frac{1}{\tau}\int_y^z\omega_{Z(z-y)}&\equiv 0,\\
+ \frac{h(P,[D_Z])}{\tau}&\equiv H_Z,&
+ \frac{h(P,ZP)}{\tau}&\equiv (t\bmod 173)Q_Z,
+\end{align*}
+and hence the necessary congruence (valid equally for deep points $t\equiv 0\pmod{173}$):
+\begin{equation}\label{eq:lin173}
+ L_Z + (t\bmod 173)\,Q_Z \equiv 0 \pmod{173}.
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Because $\supp(D_Z)$ reduces outside $\mathcal{D}_{\bar y}$, $\omega_{D_Z}=\sum_{m\ge 0} a_m\delta^m\,d\delta\in\Z_q[[\delta]]\,d\delta$ with $a_0\bmod q=\nu_Z$~\cite[Proposition~2.6(a)]{Jaswal121}, giving the first congruence by Lemma~\ref{lem:val_bound}. Because $z\equiv y\pmod q$ and $Z$ is finite flat away from $43$ avoiding $(\bar y,\bar y)$, $Z(z-y)$ has degree zero in every mod-$q$ residue disc and support outside $\mathcal{D}_{\bar y}$; by~\cite[Proposition~2.6(a) and Lemma~2.8]{Jaswal121}, $\omega_{Z(z-y)}=q\sum_{m\ge 0} b_m\delta^m\,d\delta\in q\Z_q[[\delta]]\,d\delta$, so Lemma~\ref{lem:val_bound} gives $\tau^{-1}\int_y^z\omega_{Z(z-y)}=qb_0+\sum_{m\ge 1} qb_m\tau^m/(m+1)\in q\Z_q$. Applying Lemma~\ref{lem:val_bound} to a $\Z_q$-basis of $L$ gives $\kappa(P)=q^{-1}\log_q(P)=t\widetilde E_y(\tau)\in L^\vee$ with $\widetilde E_y(\tau)\equiv E_y\pmod{qL^\vee}$ and $\kappa(ZP)=tZ\widetilde E_y(\tau)$. Cancelling $\tau=qt\ne 0$ in $\Q_q$ inside $h(P,[D_Z])=q\,\beta(t\widetilde E_y(\tau),\kappa[D_Z])$ and $h(P,ZP)=q\,\beta(t\widetilde E_y(\tau),tZ\widetilde E_y(\tau))$ produces $\beta(\widetilde E_y(\tau),\kappa[D_Z])\equiv H_Z$ and $t\,\beta(\widetilde E_y(\tau),Z\widetilde E_y(\tau))\equiv (t\bmod q)Q_Z\pmod{q\Z_q}$, and substituting into $\tau^{-1}\eqref{eq:exact173}$ gives $(\nu_Z-H_Z)+(t\bmod q)Q_Z\equiv 0\pmod q$.
+\end{proof}
+
+\begin{table}[htbp]
+\centering
+\caption{Rank-$60$ Artin--Schreier pencil evaluations and mod-$173$ Coleman--Gross obstructions across all four rational CM residue discs on $\Xns(43)(\Q)$.}\label{tab:unique43}
+\footnotesize
+\setlength{\tabcolsep}{3.0pt}
+\begin{tabular}{@{}rrlllrrrrrr@{}}
+\toprule
+$D$ & $j\bmod 173$ & Type & Seeds ($du/dj$) & $Z$ & $\nu_Z$ & $H_Z$ & $L_Z$ & $Q_Z$ & $t\bmod 173$ & $\det(L,Q)$ \\
+\midrule
+$-67$ & $22$  & ord. & \texttt{4317301} ($48$)  & $Z_1=2C_2-C_8$   & $121$ & $40$  & $81$  & $5$   & $53$  & $116\not\equiv 0$ \\
+      &       &      & \texttt{4317302} ($137$) & $Z_3=9C_2-4C_5$  & $57$  & $127$ & $103$ & $74$  & $29$  & \\
+\addlinespace[2pt]
+$-16$ & $143$ & ord. & \texttt{4317311} ($128$) & $Z_a=11C_2-8C_3$ & $125$ & $119$ & $6$   & $53$  & $26$  & $103\not\equiv 0$ \\
+      &       &      & \texttt{4317312} ($148$) & $Z_b=15C_2-8C_7$ & $29$  & $38$  & $164$ & $53$  & $134$ & \\
+      &       &      & \texttt{999163} ($61$)   &                  &       &       &       &       &       & \\
+\addlinespace[2pt]
+$-11$ & $102$ & s.s. & \texttt{4317321} ($48$)  & $Z_1=2C_2-C_8$   & $17$  & $86$  & $104$ & $94$  & $113$ & $11\not\equiv 0$ \\
+      &       &      & \texttt{4317322} ($78$)  & $Z_b=15C_2-8C_7$ & $98$  & $0$   & $98$  & $97$  & $106$ & \\
+      &       &      & \texttt{999113} ($123$)  &                  &       &       &       &       &       & \\
+\addlinespace[2pt]
+$-4$  & $171$ & ord. & \texttt{4317331} ($22$)  & $Z_c=15C_3-11C_7$ & $108$ & $0$   & $108$ & $81$  & $114$ & $166\not\equiv 0$ \\
+      &       & ($1728$) & \texttt{4317332} ($152$) & $Z_d=16C_3-11C_8$ & $154$ & $121$ & $33$  & $124$ & $96$  & \\
+      &       &      & \texttt{999043} ($132$)  &                  &       &       &       &       &       & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{thm:main43}]
+Table~\ref{tab:unique43} records the certified mod-$173$ third-kind evaluations $\nu_Z$ (each verified across at least two independent rank-$60$ Artin--Schreier pencils with distinct $du/dj\bmod 173$; see Appendix~\ref{app:certificate}) and global height constants $H_Z,Q_Z$. Across all four discs and all eight correspondences, $L_Z=\nu_Z-H_Z\in\{81,103,6,164,104,98,108,33\}$ is nonzero modulo~$173$, so~\eqref{eq:lin173} immediately excludes every deep point with $t\equiv 0\pmod{173}$ ($v_{173}(\tau)\ge 2$). For $v_{173}(\tau)=1$ ($t\not\equiv 0\pmod{173}$), the two instances of~\eqref{eq:lin173} on each disc require $\det(L,Q)=L_{Z^{(1)}}Q_{Z^{(2)}}-L_{Z^{(2)}}Q_{Z^{(1)}}\equiv 0\pmod{173}$, whereas $\det(L,Q)\equiv 116,103,11,166\not\equiv 0\pmod{173}$ on $D=-67,-16,-11,-4$. Thus no disc contains a second rational point, and Proposition~\ref{prop:global43} yields $\Xns(43)(\Q)=\{y_{-4},y_{-11},y_{-16},y_{-67}\}$.
+\end{proof}

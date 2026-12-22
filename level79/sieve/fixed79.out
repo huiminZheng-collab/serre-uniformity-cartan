@@ -1,0 +1,17 @@
+primitive kernel basis (2, 2, -3) (-19, 11, -5)
+12 trace 0 index 1 D -48 inert False h 2 degree 78
+12 trace 2 index 1 D -44 inert True h 3 degree 6
+12 trace 4 index 1 D -32 inert True h 2 degree 4
+12 trace 5 index 1 D -23 inert True h 3 degree 6
+12 CM degree 94 cusps 0 sum 94
+14 trace 0 index 1 D -56 inert False h 4 degree 156
+14 trace 1 index 1 D -55 inert True h 4 degree 8
+14 trace 2 index 1 D -52 inert True h 2 degree 4
+14 trace 4 index 1 D -40 inert True h 2 degree 4
+14 trace 5 index 1 D -31 inert True h 3 degree 6
+14 trace 6 index 1 D -20 inert True h 2 degree 4
+14 CM degree 182 cusps 0 sum 182
+16 trace 0 index 1 D -64 inert True h 2 degree 82
+16 trace 3 index 1 D -55 inert True h 4 degree 8
+16 CM degree 90 cusps 78 sum 168
+PASS counts conditional on Hecke and geometric inputs

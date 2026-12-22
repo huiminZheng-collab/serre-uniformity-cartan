@@ -1,0 +1,86 @@
+\paragraph{The odd term after centering.}
+Suppose $E_4\ne0$ on the special fibre. Write
+\[
+    k=p-1-r,\qquad r=2,4,6,\qquad
+    c_r=-2(d^{2r}-d^2)/(2r-1)! .
+\]
+The Eisenstein congruences give
+$G_{p-1+2r}^{\rm Eis}\equiv E_{p-1}G_{2r}^{\rm Eis}$
+and $E_{p+3}\equiv E_{p-1}E_4$ modulo $p$ as forms of
+equal weight. These follow from Kummer's congruence for the
+constant terms, the divisor sums for the positive coefficients,
+and the triangular basis in $E_4,E_6,\Delta$. Since $E_{p-1}$
+reduces to the Hasse invariant, Wilson's theorem gives
+\[
+ A_{2r}=c_rG_{2r}^{\rm Eis},\qquad
+ A_{p+2r-1}=-(2r-1)c_r G_{p+2r-1}^{\rm Eis}/p\bmod p.
+\]
+Here the division by $p$ in the second expression is on the
+chosen supersingular lift. In the variable $Y=\delta H$ the
+leading terms of $\Gamma_{p-1-r}$ are
+\[
+       \binom{2r-1}{r}A_{2r}Y^r
+       -\binom{2r-2}{r-1}A_{p+2r-1}Y^{r-1}.
+\]
+Consequently the quadratic $\Gamma_{p-3}$ is centred at
+\[
+      H_0=\frac{A_{p+3}}{3\delta A_4}
+          =-\frac{E_{p+3}}{p\delta E_4}\bmod p.
+\]
+For the last equality the ratio of the normalizing constants
+of $G_{p+3}^{\rm Eis}$ and $G_4^{\rm Eis}$ is one modulo $p$.
+Set $Z=\delta(H-H_0)$ and define the divided form on $E_4\ne0$
+by
+\[
+ D_r=\frac{E_4G_{p+2r-1}^{\rm Eis}-G_{2r}^{\rm Eis}E_{p+3}}{pE_4}.
+\]
+The numerator is divisible by $p$ as a modular form. Thus $D_r$
+modulo $p$ does not depend on the lift. Direct translation gives
+\[
+   [Z^{r-1}]\Gamma_{p-1-r}
+        =(2r-1)\binom{2r-2}{r-1}c_rD_r .
+\]
+In particular, with the cusp form
+$D^{\rm cusp}=(E_{p+7}-E_4E_{p+3})/p$, we obtain
+\[
+  [(H-H_0)^3]\Gamma_{p-5}
+       =140\,\frac{(d^8-d^2)B_8}{8!}\,\delta^3 D^{\rm cusp}
+       =\begin{cases}
+          -7\delta^3D^{\rm cusp}/240,&d=2,\\
+          -91\delta^3D^{\rm cusp}/120,&d=3.
+        \end{cases}
+\]
+Here $E_8=E_4^2$ and $E_{p+7}$ vanishes modulo $p$ on the
+supersingular lift. On the supersingular locus the resulting identity is
+\[
+ D_4=(-B_8/16)D^{\rm cusp}\bmod p.
+\]
+Neither the cubic nor the quintic formula involves
+a choice of sign for the Cartan label. Scaling an entire
+coordinate by a nonzero scalar scales its displayed coefficients
+by the same scalar and leaves the centre unchanged.
+
+\paragraph{A finite check.}
+For primes $17\le p\le2000$ the script
+\path{codex67_theory/eis.py} computes the Fourier expansions
+modulo $p^2$ in the basis
+$E_4^{a-3i}E_6^b\Delta^i$, where $b\in\{0,1\}$,
+$4a+6b$ is the weight and $0\le i\le\lfloor a/3\rfloor$.
+This basis is triangular with leading terms $q^i$.
+After removing $E_4^aE_6^b$, the resulting variable is
+$\Delta/E_4^3=1/j$. Thus ordinary polynomial gcds test
+the nonelliptic supersingular locus geometrically.
+Among these $297$ primes the only ones for which $D^{\rm cusp}$
+vanishes at such a point are
+\[
+  67,\ 131,\ 317,\ 359,\ 431,\ 439,\ 863,\ 1091 .
+\]
+At none of the common roots does $D_6$ also vanish.
+This last computation uses $G_{12}^{\rm Eis}$ and
+$G_{p+11}^{\rm Eis}$ even at $691$. It is a finite check and
+does not presume simultaneous nonvanishing for arbitrary primes.
+For example at $p=67$, $j=66$, in the chart
+$j=66+67H$ with $a=-3j/(j-1728)$ and $b=-2j/(j-1728)$,
+one finds $H_0=53$, $D^{\rm cusp}=0$ and $D_6=25$.
+The quintic coefficients in $H-H_0$ are $4$ and $44$ for
+$d=2,3$, respectively.

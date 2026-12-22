@@ -1,0 +1,183 @@
+\documentclass[11pt,reqno]{amsart}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=green!50!black,urlcolor=blue!60!black]{hyperref}
+\hypersetup{pdftitle={Rational points on the non-split Cartan modular curves of levels 41 and 43},pdfsubject={Arithmetic of modular curves}}
+
+\setlength{\textwidth}{6.1in}
+\setlength{\oddsidemargin}{0.2in}
+\setlength{\evensidemargin}{0.2in}
+\setlength{\topmargin}{-0.1in}
+\setlength{\textheight}{8.6in}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{assumption}[theorem]{Hypothesis}
+
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Q}{\mathbf{Q}}
+\newcommand{\Z}{\mathbf{Z}}
+\newcommand{\F}{\mathbf{F}}
+\newcommand{\C}{\mathbf{C}}
+\newcommand{\R}{\mathbf{R}}
+\newcommand{\Pp}{\mathbf{P}}
+\newcommand{\OO}{\mathcal{O}}
+\newcommand{\TT}{\mathbb{T}}
+\newcommand{\Xns}{X_{\mathrm{ns}}^+}
+\newcommand{\Cns}{C_{\mathrm{ns}}^+}
+\newcommand{\GL}{\mathrm{GL}}
+\newcommand{\PGL}{\mathrm{PGL}}
+\newcommand{\SL}{\mathrm{SL}}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Jac}{\operatorname{Jac}}
+\newcommand{\Lie}{\operatorname{Lie}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Spf}{\operatorname{Spf}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Trd}{\operatorname{Trd}}
+\newcommand{\Nm}{\operatorname{Nm}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\Fix}{\operatorname{Fix}}
+\newcommand{\md}{\operatorname{md}}
+\newcommand{\fq}{\operatorname{fq}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\Cl}{\mathrm{Cl}}
+\newcommand{\Frob}{\mathrm{Frob}}
+\newcommand{\Ha}{\mathrm{Ha}}
+
+\title[Rational points on $X_{\mathrm{ns}}^+(41)$ and $X_{\mathrm{ns}}^+(43)$]{Rational points on the non-split Cartan modular curves of levels $41$ and $43$}
+
+\author{}
+\date{December 8, 2026}
+\subjclass[2020]{Primary 11G18; Secondary 11G05, 11F80, 14G05, 11Y40}
+\keywords{Non-split Cartan modular curves, rational points, Serre's uniformity problem, modular units, Kummer descent, quadratic Chabauty, Coleman--Gross heights}
+
+\begin{document}
+
+\begin{abstract}
+We determine all $\Q$-rational points on the non-split Cartan modular curves $\Xns(41)$ of genus $54$ and $\Xns(43)$ of genus $60$: $\Xns(41)(\Q)$ consists of the eight canonical complex-multiplication points of discriminants $-3, -7, -11, -12, -19, -27, -28,$ and $-67$, while $\Xns(43)(\Q)$ consists of the four canonical complex-multiplication points of discriminants $-4, -11, -16,$ and $-67$. Consequently, for every elliptic curve $E/\Q$ without complex multiplication, both the mod-$41$ Galois representation $\bar\rho_{E,41}\colon \Gal(\overline{\Q}/\Q)\to\GL_2(\F_{41})$ and the mod-$43$ Galois representation $\bar\rho_{E,43}\colon \Gal(\overline{\Q}/\Q)\to\GL_2(\F_{43})$ are surjective.
+
+At both levels the proofs require neither integrality of $j$ nor prior integral-$j$ classifications. Equationless mod-$p$ Kummer descents via division-polynomial modular units over $\Q(\zeta_p)^+$ localize every rational point of $\Xns(41)$ into eight complete Cartan residue discs at $q=83$ (cross-sieved with $q=739$) and every rational point of $\Xns(43)$ into four complete Cartan residue discs at $q=173$ (cross-sieved with $q=431$). Local uniqueness in every residue disc is then established by $83$-adic and $173$-adic equationless quadratic Chabauty, combining saturated Hecke logarithm lattices (using auxiliary principal-split CM discriminants $D_1=-23, D_2=-31$ at level $43$), smooth-model local-norm cancellation and explicit vertical potentials at the bad primes $41$ and $43$ (with vanishing vertical height correction across $\operatorname{span}\{C_2, C_3, C_5, C_7, C_8\}$ at level $43$), rank-$54$ and rank-$60$ Artin--Schreier differential-equation pencils, and exact $\tau$-division remainder bounds covering arbitrarily deep points in each disc.
+\end{abstract}
+
+\maketitle
+
+\begin{center}\small Working manuscript (v2) for human review\end{center}
+
+\section{Introduction and main results}\label{sec:intro}
+
+\subsection{Context and motivation}
+Let $p$ be an odd prime, let $\Cns(p)\subset\GL_2(\F_p)$ denote the normalizer of a non-split Cartan subgroup, and let $\Xns(p)$ be the smooth projective geometrically connected modular curve over $\Q$ associated with $\Cns(p)$. Noncuspidal points of $\Xns(p)$ classify elliptic curves equipped with a $\Cns(p)$-orbit of $p$-torsion bases, or equivalently with an unordered pair of Galois-conjugate quadratic lines in $E[p]\otimes_{\F_p}\F_{p^2}$ over $\overline{\Q}$. Determining $\Xns(p)(\Q)$ is the sole remaining obstacle to Serre's uniformity question~\cite{Serre1972} at prime levels $p>37$: once reducible images, split Cartan normalizers, and exceptional projective images are ruled out, any non-CM elliptic curve $E/\Q$ with nonsurjective mod-$p$ Galois representation gives rise to a non-CM, noncuspidal point in $\Xns(p)(\Q)$.
+
+At both prime levels treated here the Mordell--Weil rank of the Jacobian equals the genus ($54$ at $p=41$ and $60$ at $p=43$), placing the curves beyond the classical Chabauty--Coleman rank hypothesis. At $p=13$, Baran identified the split and non-split curves~\cite{Baran2014}, and Balakrishnan--Dogra--M\"uller--Tuitman--Vonk determined $\Xns(13)(\Q)$~\cite{BDMTV2019} and subsequently $\Xns(17)(\Q)$ via quadratic Chabauty~\cite{BDMTV2023}. Hashimoto--Lido--Lombardo--Mascot--Parent~\cite{HLLMP2026} developed an equationless quadratic Chabauty framework for $\Xns(p)$ and recovered the level-$13$ theorem. Rebolledo--Wuthrich~\cite{RebolledoWuthrich2025} gave explicit methods for computing with complete Cartan reductions. Jaswal~\cite{Jaswal25,Jaswal121} determined the rational points at composite levels $25$ and $121$ by combining modular-unit descents with $q$-adic Coleman--Gross height identities. Bajolet--Bilu--Matschke~\cite{BBM2013} studied rational points with integral $j$-invariant for $7<p<101$; however, Furio~\cite[\S2.3, Remark~2.6]{Furio2024} recently identified a gap in~\cite[\S9]{BBM2013} (specifically when $(p-1)/2$ is odd, which includes $p=43$).
+
+In this paper we carry out complete, unconditional determinations of both $\Xns(41)(\Q)$ ($g=54$) and $\Xns(43)(\Q)$ ($g=60$) without any integrality assumption on $j$. Our arguments are $100\%$ logically independent of~\cite{BBM2013}, so Theorems~\ref{thm:main41} and~\ref{thm:main43} independently establish the integral-$j$ classification at $p=41$ and $p=43$ alongside the nonintegral case.
+
+\subsection{Main theorems at level \texorpdfstring{$41$}{41}}
+
+If $\OO_D$ is an imaginary quadratic order of discriminant $D<0$ and class number $h(\OO_D)=1$ in which the prime $p$ is inert, then any elliptic curve $E/\Q$ with $\End_{\overline{\Q}}(E)\simeq\OO_D$ carries a canonical $\Gal(\overline{\Q}/\Q)$-stable non-split Cartan subalgebra $\OO_D/p\OO_D\subset\End_{\F_p}(E[p])$, defining a canonical rational CM point $y_D\in\Xns(p)(\Q)$. For $p=41$, exactly eight of the thirteen class-number-one imaginary quadratic discriminants satisfy $\bigl(\frac{D}{41}\bigr)=-1$.
+
+\begin{theorem}[Rational points on $\Xns(41)$]\label{thm:main41}
+The modular curve $\Xns(41)$ has genus $54$ and exactly eight $\Q$-rational points:
+\[
+\Xns(41)(\Q)=\{y_{-3},\,y_{-7},\,y_{-11},\,y_{-12},\,y_{-19},\,y_{-27},\,y_{-28},\,y_{-67}\}.
+\]
+Ordered by discriminant $D\in\{-3,-7,-11,-12,-19,-27,-28,-67\}$, their $j$-invariants are
+\[
+0,\quad -3375,\quad -32768,\quad 54000,\quad -884736,\quad -12288000,\quad 16581375,\quad -147197952000.
+\]
+\end{theorem}
+
+\begin{corollary}[Surjectivity modulo $41$]\label{cor:galois41}
+Let $E/\Q$ be an elliptic curve without complex multiplication over $\overline{\Q}$. Then the mod-$41$ Galois representation
+\[
+\bar\rho_{E,41}\colon \Gal(\overline{\Q}/\Q)\longrightarrow \GL_2(\F_{41})
+\]
+is surjective.
+\end{corollary}
+
+\begin{proof}[Deduction of Corollary~\ref{cor:galois41} from Theorem~\ref{thm:main41}]
+Write $G_E$ for the image of $\bar\rho_{E,41}$ in $\GL_2(\F_{41})$. Since $\det\bar\rho_{E,41}$ is the surjective mod-$41$ cyclotomic character, if $G_E\ne\GL_2(\F_{41})$ then $G_E$ lies in a maximal subgroup of $\GL_2(\F_{41})$ with surjective determinant: Borel subgroups are excluded by Mazur~\cite[Theorem~1]{Mazur1978}, exceptional projective images ($A_4,S_4,A_5$) are excluded for all $p>13$ by Serre~\cite[\S2.5]{Serre1972}, and the normalizer of a split Cartan subgroup is excluded for $p\ge 11$, $p\ne 13$ by Bilu--Parent--Rebolledo~\cite[Theorem~1.1]{BPR2013} (see also Furio--Lombardo~\cite[Theorem~1.5]{FurioLombardo2023} for a unified reduction covering all proper subgroups of $\Cns(p)$ for $p>37$). Thus $G_E$ is conjugate to a subgroup of $\Cns(41)$ and defines a noncuspidal point of $\Xns(41)(\Q)$ with $j$-invariant $j(E)$. By Theorem~\ref{thm:main41}, $j(E)$ is a CM $j$-invariant, contradicting the hypothesis on $E$.
+\end{proof}
+
+\subsection{Main theorems at level \texorpdfstring{$43$}{43}}
+
+At $p=43$, the curve $X_{43}=\Xns(43)$ has genus $60$, and $43$ is inert in four imaginary quadratic orders of class number one, of discriminants $D\in\{-4,-11,-16,-67\}$.
+
+\begin{theorem}[Rational points on $\Xns(43)$]\label{thm:main43}
+The modular curve $\Xns(43)$ has genus $60$ and exactly four $\Q$-rational points:
+\[
+\Xns(43)(\Q)=\{y_{-4},\,y_{-11},\,y_{-16},\,y_{-67}\}.
+\]
+Ordered by discriminant $D\in\{-4,-11,-16,-67\}$, their $j$-invariants are
+\[
+1728,\qquad -32768,\qquad 287496,\qquad -147197952000.
+\]
+\end{theorem}
+
+\begin{corollary}[Surjectivity modulo $43$]\label{cor:galois43}
+Let $E/\Q$ be an elliptic curve without complex multiplication over $\overline{\Q}$. Then the mod-$43$ Galois representation
+\[
+\bar\rho_{E,43}\colon \Gal(\overline{\Q}/\Q)\longrightarrow \GL_2(\F_{43})
+\]
+is surjective.
+\end{corollary}
+
+\begin{proof}[Deduction of Corollary~\ref{cor:galois43} from Theorem~\ref{thm:main43}]
+By Mazur~\cite[Theorem~1]{Mazur1978} (at $p=43$, the unique noncuspidal rational point of $X_0(43)$ has CM discriminant $-43$), Serre~\cite[\S2.5]{Serre1972}, and Bilu--Parent--Rebolledo~\cite[Theorem~1.1]{BPR2013}---or directly by Furio--Lombardo~\cite[Theorem~1.5]{FurioLombardo2023}---any non-CM elliptic curve $E/\Q$ with $\operatorname{im}(\bar\rho_{E,43})\ne\GL_2(\F_{43})$ has mod-$43$ image conjugate to a subgroup of $\Cns(43)$ and therefore defines a noncuspidal rational point of $\Xns(43)$ with $j$-invariant $j(E)$. Theorem~\ref{thm:main43} forces $j(E)$ to be one of the four rational CM values above, a contradiction.
+\end{proof}
+
+Prior to applying $173$-adic quadratic Chabauty, the global Kummer localization on $\Xns(43)$ (Proposition~\ref{prop:global43}) already yields an independent pure modular-unit denominator and Chebotarev density bound illustrating the standalone filtering strength of the Kummer sieve.
+
+\begin{proposition}[Pure Kummer-descent denominator and density bound on $\Xns(43)$]\label{prop:denom43}
+By global Kummer descent alone (without invoking local uniqueness in the four residue discs), if a point $P\in\Xns(43)(\Q)$ had reduced $j$-invariant $j(P)=a/b$ with $\gcd(a,b)=1$, $b>1$, and at least one prime divisor $q\equiv 1\pmod{43}$ of $b$, then every such prime divisor would satisfy $q>10^7$ and hence
+\[
+b \ge q^{43} > 10^{301}.
+\]
+Within the set of primes $q\equiv 1\pmod{43}$, the subset permitted by the finite Kummer cusp-compatibility system has exact Chebotarev relative density
+\[
+\frac{12\,347\,408\,011}{73\,885\,357\,344\,138\,503\,765\,449} \approx 1.6711576494770175\times 10^{-13}.
+\]
+\end{proposition}
+
+\begin{remark}\label{rem:minus1mod43}
+By Zywina~\cite[Theorem~1.5]{Zywina2015}, any prime $q$ dividing the denominator of $j(P)$ satisfies $q\equiv \pm1\pmod{43}$ and $43\mid v_q(b)$. Proposition~\ref{prop:denom43} quantifies the split class $q\equiv 1\pmod{43}$ via modular units alone, whereas Theorem~\ref{thm:main43} rules out all non-CM rational points unconditionally across both congruence classes.
+\end{remark}
+
+\subsection{Proof strategy and logical independence}
+As noted above, Furio~\cite[\S2.3, Remark~2.6]{Furio2024} pointed out a gap in the integral-$j$ classification of~\cite{BBM2013}. Neither our global Kummer descents nor our local quadratic Chabauty uniqueness arguments invoke~\cite{BBM2013} at any stage. In the global step, we follow the modular-unit strategy of Jaswal~\cite{Jaswal25}, evaluating weight-zero ratios of division polynomials on Cartan norm shells and matching them at cusps and nonintegral points via explicit Tate-curve expansions. Two-prime cross-sieving at $(83,739)$ for $p=41$ and $(173,431)$ for $p=43$ (handling the vanishing $k=16$ cyclotomic Fourier multiplier at $q=173$) pins every rational point of $\Xns(p)$ down to the exact complete Cartan reduction of one of the canonical inert class-number-one CM points.
+
+In the local step, we build on the equationless quadratic Chabauty methods of Jaswal~\cite{Jaswal25,Jaswal121} and Hashimoto--Lido--Lombardo--Mascot--Parent~\cite{HLLMP2026} at $q=83$ ($p=41$) and $q=173$ ($p=43$). In every target disc $\mathcal{D}_{\bar y_D}$, $\delta=j-j(y_D)$ is proved directly to be an integral formal uniformizer (including at $y_{-3}$ for $p=41$ and at $y_{-4}$ for $p=43$), so $\delta$ maps $\mathcal{D}_{\bar y_D}(\Xns(p)(\Q_q))$ bijectively onto $q\Z_q$ and forces $\tau=j(z)-j(y_D)\in q\Z_q\setminus\{0\}$ for any $z\ne y_D$ in the disc without assuming $z$ is non-CM; we also give an independent Baker--Heegner--Stark~\cite{Baker1966,Heegner1952,Stark1967} verification via mod-$739$ and mod-$431$ distinctness of the thirteen rational CM $j$-invariants. At level $41$, $G_{-19}$ and $G_{-67}$ each saturate the $54$-dimensional $83$-adic logarithm lattice; at level $43$, where $G_{-67}$ and $G_{-16}$ have individual Hecke ranks $57$ and $59$ (joint rank $60$), we saturate the $60$-dimensional $173$-adic lattice with the auxiliary principal-split CM discriminants $D_1=-23$ and $D_2=-31$. Smooth-model intersection formulas of Edixhoven--Parent~\cite{EdixhovenParent2022} and Love--Studnia--Vonk~\cite{LSV2026} control the bad fibers: at $p=41$, a nonzero vertical correction occurs only at $D=-7$ and is eliminated by combining a linear zero-bad-term congruence with quadratic congruences, whereas at $p=43$ all five degrees $n\in\{2,3,5,7,8\}$ satisfy $\bigl(\frac{-n}{43}\bigr)=+1$ and yield constant vertical potentials across all four special-fiber components, eliminating the bad-prime vertical height term identically on $\operatorname{span}\{C_2,C_3,C_5,C_7,C_8\}$. Dividing the exact $\Q_q$-valued height identity by $\tau=qt\ne 0$ before reducing modulo~$q$ excludes both first-level points ($v_q(\tau)=1$) and arbitrarily deep points ($t\equiv 0\pmod q$).
+
+\subsection{Research provenance and AI disclosure}
+OpenAI Codex, Google Gemini, and Anthropic Claude contributed substantive mathematical arguments, audits, and computational implementations across the December 2026 v1 and v2 campaigns. In v1, Codex developed and checked the level-$41$ rank, height, and residue-disc arguments and assembled the initial manuscript and ancillary archive, while Gemini developed and audited parts of the global Kummer descent, the level-$43$ localization, and the initial bad-fiber vertical calculations. In the December 2026 v2 completion, agentic AI workflows closed all four level-$43$ residue discs via $173$-adic quadratic Chabauty (constructing the $(-23,-31)$ height pairing, the unramified $y_{-4}$ deformation and joint Hecke recoveries of $G_{-4}$ and $G_{O_{-3}}$, the five-row level-$43$ bad-fiber table, the $\F_{173^{24}}$ supersingular loop check at $y_{-11}$, and the eleven rank-$60$ Artin--Schreier pencils), removed all logical dependence on~\cite{BBM2013}, and upgraded the manuscript and replay bundle to cover both levels symmetrically. The human project lead directed the research architecture, audit requirements, and manuscript specifications. Independent human refereeing of the proofs and code remains to be completed. Appendix~\ref{app:certificate} documents the full certificate and replay suite.
+
+\input{sec_descent}
+\input{sec_bad_lattice}
+\input{sec_local83}
+\input{sec_level43}
+\input{sec_local173}
+\appendix
+\input{app_certificate}
+
+\input{biblio}
+
+\end{document}

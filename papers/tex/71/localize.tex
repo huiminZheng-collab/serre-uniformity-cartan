@@ -1,0 +1,371 @@
+\section{Localization at two places}\label{sec:global71}
+From here on put $p=71$, $q=569$. In the preliminary
+calculation only, $B$ denotes a coefficient of the formal
+group. We include the modifications to the argument in
+\cite{Separation}, in particular the descent at $j=0$.
+\subsection{The unit coordinates}
+Let $F=\Q(\zeta_p)^+$ and $I=\{1,\ldots,35\}$. The formulas apply for
+even $2\le k\le32$. We use $2,6,8$ for the main test and the unit descent
+of \cite[Section 2]{Four}. For each $k$ choose integers $e_i\equiv i^k\bmod p$ of sum
+zero. Write $[u]$ for the representative in $I$ up to sign,
+and in a Cartan-adapted basis of fixed Weil pairing put
+\[
+ W_k=\prod_{(x,y)\ne(0,0)}
+       \psi_3(P_{x,y})^{e_{[x^2-7y^2]}},\qquad
+ U_k=\prod_{i\in I}\eta_i^{e_i},\qquad
+ \eta_i=(1-\zeta_p^i)(1-\zeta_p^{-i}).
+\]
+The common weight cancels since every shell has $144$ elements.
+The determinant-one normalizer preserves the norm up to sign.
+Changing the pairing by $d$ relabels the shells by $d^{-1}$,
+so the classes of $W_k(P)$ and $U_k$ for a rational point $P$
+have character $\omega^{-k}$ modulo $p$th powers.
+
+
+Here $\psi_3=3x^4+6ax^2+12bx-a^2$ on $y^2=x^3+ax+b$,
+$\zeta_p$ is the chosen Weil pairing and $P_{x,y}$ is
+the torsion point with the indicated coordinates. There are
+no rational cusps, since the cusps form a single orbit of
+degree $35$. 
+For a rational point over a nonelliptic invariant its Cartan is
+Galois stable. At an elliptic invariant we verify stability
+below on the only possible orbit.
+
+All valuations of $W_k(P)$ are multiples of $p$. In potential
+good reduction away from $p$, pass to good reduction with full
+level structure, of ramification degree prime to $p$. There
+we allow generalized integral Weierstrass equations also at $2,3$.
+Indeed potential good reduction inertia has order at most $24$,
+and at good reduction the $p$-torsion is unramified. The
+nonzero $p$-torsion sections miss the zeros and poles of
+$\psi_3$, up to a common vertical factor. In potential
+multiplicative reduction the unipotent part of inertia on the
+Tate curve is trivial modulo $p$ by the normalizer order, so
+the Tate parameter has valuation divisible by $p$. In its
+$p$th root the order of the factor indexed by $(x,y)$ up to
+a common term is
+\[
+  w(x)=3x-ph(h-1)/2-hu,\qquad 3x=ph+u,\quad 0\le x,u<p .
+\]
+The weighted sum $\sum_{x,y}w(x)(x^2-7y^2)^k$ vanishes modulo
+$p$ since $2k<p-1$, also after the corresponding change of
+cusp coordinates. The same degree argument with an extra factor
+$y$ removes the purely root-of-unity terms in the leading product.
+The leading factors are units away from $p$.
+The unique valuation over $p$ kills all the indicated
+nontrivial characters modulo $p$.
+
+The class number of $F$ is one by \cite[Theorem 1.1]{Miller}.
+The unit space modulo $p$th powers has dimension one at each
+nontrivial even character by Dirichlet's theorem and the integral
+character projectors. Take $\zeta_p\mapsto 5$ at $q$, and define
+$\lambda(v)$ by $5^{\lambda(v)}=v^{8}$ after removing the
+uniformizer power and reducing. Directly
+\[
+ H(k)=\sum_{i\in I} i^k\lambda(\eta_i),\qquad
+ (H(2),H(4),H(6),H(8))=(31,31,45,16).
+\]
+Thus $U_k$ generates each line and there is a unique
+$\rho_k\in\mathbf F_p$ such that $W_k(P)/U_k^{\rho_k}$ is a
+$p$th power in $F$. At $q$ this gives
+$\rho_k=\lambda(W_k(P))/H(k)$, also for reductions to cusps
+using the leading coefficient. For the optional two-prime test below
+we also check $H(22)=59$.
+
+\paragraph{Complete enumeration.}
+The geometric structures over an elliptic curve before
+automorphisms are the $2485$ trace-zero matrices $J$ with
+$J^2=7I_2$, modulo sign. The Frobenius matrix has determinant
+one and cannot be scalar: a twist would have all $p^2$ torsion
+points rational, contrary to Hasse's bound. A nontrivial
+Jordan block stabilizes no structure. For nonzero trace
+modulo $p$, the count is one for irreducible Frobenius and
+zero for split Frobenius. At trace zero, Frobenius is
+conjugate to $\left(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\right)$.
+There is one commuting structure since $-1$ is nonsquare.
+The anticommuting matrices have entries $(a,b;b,-a)$ with
+$a^2+b^2=7$, giving another $36$ modulo sign.
+
+At $0$ and $1728$ we count orbits under the extra
+automorphisms. For a finite set of structures with an action
+of the automorphism group, the number of Frobenius-stable
+orbits is the average of the fixed counts of the products
+of Frobenius with the automorphisms. Indeed each stable orbit
+contributes one after division by the group order. Using
+twists gives the same average by grouping the elements in
+twisted conjugacy classes (the groups here are cyclic).
+The sums on the twist representatives are $74,4$, with
+$2,4$ representatives, giving $37,1$ fixed orbits.
+The program also counts the quotient directly on $2485$
+structures. It gives $829,1261$ geometric orbits and the
+same two fixed counts.
+
+We compute in a basis $P,\operatorname{Fr}P$ with checked
+Weil pairing, using Frobenius orbit norms for the shell
+products. If the pairing in the chosen basis is $5^e$, a binary
+norm form of discriminant $28$ is read with the additional
+factor $e$ on its values, by the determinant change of basis.
+The $35$ cusps have raw readings
+$(3^{-2k}-9)(-7)^kd^{-k}H(2k)$ for $d\in I$, by the Tate
+leading term. Here the full local unipotent image at $q$ is
+trivial since $q\equiv1\bmod p$ makes the cyclotomic character
+trivial modulo $p$ and the normalizer has order prime to $p$. The numbers of $j$-fibres of sizes $0,1,37$ are
+$309,244,16$. The full tuples of readings for even indices
+$2$ through $32$ distinguish all $871$ points including
+the cusps. Thus every row is a complete reduction, including
+in the fibre of $0$. The count also follows from the independent
+trace $\Tr T_q=-301$.
+
+\subsection{The seven branches at the level prime}
+Put $N=p^2-1$, $\pi^N=p$ and $K=\Q_{p^2}(\pi)$, using
+the unramified quadratic field. The full supersingular list
+is $S=\{0,17,24,40,41,48,66\}$, obtained from
+$[x^{70}](x^3+ax+b)^{35}$ and the two elliptic invariants.
+These seven distinct roots exhaust the supersingular count
+(for instance by the mass formula $5+1/3+1/2=70/12$).
+A section meets the normal crossings fibre with intersection
+one. The multiplicity-one components and the parameters
+on their smooth opens are given by \cite[Figure 2, Proposition
+5.2.9 and Corollary 5.2.10]{HLLMP2026}. Thus, using $s$
+for the residue invariant, we have integral parameters
+\[
+ h=\begin{cases}
+ (j-s)/p&s\ne0,24,\\
+ (j-1728)/(1728p^2)&s=24,\\
+ j/(256p^3)&s=0 .
+ \end{cases}
+\]
+For the affine coordinate on a nonelliptic branch
+we use $a=-3j/(j-1728)$ and $b=-2j/(j-1728)$ in
+$y^2=x^3+ax+b$. On the two elliptic branches take
+\[
+\begin{array}{c|cc|l}
+ s&a&b&\text{rigidifying parameter}\\ \hline
+24&-3&2pH&H^2=h/(1+p^2h)\\
+0&pH&1&H^3=h/(1-j/1728).
+\end{array}
+\]
+The roots lie in $\OO_K$, since all rational units have
+square roots in the unramified quadratic field and cube roots
+already over $\Q_p$. In particular $H$ may be ramified.
+Every displayed equation has good reduction over $K$.
+
+Take $T=x^{-1/2}\sim-x/y$. In each family the equation is
+constant modulo $p$ and reduces to a curve over $\F_p$
+of trace zero. Thus $[p](T)=-T^{p^2}$ modulo $p$.
+Over the restricted power series ring over $\OO_K$ in
+the family parameter, $[p](\pi X)/(p\pi)$ is integral and
+reduces modulo $\pi$ to $X-X^{p^2}$. Its simple roots give
+sections $P_\alpha$ by Hensel lifting, labelled additively by
+$T(P_\alpha)/\pi\bmod\pi=\alpha\in\F_{p^2}$. Their pairings
+are constant by connectedness. In particular $\mu_p\subset K$.
+The subgroup of inertia fixing the sixth root of $p$ acts
+by all sixth powers in $\F_{p^2}^\times$ on these labels,
+with projective order $12$. It fixes the chosen equation.
+For nonelliptic $j$ a change to a rational model only introduces
+scalar signs. For $j=0,1728$ full inertia acts by multiplications
+on the displayed equation, so its sixth powers fix each member
+of any invariant automorphism orbit of size at most three.
+A generator of projective order $12$ in a non-split Cartan
+normalizer must belong to the Cartan, since the other coset
+has projective order two. Its centralizer is the multiplication
+Cartan. Thus the structure is forced in all cases. The unique
+member so obtained is fixed by Galois.
+
+With a fixed pairing the norm form on the labels is
+$d\alpha^{p+1}$ up to sign, with constant $d\in\F_p^\times$.
+Every $\pi^8\psi_3(P_\alpha)$ for $\alpha\ne0$ is a unit
+in the integral restricted power series ring by its leading
+term. The powers of $\pi$ cancel in $W_k$.
+At $24$ the map $(x,y)\mapsto(-x,\sqrt{-1}\,y)$ takes $H$
+to $-H$ and preserves each shell. At zero take a primitive
+cube root $\xi$. The map $(x,y)\mapsto(\xi x,y)$ takes $H$
+to $\xi^2H$, scales $T$ by $\xi$ and $\psi_3$ by $\xi$.
+It preserves each shell since $\xi^{72}=1$. The total exponent
+is zero. Thus $W_k$ belongs to $\OO_K\langle H^e\rangle^\times$
+with $e=2,3$, respectively. This identity precedes reduction.
+The value modulo $p$ depends only on $\bar h$, including at
+ramified lifts. At $0$ use $H_0^3\equiv h\bmod p$ in $\Z_p$.
+At $24$ take $u=1$ or $7$ and $v^2/u\equiv h\bmod p$, then
+$a=-3u,\ b=2upv$. This is the unramified choice $H_0=v/\sqrt u$
+up to scaling by a fourth root of $u$ in the unramified quadratic
+ring. Scaling leaves the shell product unchanged.
+
+\subsection{The coefficient comparison}
+Fix a primitive $p$th root $\zeta$ as prescribed Weil pairing.
+Put $\delta=(\zeta-1)/\pi^{p+1}\bmod\pi$,
+$\iota^2=7$ in $\mathbf F_{p^2}$ and
+$B=[x^{p-2}](x^3+ax+b)^{(p-1)/2}$ in the residue field.
+For these models $B\ne0$ by direct calculation. We first record the normalization
+\[
+                         d=\pm 2\iota B/\delta .
+\]
+It suffices to verify it on an unramified lift, by constancy of
+the pairing. Here is a derivation to specify the factor of two.
+
+In characteristic $p$, set $D(T)=1+aT^4+bT^6$ and
+$D(T)^{-1/2}=\sum c_j T^j$. Through degree $p+1$ this agrees with
+$D(T)^{(p-1)/2}$, so $c_{p-1}=0$ and $c_{p+1}=B$. Hence
+\[
+ f=-y\sum_{r=0}^{(p-3)/2}c_{2r}x^{(p-3)/2-r}
+       =T^{-p}-BT+O(T^3).
+\]
+It has no other pole, giving $df=-B\,dx/(2y)$ by regularity.
+Over the dual numbers let $T(Q)=\varepsilon$ with
+$\varepsilon^2=0$. The divisor $[p]^*((Q)-(O))$ is the divisor
+of $g=1+\varepsilon f^p$: its local equation at the origin is
+$1-\varepsilon/[p](T)=1+\varepsilon T^{-p^2}$ and there is
+no other support. By the translation description of the Weil
+pairing, $e_p(P,Q)$ is $g(X+P)/g(X)$ up to inversion.
+Indeed this ratio is the descent character for the
+trivialized pullback of the line bundle of $(Q)-(O)$.
+This group-scheme description agrees with the usual pairing
+up to convention on a characteristic-zero lift and then by
+finite flatness on the special fibre. With $T(P)=U$ one obtains
+$f(X+P)-f(X)=-BU+O(U^2)$ at a generic $X$ by translation
+invariance. Thus the pairing has coefficient $\pm B^p$ at
+$U^p\varepsilon$. Its lowest nonconstant homogeneous part in the
+two parameters $U,V$ is biadditive and alternating, and in degrees
+through $p+1$ the only possibility is a multiple of $U^pV-UV^p$.
+The truncations $U^{p^2}=V^{p^2}=0$ introduce no relations there.
+Lifting to the unramified ring, lower coefficients vanishing in
+the residue field are divisible by $p$. As $B^p=B$ on all these
+charts, substitution gives
+\[
+ \frac{e_p(P_\alpha,P_\beta)-1}{\pi^{p+1}}
+   \equiv\pm B(\alpha^p\beta-\alpha\beta^p)\pmod\pi .
+\]
+The labels of an adapted basis are $\alpha,\pm\iota\alpha$,
+and $d\alpha^{p+1}=1$. This proves the stated normalization.
+
+For the coefficient calculation take the unramified models of
+the preceding subsection. Define
+\[
+ L'(T)=D(T)^{-1/2},\quad L(0)=0,\qquad
+ \Psi(T)=3T^{-8}+6aT^{-4}+12bT^{-2}-a^2 .
+\]
+Here $L$ is the formal logarithm and $\Psi$ is $\psi_3$ in this
+parameter. Below degree $p^2$ the formal logarithm $L$ is integral
+and $[p](T)/p$ agrees with $L$ modulo $p$ in these degrees.
+Indeed compare $L([p](T))=pL(T)$ successively, since every
+coefficient of $[p](T)$ below degree $p^2$ is divisible by $p$.
+Denote the truncation of $L$ below degree $p^2$ by $L_0$.
+For a Teichm\"uller lift $[\alpha]$ the torsion equation gives
+\[
+ L_0(T(P_\alpha))\equiv T(P_\alpha)^{p^2}/p
+       \equiv [\alpha]\pi\pmod{\pi^{N+1}} .
+\]
+Here the terms above degree $p^2$ of $[p](T)$ also vanish
+modulo $p$; for the last congruence expand
+$(1+O(\pi))^{p^2}\equiv1\bmod\pi^N$.
+Write $G$ for the compositional inverse of $\bar L_0$ and
+$w$ for the class of $\pi$ in
+$\mathcal O_K/p=\mathbf F_{p^2}[w]/(w^N)$.
+Then $T(P_\alpha)/\pi$ is represented by $G(\alpha w)/w$.
+
+For an even $2\le k\le p-3$ set $m=(p+1)(p-1-k)$ and
+\[
+ \Gamma_k=[T^m]\frac{T\Psi'(T)}{\Psi(T)}
+                   \left(\frac{L_0(T)}{T}\right)^{-m}\pmod p .
+\]
+For $U(w)=w^8\bar\Psi(G(w))/3$, the coefficient of $w^m$
+in $wU'/U$ is $\Gamma_k$, by the residue substitution $w=L_0(T)$
+performed before reduction. Up to units constant in $w$, the
+reduction of $W_k$ uses $U(\alpha w)$ with exponents congruent to
+$(d\alpha^{p+1})^k$. As $m+(p+1)k=N$, summation gives
+\begin{equation}\label{eq:coefficient71}
+ [w^m]\frac{w\bar W_k'}{\bar W_k}
+        =-d^k\Gamma_k,\qquad d=\pm 2\iota B/\delta.
+\end{equation}
+This derivative kills $p$th powers. For the same calculation on the unit line put $r=p-1-k$,
+$m=(p+1)r$. The first term after the constant in the normalized
+cyclotomic unit in $t=\zeta_p-1$ is $c_kt^r$. Taking the
+logarithmic derivative of the product of
+$(((1+t)^i-1)/(it))^2(1+t)^{1-i}$ to powers $i^k$,
+or multiplying directly modulo $t^{70}$, gives
+\[
+ (c_2,c_4,c_6,c_8)=(35,15,56,26).
+\]
+Comparison at degree $m$ gives
+$-d^k\Gamma_k=\rho_k m c_k\delta^r$, as $p$th powers have
+zero logarithmic derivative in the truncated ring. Since
+$\delta^{p-1}=-1$ by the cyclotomic equation, this reads
+\[
+ \rho_k=\frac{28^{k/2}}{m c_k}B^k\Gamma_k.
+\]
+The four multipliers of $B^k\Gamma_k$ are $66,17,15,30$.
+In these computations $L_0/T$ modulo $p$ is affine in the
+chosen lift parameter $H$ (or $h$), with varying part of order
+at least $p-1$, by expanding $L'$ modulo $p^2$ before division.
+Since $-m=1+k+pk-p^2$ and $p(p-1)>m$, the varying part can
+enter only in the first $1+k$ powers. Thus $\rho_k$ is a
+polynomial of degree at most $k+1$ on a nonelliptic line.
+On an elliptic line its degree is at most $\lfloor(k+1)/e\rfloor$
+in the coarse parameter, by invariance under the indicated
+scalings. This also follows by substituting those scalings
+in the coefficient formula, as $e\mid m$.
+
+\subsection{The two separation tests}
+Write $f_{sk}$ for the preceding polynomials in $\bar h$.
+The programs \path{direct71.py} and \path{lock71.py}
+compute their coefficients by evaluating the truncated series
+and interpolating, with all $71$ arguments checked. A second
+calculation uses the binomial expansion in \path{audit_bad.py}.
+For example the three polynomials for $s=0$ and $k=2,6,8$ are
+\[
+ 61X+37,\quad 10X^2+65X+18,\quad 43X^3+29X^2+15X+52.
+\]
+\begin{proposition}
+The three coordinates $2,6,8$ define a closed immersion of
+the disjoint union of the seven affine lines over $\F_{71}$.
+The three coordinates $2,4,6$ fail to separate rational points.
+\end{proposition}
+\begin{proof}
+For each unordered pair $s,t$ form
+$A_k=f_{sk}(X)-f_{tk}(Y)$, dividing by $X-Y$ on a single
+line. For $s=t=0$ or $s=t=24$, the first coordinate is
+linear with nonzero slope. Otherwise compute in $X$ the gcd
+of $\operatorname{Res}_Y(A_2,A_6)$ and
+$\operatorname{Res}_Y(A_2,A_8)$. In $25$ cases it is one.
+For $s=t=66$ it is $X+45$. At $X=26$ the three polynomials
+in $Y$ have gcd one. These tests in \path{separate.py} are
+exact by interpolation, using the bound
+$\deg_X A_2\deg_Y A_k+\deg_X A_k\deg_Y A_2\le54$ and constant
+leading coefficients in $Y$. Hence there is neither a
+geometric identification nor a zero derivative. Each line
+maps finitely since its first coordinate is nonconstant.
+After algebraic closure every nonempty fibre thus consists
+of one reduced point. Nakayama's lemma gives surjectivity
+on coordinate rings. In contrast $(s,h)=(40,31),(66,24)$
+both give $(68,53,51)$ for $2,4,6$.
+\end{proof}
+
+For the arithmetic test, the $871$ complete reductions and
+$497$ parameters give successively $6119,97,8$ pairs in
+coordinates $2,6,8$. In fact among the $6097$ polynomial
+gcd tests of Section~\ref{sec:criterion}, omitting $X^p-X$,
+$6089$ give a unit and eight give a linear polynomial.
+The table gives the one-based row of \path{table569.txt}.
+\[
+\begin{array}{r|r|r|r|c|c}
+ D&j&j\bmod q&\text{row}&(s,\bar h)&(\rho_2,\rho_6,\rho_8)\\\hline
+ -3&0&0&130&(0,0)&37,18,52\\
+ -4&1728&21&508&(24,0)&15,38,36\\
+ -8&8000&34&299&(48,41)&58,49,20\\
+ -12&54000&514&629&(40,50)&13,47,43\\
+ -16&287496&151&332&(17,2)&10,47,13\\
+ -19&-884736&59&63&(66,34)&62,17,59\\
+ -27&-12288000&124&400&(41,27)&17,0,68\\
+ -43&-884736000&393&741&(41,68)&50,10,13
+\end{array}
+\]
+The eight rational CM points exist by the CM construction
+and have distinct $j$ modulo $q$. As every such point has
+to appear, the table identifies each complete reduction
+and its matching component at $71$. The failed triple
+$2,4,6$ would leave a ninth pair, row $252$ with $j=292$
+modulo $q$ and $(s,\bar h)=(24,28)$. This extra pair and the
+self-intersection of the parameter image are logically distinct.
+As a check, matching at $569,853$ in columns $2,4,22$
+gives $7581,102,8$ pairs with multiplicity. That comparison
+alone does not test the component at $71$.

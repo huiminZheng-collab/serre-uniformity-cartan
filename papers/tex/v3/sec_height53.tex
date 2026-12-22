@@ -1,0 +1,225 @@
+\subsection{Mixed heights and the fibre at 53}\label{sec:mixed53}
+
+Here $q=107$.  Put $D_1=-103$ and take $D_2=-403$ or $-67$.
+In each pair the discriminants are relatively prime, odd and fundamental,
+the unit groups have order two, and $53$ is inert in both fields.
+The identities
+\[
+ 4q=4^2+4\cdot103=5^2+403=19^2+67
+\]
+show that $q$ splits principally in all three fields.  The two supports
+remain disjoint over $\overline{\mathbf F}_q$ after any isogenies on
+either side, since their ordinary reductions have distinct endomorphism
+algebras.  Each divisor defining $G_{D_i}$ has degree zero in every
+residue disc, as does its image under the prime-to-$q$ correspondences
+used below.  Thus the term at $q$ lies in $q^2\mathbf Z_q$
+by \cite[Proposition 2.6 and Corollary 2.7]{Jaswal121}.
+
+\paragraph{The special fibre and its Hecke action.}
+Use the minimal regular model over the strict unramified base at $53$.
+Number its components $F_s$ by the geometric supersingular invariants
+\[
+ s=0,\ 46,\ 50,\ 28+9\sqrt{2},\ 28-9\sqrt{2}
+       \quad\text{in }\mathbf F_{53^2}.
+\]
+The last two are interchanged by Frobenius.  Write
+$E=\operatorname{diag}(3,1,1,1,1)$, $w_s=E_{ss}$, and
+$u=E^{-1}\mathbf 1$.  The intersection matrix and one principal
+cofactor are
+\[
+ I=12uu^t-52E^{-1},\qquad \det I_{\widehat{0},\widehat{0}}=562432.
+\]
+These are the $p=12k+5$ formulas of
+\cite[Corollary 3.11, Figure 7 and the ensuing matrix]{EdixhovenParent2022}.
+The smooth noncuspidal locus is the Cartan-plus moduli model
+\cite[Proposition 2.32]{LSV2026}.  The Hecke matrix $S_n$ on component
+degrees has columns indexed by the source and counts all order-$n$
+subgroups.  Indeed a prime-to-$53$ subgroup lifts uniquely over a
+strictly henselian deformation and transports the level structure.
+The target component is indexed by the quotient elliptic curve.
+In particular $S_n^tE=ES_n$ by duality.  The program obtains $S_r$
+for primes $r$ from the root multiplicities of the classical modular
+polynomial at each $s$, and uses
+$S_{r^a}=S_r S_{r^{a-1}}-rS_{r^{a-2}}$ for $a\ge2$ and multiplicativity.
+Reducing the class polynomials with multiplicities gives
+\[
+ c_{-103}=(0,1,2,1,1)^t,\qquad c_{-403}=(1,1,0,0,0)^t,\qquad
+ c_{-67}=(0,0,1,0,0)^t.
+\]
+The CM structures over the unramified base specialize on the
+multiplicity-one components, since the orders are maximal at $53$.
+
+\paragraph{Horizontal lengths at $53$.}
+We give the local argument since $53\equiv1\bmod4$, outside the
+hypotheses of \cite[Theorem 1.3(b) and Remark 8.2]{Jaswal121}.
+Let $53\nmid n$, let $W$ be the Witt ring of
+$\overline{\mathbf F}_{53}$ and write $W_r=W/53^rW$.
+For a degree-$n$ isogeny $\phi$ between the reductions of a source
+of type $D_2$ and a target of type $D_1$, lift its kernel and take
+the quotient of the source.  This identifies $\phi$ with an
+isomorphism from the reduced quotient to the reduced target.
+In the absence of level structure its lifting length is
+$(b+1)/2$ by \cite[Lemma 12.4]{Jaswal121}, where $b$ is the
+valuation at the obstructing prime in the real quadratic field
+in the notation of that paper.  Each kernel is counted once,
+including noncyclic ones.  As $53\nmid n$, passing to the quotient
+preserves the full $53$-adic CM action, with its transported Cartan
+algebra.
+
+Here are details of the change in length when the Cartan structure
+is imposed.  Identify the two reduced curves by the isomorphism,
+write $R$ for the endomorphism ring of the special formal group
+of the target, and let $O$ be its unramified quadratic CM order.
+Let $\gamma\in R$ generate the transported order from the quotient.
+The criterion for the underlying isomorphism to lift over $W_r$
+is
+\[
+             \gamma\in O+53^{r-1}R.
+\]
+Indeed the ring on the right is the image of the endomorphisms
+of the target deformation over $W_r$ by
+\cite[Proposition 3.3]{GrossCanonical}.  The converse uses uniqueness
+of the canonical deformation with that CM action and the specified
+identification of the special fibre, as in the proof of
+\cite[Lemma 3.13]{LSV2026}.  The action on the Lie line is fixed by
+reduction since the order is unramified.  Over $W_r$, equality of
+the two quadratic subalgebras on the finite flat $53$-torsion
+requires $\gamma$ to agree there with an element of $O$.
+Containment suffices since the orders modulo $53$ both have dimension
+two and act faithfully.  An endomorphism killing this torsion factors
+through the fppf quotient by it, namely multiplication by $53$.
+Hence the enriched criterion is
+\[
+      \gamma\in O+53(O+53^{r-1}R)=O+53^rR.
+\]
+This is exactly the unlevelled criterion one step higher.  The
+horizontal length is therefore $(b-1)/2$ for each such isomorphism,
+before division by two for the scalar automorphisms.  The length
+calculation on the coarse model is the isomorphism count of
+\cite[Lemma 3.11]{LSV2026}.  In applying its proof to a quotient
+by a prime-to-$53$ kernel, the local smooth moduli presentation and
+the two generic scalar automorphisms are unchanged.  In particular
+one need not assume that the quotient has globally maximal CM order.
+Summing with \cite[Lemma 12.2]{Jaswal121} gives the following formula.
+
+\paragraph{Evaluation of the mixed functional.}
+Set $\Delta=D_1D_2$, $M_x=(\Delta n^2-x^2)/4$.  Use the ideal
+weights $R(x)$, the prime of obstruction and its exponent $b(x)$
+as in \cite[Theorem 1.3]{Jaswal121}.
+For each rational prime $v\ne q$ put $f(v)=(v^{q-1}-1)/q\bmod q$.
+Let $A(n)$ be the sum over $0<x<n\sqrt\Delta$, $x\equiv n\bmod2$,
+$53^2\mid M_x$, with a unique obstructing prime above $v\ne q$, of
+\[
+ f(v)R(x)
+ \begin{cases}
+ (b(x)+1)/2,&v\ne53,\\
+ (b(x)-1)/2,&v=53 .
+ \end{cases}
+\]
+For $v\ne53$ this is \cite[Theorem 1.3(a)]{Jaswal121}.
+At $53$ the omitted terms have length zero: $53$ splits in the real
+quadratic field and $53\nmid n\Delta$, so the entire $53$-valuation
+of $M_x$ lies on one prime, and an obstruction of exponent one
+contributes nothing.  There is no $x=0$ term; the two signs of $x$
+absorb the factor $2\cdot2/8$.  This computes only the horizontal
+contributions.
+
+Put $d_i=((q+1)1-S_q)c_{D_i}$, where $1$ denotes the identity matrix.
+Since $\mathbf1^t d_i=0$, we have $I E d_1/52=-d_1$.  The vertical
+correction to the intersection of the first divisor with the
+$T_m$-translate of the second is $d_1^t E S_m d_2/52$.
+Moving $B_q$ across the horizontal pairing uses the projection
+formula: away from $q$ the order-$q$ kernels are finite \'etale
+locally on the elliptic moduli problem, and dual isogenies transpose
+the two projections.  At $53$ this also follows by reindexing the
+lifted isomorphisms above.  Now $T_q^2=T_{q^2}+q$ on these divisors
+since scalar multiplication preserves the Cartan structure.  With
+$-q^{-1}\log_q v\equiv f(v)\pmod q$ we obtain, for $(m,53q)=1$,
+\[
+ q^{-1}h(G_{D_1},T_mG_{D_2})\equiv
+ A(m)-2A(mq)+A(mq^2)+f(53)d_1^t E S_m d_2/52 \pmod q.
+\]
+Every displayed local contribution after division by $q$ is integral.
+
+\paragraph{Vanishing of the bad-place term for the disc tests.}
+In the resolution of \cite[Figure 7]{EdixhovenParent2022}, write
+$A_0$ for the Igusa component of multiplicity $26$, and $D_s',E_s'$
+for the components of multiplicities $54/w_s,27/w_s$ joining the
+configuration at $s$.  The component $D_s'$ meets $A_0,E_s',F_s$
+once each.  For the total pullback of $F_j$ denote the coefficients
+on $A_0,D_s',E_s'$ by $a_j,b_{sj},c_{sj}$.  Orthogonality to the
+contracted components gives
+\[
+ 2c_{sj}=b_{sj},\qquad
+ (w_s+1)b_{sj}/2=a_j+c_{sj}+\delta_{sj},\qquad
+ 9a_j=\sum_s b_{sj}.
+\]
+Thus $a_j=6/w_j$.  For each of our squarefree $n$ the split
+trace-zero orders contribute $26$ outer points per ideal class.
+Their reductions lie in the ordinary locus on $A_0$, since the
+orders have conductor prime to $53$, $53$ splits, and their
+reductions avoid the elliptic invariants.  This also follows by
+specializing the split-inertia orbits as in
+\cite[Section 5.2]{HLLMP2026}.  A horizontal divisor of total degree
+$26$ there meets $A_0$ with length one.  The inner contribution
+is obtained by enumerating $4n=t^2-Df^2$ with $f>0$, $D$ an order
+discriminant inert at $53$, assigning $2/|\mathcal O_D^\times|$
+times the reduced class divisor for each signed $t$.  Here are the
+computed component degrees and the number $a(n)$ of split classes.
+\[
+\begin{array}{c|r|c|c|c}
+ n&\operatorname{Tr}T_n&\text{inner}=\operatorname{diag}S_n&a(n)&
+ \operatorname{md}(\operatorname{Fix}C_n)\\ \hline
+ 6&-20&(0,2,2,4,4)&2&(4,14,14,16,16)\\
+ 7&-22&(2,4,2,0,0)&2&(6,16,14,12,12)\\
+10&-15&(0,2,4,4,4)&2&(4,14,16,16,16)\\
+11&-44&(0,2,2,2,2)&4&(8,26,26,26,26)\\
+13&-19&(2,4,4,2,2)&2&(6,16,16,14,14)
+\end{array}
+\]
+In particular the final column is $\operatorname{diag}S_n+6a(n)u$.
+For an integral trace-zero combination $Z$, denote the corresponding
+linear combination of the matrices by $S_Z$.  If the two rational
+sections meet $F_i,F_j$, write $e_i,e_j$ for the standard columns.
+Then $v=E(e_j-e_i)/52$ satisfies $Iv=e_i-e_j$ and
+\[
+ v^t\bigl(\operatorname{md}(\operatorname{Fix} Z)-S_Z(e_i+e_j)\bigr)=0
+\]
+by weighted symmetry.  There is no horizontal remainder, by the
+diagonal norm argument and \cite[Proposition 5.3.9]{HLLMP2026}:
+all five indices are prime to $53$ and smaller than $53^2/4$.
+The smooth components used there are unchanged on their smooth
+opens by the contractions to the minimal model.
+
+\paragraph{Numerical checks.}
+The seven Hecke matrices on differentials for indices
+$2,3,5,7,11,13,107$ agree with the polynomials in $T_3$ obtained
+by trace duality on the Fricke-plus newspace of level $53^2$.
+The characteristic polynomial of $T_3$ is squarefree modulo $107$,
+and $\det(1-T_{107})=41\bmod107$.
+The row matrices $(v_D T_3^i)_{0\leq i<96}$ for
+$D=-103,-403,-67$ have ranks $96,96,95$, respectively.
+Consequently the first pair suffices for the integral lattice and
+pairing argument.  The third divisor supplies a check on a subspace
+of codimension one.
+
+We use the $112$ nonsquares $2\leq m\leq126$ with $(m,53q)=1$.
+Among them the largest $96$ give a basis of $\mathcal A$.
+In increasing order of $m$, the first six values of
+$q^{-1}h(G_{-103},T_mG_{D_2})\bmod q$ are
+\[
+ \begin{array}{c|rrrrrr}
+ D_2\backslash m&2&3&5&6&7&8\\ \hline
+ -403&85&31&19&5&106&7\\
+ -67&35&88&103&51&69&100
+ \end{array}
+\]
+All sixteen omitted degrees agree in both cases.  For an additional
+reconstruction let $R$ be the matrix with rows $v_{-403}T_3^i$
+and let $b$ be the column of the first $96$ power moments from the
+first pair.  The first row $v_{-103}\bar\beta$ equals
+$b^t(R^t)^{-1}$.  Generating the next $95$ rows by right
+multiplication by $T_3^t$ and solving against
+$(v_{-103}T_3^i)_i$ recovers a symmetric matrix of rank $96$.
+Its $9216$ entries agree with the Hankel computation, and it
+reproduces all the power moments for the second pair.

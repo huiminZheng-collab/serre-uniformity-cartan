@@ -1,0 +1,246 @@
+\section{A modular-polynomial certificate and ordinary CM logarithms at level 71}
+\label{app:71logs}
+Here $p=71$ and $q=569$. Write $Y_D$ for the inner CM divisor
+of discriminant $D$ and $v_D$ for the row
+$\overline{q^{-1}\log_J[(q+1-T_q)Y_D]}$.
+
+\subsection{Computing the classical modular polynomial modulo \texorpdfstring{$q^2$}{q squared}}
+The following short certificate avoids constructing the integer
+polynomial. In this subsection $x=j(t)$ and $y=j(t^q)$ are Laurent
+series. By the Kronecker congruence, symmetry and monicity,
+\[
+ \Phi_q(X,Y)\equiv(X^q-Y)(X-Y^q)+qR(X,Y)\pmod{q^2},
+\]
+where $R$ is symmetric and has degree at most $q$ in each variable.
+Set $\delta=(x^q-y)/q\bmod q$. Substituting the Tate branch gives
+\[
+ R(x,x^q)=(x^{q^2}-x)\delta .
+\]
+In particular a candidate for $R$ can be found by rational
+reconstruction of $\delta$ as a function of $x$.
+
+Solving on short expansions gives polynomials $S,G$ of degrees
+$47,615$, respectively. We test polynomial divisibility and
+check that the proposed symmetric polynomial $R_0$ satisfies
+\[
+ R_0(X,X^q)=(X^{q^2}-X)G(X)/S(X).
+\]
+To certify the rational reconstruction put $d=\deg S$ and
+$N=q^2+q+d+1=324378$. Working modulo $t^N$ we verify
+\[
+ \big(t^dS(x)\big)\big(t^q\delta\big)=t^{q+d}G(x).
+\]
+Indeed this implies that
+$(x^{q^2}-x)(S(x)\delta-G(x))$ has strictly positive $t$-order.
+This expression is also the polynomial
+$S(x)R(x,x^q)-(x^{q^2}-x)G(x)$ in $x$ and must vanish, since
+$x$ has a pole. Finally $R-R_0$ is divisible by $Y-X^q$ and by
+$X-Y^q$ by symmetry. These relatively prime factors have product
+of bidegree $(q+1,q+1)$, forcing equality. No bound for the
+denominator of a putative rational expression for $\delta$ is
+needed in this verification.
+
+The file \path{codex71_logs/phi_rat.json} contains the coefficients
+of $G,S$ in increasing order. The script \path{phi.py} uses
+$t j(t)=E_4(t)^3/\prod_{i\ge1}(1-t^i)^{24}$ and computes $t^q\delta$
+by subtraction modulo $q^2$ before dividing by $q$. It evaluates
+$S,G$ by blocks of at most $25$ powers of $t j(t)$. All floating-point
+matrix products in this step are sums of nonnegative integer
+products bounded in total by $25(q-1)^2<2^{53}$.
+
+
+\subsection{Ordinary representatives and their residue fields}
+
+We use $y^2=x^3-3kx-2k$ with $k=j/(j-1728)$ except for $D=-4$,
+where we use $y^2=x^3+x$. Write $t$ for the trace of
+$F=\operatorname{Frob}_q$ on this model, $e$ for its order on
+$E[p]$, and $u$ for the ordinary CM lift of $\bar j$ reduced
+modulo $q^2$. Here all the invariants are rational over $\mathbf F_q$.
+\[
+\begin{array}{r|r|r|r|r}
+ D&\bar j&t&e&u\\\hline
+ -4&21&26&72&1728\\
+ -8&34&42&72&8000\\
+ -16&151&26&72&287496\\
+ -20&466&-36&36&160924\\
+ -20&354&36&36&131793\\
+ -32&275&42&72&118627\\
+ -32&162&-42&72&5852\\
+ -43&393&-13&36&102813\\
+ -91&458&1&6&57358\\
+ -91&100&-1&3&72932
+\end{array}
+\]
+The script \path{cases.py} uses PARI/GP for the class polynomials,
+factorizations and traces. In \path{verify_cm.py}, complex balls
+enclose the coefficients of the products over reduced primitive
+positive forms at precisions $192$ and $384$ bits. Each enclosure
+determines a unique integer. The resulting class polynomials
+agree with those from PARI/GP. The reductions are separable and
+the lifts are obtained by Hensel's lemma. We also count each
+curve directly using the quadratic character.
+
+For each order, $p$ is inert and $q$ split, with both prime to
+the conductor. Since $q\equiv1\bmod p$, $F$ acts on $E[p]$ with
+characteristic polynomial $X^2-tX+1$, irreducible in every row.
+Its centralizer is the CM algebra modulo $p$, since the latter
+commutes with $F$ and has dimension two. Write
+$J_0=c(2F-tI)$ with $c^2(t^2-4)=7\bmod p$. Taking a nonzero
+$V$ and $U=J_0V$ puts $J_0$ in the form
+$\left(\begin{smallmatrix}0&1\\7&0\end{smallmatrix}\right)$.
+The inner point is fixed by $F$. We verify the action on the
+chosen torsion points and compute their actual Weil pairing.
+
+Set $r=e$ when $e$ is odd and $r=e/2$ otherwise. When $e$ is
+even one has $F^r=-I$, and twisting by a nonsquare $\Delta$ in
+$\mathbf F_{q^r}$ makes the full $p$-torsion rational there.
+Use $\Delta=1$ when $e$ is odd. On the twisted curve with
+coefficients $\Delta^2a,\Delta^3b$, Frobenius on the original
+curve acts by applying $q$-power Frobenius to the coordinates
+and scaling by $\rho^2,\rho^3$ with $\rho=\Delta^{(1-q)/2}$.
+For weight-one slopes this gives $x\mapsto\rho x^q$,
+and weight-two products are divided by $\Delta$ when returned
+to the original curve.
+
+\paragraph{Outer orbits for $-8,-20,-32$.}
+A trace-zero element of norm $2,5,8$, respectively, in the order
+acts on $E[p]$ by a nonzero multiple of $J_0$. The anticommuting
+structures are precisely the classes modulo sign of
+\[
+       J=\begin{pmatrix}a&b\\-7b&-a\end{pmatrix},
+       \qquad a^2-7b^2=7.
+\]
+Here $b\ne0$. For each invariant the $36$ classes split under
+conjugation by $F$ into the following orbits. The script
+\path{outer.py} enumerates them and checks the periods of their
+projective coordinates.
+\[
+\begin{array}{r|c|c|l}
+ D & r & \text{orbit length} & \text{representatives }(a,b)\\\hline
+ -8,-32 &36&18&(1,29),(1,42)\\
+ -20&18&9&(1,29),(1,42),(7,19),(7,52)
+\end{array}
+\]
+The basis $(JV,V)$ has determinant $b$ relative to $(U,V)$,
+so its pairing is the original pairing raised to $b$.
+The field moduli in degrees $36,18$ are $X^{36}+X^9+2$ and
+$X^{18}+X^9+1$ respectively. The two, eight and four closed
+points for $-8,-20,-32$ account for $180$ geometric points.
+
+\subsection{Power sums in a target disc}
+Let $\sigma$ denote arithmetic $q$-Frobenius and $P$ the
+canonical lift of an ordinary CM point in the table, with
+invariant $u$ now taken in $\mathbf Z_q$. The two idempotents
+of the split completed CM order separate the two height-one
+parts of the $q$-divisible group, which gives canonicity.
+The connected horizontal isogeny lifts Frobenius and its dual
+returns to the original point, since their composition is
+scalar on the Cartan structure. Prime-to-$q$ level structures
+lift uniquely on the canonical elliptic curve after fixing an
+identification on the special fibre.
+
+Sum over the whole closed point before grouping the images by
+target. In the disc of $P$ one image comes from $\sigma^{-1}P$
+by the connected quotient. The other $q$ come from $\sigma P$
+by the remaining quotients, all of which specialize to the
+dual Frobenius quotient. Since $\sigma u=u$, the two sources
+have the same $j$-invariant even for outer points of degree
+$9$ or $18$. The connected image of $\sigma P$ that was
+excluded has invariant $u$, as does its replacement from
+$\sigma^{-1}P$. Thus the monic polynomial of the $q+1$
+displacements $s_i$ in $X=j-u$ is simply
+\[
+                 \Phi_q(u,u+X).
+\]
+Two displacements are zero by the horizontal isogenies. At
+$D=-4$ the inner Cartan is preserved by the order-four
+automorphisms, so $j-u$ remains a parameter on the coarse curve.
+
+Write $\prod_i(1-s_i Z)=1+\sum_{m\ge1} b_m Z^m$. Its nonconstant
+coefficients are divisible by $q$ by reduction, and $b_{q+1}=0$.
+Taking the formal logarithm gives
+$-\sum_i s_i^m/m\equiv b_m\bmod q^2$ for all $m\ge1$ with
+$b_m=0$ beyond the degree, because $a-v_q(a)\ge2$ for $a\ge2$.
+Integrating from $P$ within the disc and using the sign of $-T_q$
+gives the contribution of the entire closed point to the row
+of the divisor logarithm as
+\[
+ \operatorname{Tr}_{\kappa(\bar P)/\mathbf F_q}
+ \sum_{m=1}^{q}\frac{b_m}{q}[X^{m-1}](\omega/dj).
+\]
+The trace uses the full residue field of the point. The formula
+uses only the modular polynomial and $u$ modulo $q^2$.
+
+\subsection{Jets and checks}
+For the standard $j$-model the conversion of a weight-two value
+to $\omega/dj$ is multiplication by $1/(12j)$. For $D=-4$
+use $y^2=x^3+x+w$, so
+\[
+ X=j-1728=-11664\,w^2/(1+27w^2/4).
+\]
+The conversion factor $-E_4/(jE_6)$ is
+$(1+27w^2/4)/(31104w)$. The numerator of the weight-two
+expression is odd in $w$ by the extra automorphism.
+We keep $1138$ coefficients in $w$ and use
+$w^2=X/(-11664-27X/4)$ before applying the weights.
+Elsewhere $569$ coefficients suffice.
+
+Lift each torsion generator $P$ by Newton iteration on
+$x([32]P)=x([39]P)$, with unit derivative
+$(32y([32]P)-39y([39]P))/y(P)$. Check $[35]P=-[36]P$ after
+lifting. For the sums $S_m$ of slopes in the additions through
+$mP$, the weight-one values are
+$e(P)=-(S_{35}+S_{36})/71$ and $e(mP)=m e(P)+S_m$.
+The modular products are contracted with the tangent, logarithm
+and Cartier weights in a power basis of the torsion field.
+
+Only a representative of each $F$-orbit of nonzero torsion labels
+is needed for the main calculation. For an inner sum, $F$ has
+norm one in the Cartan algebra and the shell factors are
+unchanged along each orbit. Thus a full orbit contributes $e/r$
+times the trace over the degree-$r$ field. For an outer sum,
+identifying a label with its negative gives a factor two, while
+tracing from degree $r$ instead of $r/2$ contributes another
+factor two that must be divided out. These factors cancel.
+Simultaneous change of the two labels $F^i A,F^j B$ to
+$A,F^{j-i}B$ within each paired term is legitimate under the
+trace, since the matrix of $x\mapsto\rho x^q$ preserves
+$(x,y)\mapsto\operatorname{Tr}(xy/\Delta)$ and the functional
+weights lie in the ground field. The code checks this identity.
+In the floating-point matrix products each sum of nonnegative
+integers before reduction is bounded by
+$1138\cdot36^2\cdot568^3<2^{53}$.
+
+For the trace $a$ of a tangent row and the trace $b$ of the row
+at exponent $568$, Cartier gives $aT_{569}=b$. This follows
+by tracing the inverse-Frobenius twist of that coefficient.
+Since $T_{13}$ commutes with $T_{569}$, we can multiply both
+sides on the right by $T_{13}^i$ for $0\le i<181$. The resulting
+linear systems have rank $181$ at every one of the ten inner
+points. All ten give the same $T_{569}$, and the fourteen outer
+trace rows satisfy the same relation. The trace of $T_{569}$
+is $268$ and $\det(I-T_{569})=358$ modulo $569$.
+Each of the seven inner and three outer sums has cyclic rank
+$181$ under $T_{13}$. As cross-checks, if $o_D$ denotes the
+outer logarithm, the computed rows satisfy all three identities
+\[
+  v_{-4}(T_2-I)=2v_{-16},\qquad
+  v_{-8}(T_2-I)=v_{-32},\qquad
+  o_{-8}(T_2-I)=o_{-32}.
+\]
+
+The first octic map in \path{codex71_curve/j0.json} recovers
+the expected invariant from every one of these $24$ closed
+representatives. At $D=-4,-8,-16,-43$ the tangent, logarithm
+and Cartier rows also agree entrywise with the independent
+implicit-curve calculation.
+
+The script \path{check_outer.py} provides a second evaluation.
+It uses the basis $(JU,U)$ of determinant $7b$, translates
+$\Phi_q$ by the binomial formula, and expands all $2520$
+nonzero labels modulo sign before the trace contractions. It
+shares the torsion lift, generates the label series by inverse
+Frobenius in reverse orbits, and checks a sample directly.
+It compares the lift, all $569$ weights and the tangent,
+logarithm and Cartier rows for each closed representative. All $14$ lifts,
+$7966$ weights and $7602$ row entries agree.

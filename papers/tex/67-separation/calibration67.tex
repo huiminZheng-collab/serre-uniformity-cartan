@@ -1,0 +1,30 @@
+\paragraph{An independent check using two known reductions.}
+This recovers the same sieve without any absolute pairing or
+cyclotomic series calculation. The discriminants $-4,-16$
+give singleton fibres at $269$, with raw readings in columns
+$2,4,8$ equal to $(3,36,7)$ and $(36,65,49)$, respectively.
+All are nonzero, hence either reference generates each global
+unit line. By \eqref{eq:coefficient67} the vanishing
+$\Gamma_{8,53}(0)=0$ at $-4$ therefore forces $\Gamma_8=0$
+at every rational point, since the multiplier $d$ is nonzero.
+For $k=2,4$ use the reference $y$ on the corresponding component,
+with parameter $0$ on $53$ and $2$ on $66$. Constancy up to
+sign of $d$ in Lemma~\ref{lem:elliptic67} gives
+\[
+ \lambda(W_k(P))=\lambda(W_k(y))
+     \frac{\Gamma_k(P)}{\Gamma_k(y)}.
+\]
+The two denominators are $58,20$ at $-4$ and $25,53$ at $-16$.
+In order of increasing parameter on $53$ and then on $66$, the
+seven necessary raw pairs are
+\[
+ (3,36),\ (54,43),\ (36,65),\ (26,7),\
+ (62,35),\ (41,45),\ (28,34).
+\]
+The table gives $68$ matches for the first entry and four for
+both. Even if one treats the ratio of norm multipliers to that
+at $-4$ as arbitrary in $\mathbf F_{67}^\times/\{\pm1\}$
+at each input, multiplying the predicted values relative to
+$-4$ by the corresponding $k$th powers gives $1908$, then $34$,
+then four matches upon using columns $2,4,6$.
+All these counts are verified by \path{codex67_elliptic/elliptic67.py}.

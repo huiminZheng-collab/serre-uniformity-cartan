@@ -1,0 +1,277 @@
+\section{Logarithm packets at level 47}\label{app:CMlogs47}
+
+Put \(q=283\), \(B_q=(q+1)-T_q\), and write
+\(v(Y)=\overline{q^{-1}\log_J[B_qY]}\) as a row of length 73.
+Here \(Y\) may be any of the complete unramified Frobenius orbits
+used below. A packet consists of the CM points of a given type
+above a single orbit of \(j\)-invariants. The distinction matters
+in both directions. One orbit of \(j\)-invariants can support
+several Cartan structures, and two different CM lifts can reduce
+to the very same Cartan point. We use \(Y_D\) for the sum of all
+inner CM points of discriminant \(D\), and \(O_D\) for the
+corresponding outer sum when the prescribed endomorphism has
+trace zero. We form the sums before applying fixed-divisor
+multiplicities.
+
+\subsection{Ordinary points and the three auxiliary divisors}
+The following are the nonelliptic inner points with
+\(j\in\mathbf F_q\) and ordinary reduction. Entries in the second
+column are residues. The first three rows are used for the mixed
+heights and the last four for the fixed divisors.
+\[
+\begin{array}{r|l|r}
+ D&j\bmod q&\text{degree of the torsion field over }\mathbf F_q\\
+ \hline
+ -267&18,234&48\\
+ -403&4,79&48\\
+ -907&71,181,225&24\\
+ -8&76&24\\
+ -12&230&24\\
+ -27&143&24\\
+ -72&102,253&24
+\end{array}
+\]
+Indeed \(4q=8^2+4\cdot267=27^2+403=15^2+907\), so \(q\)
+splits principally for each auxiliary order. We sum the
+contributions of all branches in each row separately. For each
+of the three resulting rows \(v(Y_D)\) the matrix of rows
+\(v(Y_D)T_5^i\), \(0\le i<73\), has rank 73 modulo \(q\).
+
+Here is the entire nonrational ordinary part. We give the degree
+\(d\) of the residual \(j\)-invariant, the degree \(f\) of the
+point on the Cartan curve and the degree \(L\) of the field used
+to compute its torsion basis, all over \(\mathbf F_q\). The last
+column is the multiplicity in the indicated fixed divisor.
+\[
+\begin{array}{r|c|rrrrr}
+ D&\text{type}& n&d&f&L&\text{mult.}\\
+ \hline
+ -48&\text{inner}&13&2&2&12&2\\
+ -56&\text{inner}&15&4&4&16&2\\
+ -79&\text{inner}&22&5&5&120&2\\
+ -84&\text{inner}&22&2&2&8&2\\
+ -84&\text{inner}&22&2&2&8&2\\
+ -20&\text{outer}&5&2&46&46&1\\
+ -88&\text{outer}&22&2&46&46&1
+\end{array}
+\]
+The two factors for \(-84\) are \(X^2+59X+204\) and
+\(X^2+140X+219\). These seven closed points contribute
+107 geometric points and degree 122 with multiplicities.
+
+To justify the identification, take the model
+\(E_j:y^2=x^3-3kx-2k\), \(k=j/(j-1728)\).
+The ordinary endomorphism algebra is the given quadratic field.
+The CM order specializes optimally. Indeed any strict enlargement
+would make an element newly divisible by a prime \(\ell\) of
+the conductor, with \(\ell\ne q\). Vanishing of this element on
+all of \(E[\ell]\) would hold also before specialization by finite
+\'etaleness, contradicting the original endomorphism order.
+On \(E_j[47]\) take \(F\) to be \(q^d\)-Frobenius and \(t\)
+its trace. We verify on a basis \((FV,V)\) that
+\[
+ F=\begin{pmatrix}t&1\\-1&0\end{pmatrix},\qquad
+ H=2F-tI,\qquad H^2=(t^2-4)I\ne0,
+\]
+using \(q\equiv1\bmod47\). Thus \(H\) spans the trace-zero
+line of the CM algebra modulo 47. For an inner point take
+\(J=cH\) with \(J^2=5I\), up to sign. For the two outer
+discriminants the required endomorphism is
+\(\pm\sqrt{-n}\), a nonzero multiple of \(H\) on torsion.
+Enumerating \(J^2=5I\), \(JH=-HJ\), modulo sign gives 23
+structures. In each case \(F\) has order 23 and its conjugation
+action is one cycle on these structures. This proves \(f=46\).
+
+\subsection{Supersingular packets}
+We use the following elements of the CM orders, specified by
+norm \(n\) and absolute trace \(t\). This table is for the
+nonelliptic supersingular part. The first eight entries are inner,
+the remaining six outer.
+\[
+\begin{array}{c|rrrrrrrr|rrrrrr}
+ |D|&7&16&28&24&36&51&59&63&11&44&15&60&40&52\\
+ \hline
+ n&2&5&7&6&10&13&15&22&11&11&15&15&10&13\\
+ t&1&2&0&0&2&1&1&5&0&0&0&0&0&0
+\end{array}
+\]
+For \(-11,-15\) the chosen element generates a suborder of
+index two, which gives the same algebra on \(47\)-torsion.
+All the underlying residual \(j\)-invariants lie in
+\(\mathbf F_{q^2}\). On these nonelliptic models, \([q]\)
+is purely inseparable of degree \(q^2\), so \(q^2\)-Frobenius
+agrees with \([q]\) up to an automorphism, hence up to sign.
+We work over \(\mathbf F_{q^4}\) and check that the chosen
+torsion basis gives \(47^2\) distinct points.
+
+To recover the specialized CM action we enumerate all chains
+of prime-degree isogenies of norm \(n\) in a fixed order of
+the prime factors. The norms here are squarefree, so every
+kernel occurs. At a step of degree \(\ell\) we check that the
+division polynomial gives \(\ell+1\) distinct cyclic subgroups.
+For odd \(\ell\) we group the roots by doubling, since \(2\)
+generates \(\mathbf F_\ell^\times/\{\pm1\}\) for the odd
+primes in this table. At \(\ell=2\) we use the three roots
+of the cubic. For each kernel we check that the reduced
+V\'elu map \(f=N/H_0\) has degree \(\ell\) and satisfies
+\[
+ (N'H_0-NH_0')^2(x^3+Ax+B)
+ =H_0(N^3+A'NH_0^2+B'H_0^3).
+\]
+Thus \((f,yf')\) maps the source to the claimed elliptic curve.
+At the last step we include all isomorphisms back to the source
+up to sign. The determinant on torsion must be \(n\bmod47\),
+and the absolute trace is determined by its residue up to sign
+since \(4\sqrt n<47\). The specialized CM element occurs in
+this enumeration by good reduction.
+
+For every matrix surviving these tests require that
+\[
+ J=\begin{pmatrix}c&h\\ (5-c^2)/h&-c\end{pmatrix},
+ \qquad c\in\mathbf F_{47},\quad 1\le h\le23,
+\]
+commute with it in the inner case and anticommute in the outer
+case. The range for \(h\) gives one representative per sign
+because \(5\) is a nonsquare. The common solutions still number
+one and 23 respectively, the counts for a single CM matrix.
+Thus the result is independent of the choice of isogeny chain.
+The 18 packets give 292 geometric occurrences. Comparison in
+all 95 projective coordinates gives seven distinct rational
+points and 142 closed points of degree two.
+
+\subsection{Matching the lifts and evaluating the logarithms}
+We isolate every coefficient of the 29 ring class polynomials
+by complex interval evaluation on reduced primitive quadratic
+forms. The CM roots are simple modulo \(q\) within each
+polynomial, so we lift them by Hensel's lemma modulo \(q^2\).
+The transported level structure lifts uniquely on prime-to-\(q\)
+torsion. Write \(\sigma\) for arithmetic Frobenius, fix a target
+\(y\), set \(u_i=j(\sigma^i y)\), and use \(X=j-u_0\).
+For an ordinary orbit the horizontal kernel reducing to the
+connected subgroup takes \(\sigma y\) to \(\sigma^2y\).
+Indeed its quotient has the same CM order, its reduction is
+the Frobenius image and the lift with this reduction and order
+is unique. The other horizontal kernel takes \(\sigma y\)
+to \(y\) by duality. Exactly one of the \(q+1\) lines in
+characteristic zero reduces to the connected subgroup.
+The other \(q\) specialize to the unique \'etale subgroup and
+their images all reduce to \(y\) with its Cartan structure.
+Over the complete orbit the forward images cancel one copy
+of the orbit in \(B_qY\). We therefore use the monic polynomial
+\[
+ P_y(X)=\frac{\Phi_q(u_1,u_0+X)}{u_0+X-u_2}.
+\]
+For the outer points of degree 46, \(u_2=u_0\) although
+\(\sigma^2 y\ne y\). This is why we divide out exactly one
+linear factor. For rational ordinary points we may equivalently
+keep the full polynomial since the extra displacement is zero.
+
+At a supersingular point there is a unique subgroup of order
+\(q\) on reduction and \(\sigma^2\) fixes the complete residual
+point. Thus all \(q+1\) images from the conjugate source reduce
+to the target and we use \(P_y(X)=\Phi_q(u_1,u_0+X)\).
+We check the symmetric monic table for \(\Phi_q\bmod q^2\)
+by the Kronecker congruence and by substitution of \(j(t)\)
+and \(j(t^q)\) from exponent \(-80656\) to the constant term.
+Indeed the difference of two candidates is \(qR\) of bidegree
+at most \((q,q)\). The Laurent test forces \(R(X,X^q)=0\)
+over \(\mathbf F_q\), since a nonzero polynomial in \(j(t)\)
+has a nonzero polar or constant term. By symmetry the relatively
+prime polynomials \(Y-X^q\) and \(X-Y^q\) both divide \(R\).
+Their product exceeds the bidegree bound.
+
+For the displacements \(s_i\) given by the roots of \(P_y\), put
+\(\prod_i(1-s_iT)=1+\sum_m a_mT^m\). Every \(a_m\) is divisible
+by \(q\) in the unramified ring. Taking the formal logarithm
+gives \(-\sum_i s_i^m/m\equiv a_m\bmod q^2\) for all \(m\ge1\),
+since \(r-v_q(r)\ge2\) for \(r\ge2\). This handles the
+denominator at \(m=q\) and the whole tail beyond \(\deg P_y\).
+The integrals converge since the displacements have positive
+valuation. The minus sign on the images in \(B_q\) therefore gives
+\[
+ L_y(\omega)=\sum_{m=1}^{\deg P_y}(a_m/q)[X^{m-1}](\omega/dj)
+ \pmod q,\qquad v(Y)=\sum_{y\in Y}L_y.
+\]
+The individual \(L_y\) refer to the matched target discs. Only
+the orbit sum is used as the logarithm of the rational divisor
+class. The weight \(a_{284}/q\) is nonzero modulo \(q\) in all 18 nonelliptic
+supersingular packets, so 284 coefficients are needed.
+
+For the nonelliptic torsion lifts we solve \(x([a]P)=x([b]P)\), taking
+\((a,b)=(32,15)\) on the seven nonrational ordinary orbits
+and \((24,23)\) elsewhere. The derivative of the difference
+with respect to \(x(P)\) is
+\((a\,y([a]P)-b\,y([b]P))/y(P)\), a unit at the solution.
+We verify \([24]P=-[23]P\). With \(S_m\) the sum of the
+successive addition slopes, the weight-one addition law gives
+\(47E_1(P)=-(S_{23}+S_{24})\). We take the basis \((JV,V)\),
+compute its Weil pairing, and project the 95 weight-two products
+to the 73 regular differentials. For \(z=j+X\) with \(j\)
+the residual value, the model with coefficients
+\(-3k\delta^2,-2k\delta^3\), \(k=z/(z-1728)\), requires
+the differential factor \(1/(12z\delta)\).
+
+In the inner ordinary calculation \(F\) has norm one, so the
+Fourier weights are constant on its orbits of nonzero labels.
+The trace of one representative accounts for all labels in
+that orbit and all conjugates of \(j\). For the nonrational
+inner rows, if \(e\) is the order of \(F\), we use a nonsquare
+twist \(\delta\) over degree \(L=de/2\) since \(F^{e/2}=-I\).
+The trace must then be doubled since opposite labels give the
+same product. In the two ordinary outer cases we take all 1104
+representatives modulo sign and double their degree-46 traces.
+These traces already sum over the full Cartan orbit. For the
+supersingular packets the pointwise test on the vector of
+differentials is
+\[
+ [X^{q-1}](\omega/dj)=\bigl((\omega/dj)(y)T_q\bigr)^{(q)},
+\]
+where the exponent means entrywise Frobenius. We also check
+Frobenius compatibility of the logarithm contributions and
+tangents. On an orbit sum this Cartier test loses its twist.
+
+\subsection{The collision and the elliptic points}
+The only repetition among the 292 occurrences is a rational
+outer point of \(O_{-44}\) and \(O_{-52}\) over \(j=122\).
+Its two lifts have \(j\)-values \(30403\) and \(5499\) modulo
+\(q^2\), differing by \(88q\). With \(e\) the common tangent
+row, the small integral between the lifts, followed by \(B_q\),
+gives
+\[
+ L_{-44}-L_{-52}=88e(I-T_q)\pmod q .
+\]
+We check all 73 entries. Residues at this point add on the
+special fibre, whereas the two logarithm computations use
+their respective lifts. The inner point of discriminant
+\(-28\) over the same \(j\) is distinct.
+
+At \(j=0,1728\) the inner structure is preserved by the full
+automorphism group, so \(j-j_0\) is a coarse parameter. Counting
+the horizontal and descending kernels on the two CM curves
+gives, with \(v_D=v(Y_D)\),
+\begin{align*}
+ v_{-3}(T_3-I)&=3v_{-27},& v_{-3}T_2&=3v_{-12},\\
+ v_{-4}T_3&=2v_{-36},& v_{-4}(T_2-I)&=2v_{-16}.
+\end{align*}
+For example at \(-4\) the four kernels of order three give
+two classes of discriminant \(-36\), each twice. The matrices
+\(T_3-I\) and \(T_3\) are invertible modulo \(q\). We solve
+the left equations, check the right equations and compare both
+rows with the direct coarse-curve calculation.
+
+For a further check at \(-4\) we use \(y^2=x^3+x+B\) and the
+Cartan commuting with \((x,y)\mapsto(-x,iy)\), \(i^2=-1\).
+Set \(U=B^2\), \(X=j-1728\). Then
+\(U=X/(-11664-(27/4)X)\). The 568 coefficients in \(B\) of
+each weight-two form vanish in even degrees. Writing the form
+as \(BF(U)\) gives \((1+27U/4)F(U)/31104\) after division of
+its differential by \(dj\). Substitution gives 284 coarse
+coefficients and recovers the same \(v_{-4}\) without either
+Hecke equation.
+
+In total the six fixed divisors use \(6+107+291+1=405\)
+distinct residual geometric points, or \(6+7+149+1=163\)
+closed points. The three auxiliary divisors are additional.
+The files \texttt{codex47\_geom\_verify/bridge.py} and
+\texttt{codex47\_fixed\_verify/join.py} check the matching of
+lifts and weights and the assembly of all 29 rows, respectively.

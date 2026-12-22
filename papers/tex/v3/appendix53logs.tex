@@ -1,0 +1,156 @@
+\section{Logarithm packets at level 53}
+\label{app:CMlogs53}
+In this section \(q=107\) and \(v(Y)\) denotes the row vector
+\(\overline{q^{-1}\log_J[(q+1-T_q)Y]}\) for a rational divisor \(Y\).
+We write \(Y_D\) for the full inner CM divisor of discriminant \(D\)
+and \(O_D\) for the full outer divisor attached to a trace-zero
+endomorphism. The occurrences in the five fixed divisors use the
+following data. The last column counts geometric points before
+the fixed-divisor multiplicities and before repetitions between
+correspondences.
+\[
+\begin{array}{llr}
+\hline
+\text{reduction and type}& |D|&\#\\
+\hline
+\text{ordinary, inner}&8,20,31,51&8\\
+\text{ordinary, outer}&7,24,28&104\\
+\text{supersingular, inner}&3,12,19,23,27,35,39,48&15\\
+\text{supersingular, outer}&11,40,44,52&208\\
+\hline
+\end{array}
+\]
+For the height pairing we also use three inner divisors of
+discriminants \(-103,-403,-67\), with respectively five, two and
+one ordinary branches. We check the 22 class polynomials both
+by complex interval evaluation on reduced primitive binary quadratic
+forms, isolating a unique integer for every coefficient, and by
+PARI/GP. Each polynomial separately is squarefree modulo \(q\).
+Several distinct discriminants give the same supersingular
+\(j\)-invariant. The following checks keep the Cartan structures.
+
+\paragraph{Ordinary reduction.}
+On \(E_j:y^2=x^3-3kx-2k\), \(k=j/(j-1728)\), let \(F\) be Frobenius
+over the field of definition of \(j\), of degree \(d\) over
+\(\mathbf F_q\). On the basis \((FV,V)\) of \(E_j[53]\) its matrix is
+\(\left(\begin{smallmatrix}t&1\\-1&0\end{smallmatrix}\right)\),
+where \(t\) is its trace modulo \(53\). We check the basis and
+Frobenius relation on the points themselves. The ordinary
+endomorphism algebra is the CM field and the order specializes
+optimally. Indeed a strict enlargement would make an element
+of the order newly divisible by a prime \(\ell\) of the conductor,
+necessarily different from \(q\). The element would then kill
+\(E[\ell]\) also before reduction, a contradiction.
+Since \(2F-tI\) is nonzero modulo \(53\) in all these calculations,
+it spans the trace-zero line of the specialized CM algebra on
+\(53\)-torsion. The inner structure comes from its centralizer.
+The outer structures are the matrices \(J\), up to sign, with
+\(J^2=2I\) and \(J(2F-tI)=-(2F-tI)J\). For each of
+\(D=-7,-28,-24\), conjugation by \(F\) on these 26 matrices
+has two cycles of length 13. Thus \(O_{-24}\) has two closed points
+of degree 26, and each of \(O_{-7},O_{-28}\) has two of degree 13.
+In particular the input for \(O_{-28}\) is
+\(16581375\equiv13\bmod107\); the trace on this model is \(20\)
+and \(20^2-4q=-28\).
+
+\paragraph{Supersingular reduction.}
+Away from \(j=0\), the matrices identifying the CM action are
+computed on \(53\)-torsion over \(\mathbf F_{q^4}\). The following
+norms \(n\) and absolute traces \(t\) specify the elements used.
+\[
+\begin{array}{c|rrrrrrrrrrr}
+ |D|&12&19&27&23&35&39&48&11&44&40&52\\
+ \hline
+ n&3&5&7&6&9&10&13&11&11&10&13\\
+ t&0&1&1&1&1&1&2&0&0&0&0
+\end{array}
+\]
+The chosen element generates the order, or a suborder of index
+two for \(D=-11\), which suffices modulo \(53\). We exhaust
+chains of prime-degree isogenies of the indicated norm in one
+fixed order of prime factors. For every possible kernel of order
+\(\ell\) the rational function \(f=N/H\) giving the map
+\((x,y)\mapsto(f(x),yf'(x))\) is checked for degree \(\ell\)
+and by the polynomial identity
+\[
+ (N'H-NH')^2(x^3+Ax+B)=H(N^3+A'NH^2+B'H^3).
+\]
+We take all isomorphisms back to the original curve, modulo sign.
+The trace test on torsion determines the actual trace up to sign
+since \(4\sqrt n<53\). The returning chains for \(n=9\) with
+scalar composite have absolute trace \(6\), hence do not pass
+the test. The resulting set contains the specialization of the
+CM element. Requiring \(J\) to commute, respectively anticommute,
+with every matrix in the set gives precisely one inner structure,
+respectively 26 outer structures. These exhaust the required
+structures, since each single matrix already gives this count.
+The 222 nonelliptic supersingular geometric points split into
+eight rational points and 107 closed points of degree two.
+
+\paragraph{The matched power sums.}
+For ordinary points let \(\sigma\) denote arithmetic Frobenius
+on the unramified CM lifts. The quotient by the connected
+horizontal kernel reduces to Frobenius and takes a lift
+\(\sigma y\) to \(\sigma^2 y\), by the uniqueness of the
+ordinary CM lift with this order and the unique lifting of the
+prime-to-\(q\) level structure. In the sum over a complete orbit
+these images cancel one copy of the orbit. Thus at \(y\), with
+\(u=j(y)\), use the roots in \(X\) of
+\[
+ \frac{\Phi_q(j(\sigma y),u+X)}{u+X-j(\sigma^2 y)}.
+\]
+All remaining \(q\) images reduce to \(y\) by the transpose
+Frobenius branch. The division is valid even when the two
+horizontal targets have the same \(j\)-invariant and different
+Cartan structures. At the supersingular points use the entire
+polynomial \(\Phi_q(j(\sigma y),u+X)\), as the order-\(q\)
+subgroup on reduction is unique and the square of Frobenius
+acts projectively trivially in the models used here.
+
+For the resulting roots \(s_i\), put
+\(\prod_i(1-s_i T)=1+\sum_m a_mT^m\). The \(a_m\) are divisible
+by \(q\) in the unramified ring. Taking the formal logarithm gives
+\[
+ -\frac1m\sum_i s_i^m\equiv a_m\pmod{q^2}
+ \qquad(m\ge1),
+\]
+since \(r-v_q(r)\ge2\) for \(r\ge2\). This also controls
+\(m=q\) and the whole tail where \(a_m=0\). The contribution
+to \(v(Y)\) at a differential \(\omega\) is the sum over the
+orbit of
+\(\sum_m (a_m/q)[X^{m-1}](\omega/dj)\bmod q\).
+We check \(\Phi_q\bmod q^2\) by substitution of \(j(t),j(t^q)\)
+from exponent \(-11664\) to the constant coefficient. Two
+symmetric monic candidates satisfying the Kronecker congruence
+differ by \(qR\) with bidegree at most \((q,q)\). The test gives
+\(R(X,X^q)=0\) modulo \(q\). By symmetry both \(Y-X^q\)
+and \(X-Y^q\) divide \(R\), forcing \(R=0\) modulo \(q\).
+
+\paragraph{Jets and comparison.}
+Lift the torsion by solving \(x([32]P)=x([21]P)\) in the ordinary
+case and \(x([27]P)=x([26]P)\) in the supersingular case.
+For \(a+b=53\) the derivative of the difference with respect
+to \(x(P)\) is
+\((a\,y([a]P)-b\,y([b]P))/y(P)\), a unit at the solution.
+We verify \([26]P=-[27]P\) and use the addition formula for
+weight-one Eisenstein series. At \(j=0\) the order-three
+automorphism singles out the inner structure. Use
+\(y^2=x^3+Ax+1\), \(X=A^3\), \(j=256X/(1+4X/27)\).
+The 324 coefficients checked in the stack parameter \(A\) vanish
+outside exponents \(3r+2\). For a weight-two form \(A^2F(X)\)
+the differential divided by \(dj\) is
+\(F(X)(1+4X/27)/4608\). Substituting \(X=j/(256-4j/27)\)
+gives all 108 required coefficients on the coarse curve.
+
+After expanding Frobenius orbits, all 335 geometric points agree
+in the 121 projective coordinates with the corrected fixed-support
+table. In addition to the Cartier and tangent tests, the following
+identities hold in all 96 coordinates, where \(v_D=v(Y_D)\):
+\begin{align*}
+ v_{-3}T_2&=3v_{-12},&
+ v_{-3}(T_3-I)&=3v_{-27},\\
+ v(O_{-11})T_2&=v(O_{-44}),&
+ v(O_{-7})(T_2-2I)&=v(O_{-28}).
+\end{align*}
+See \texttt{codex53\_log\_verify/audit.out} for the calculation
+and the CM orbit comparisons.

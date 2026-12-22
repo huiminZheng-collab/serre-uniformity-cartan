@@ -1,0 +1,16 @@
+-8 0.23 weights [(69, 0), (21, 0), (222, 0)] (239, 0)
+-8 7.26 torsion jets (2664, 294, 2) lambda^2 [289, 54]
+-8 8.58 contracted logs
+-8 9.91 contracted Cartier
+PASS 31 direct FLINT convolution pairs
+-8 10.75 all contractions
+-8 10.81 Cartier PASS
+PASS changed torsion basis -8 36
+-20 0.16 weights [(143, 130), (62, 92), (3, 44)] (97, 0)
+-20 5.91 torsion jets (2664, 294, 2) lambda^2 [289, 54]
+-20 6.89 contracted logs
+-20 7.97 contracted Cartier
+PASS 31 direct FLINT convolution pairs
+-20 8.64 all contractions
+-20 8.69 Cartier PASS
+PASS changed torsion basis -20 38

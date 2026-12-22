@@ -1,0 +1,42 @@
+\begin{proof}[Proof of Theorem~\ref{main}]
+For the three indices $a,b,c$ in a row we display the
+coefficients of $Z_{ab},Z_{ac}$ in that order. All entries
+are in $\F_q$. The last column is $L_1Q_2-L_2Q_1$.
+\[
+\begin{array}{r|c|c|c|c|c|r}
+D&(a,b,c)&\nu&H&L&Q&\det\\\hline
+-4&6,7,8&204,53&204,0&0,53&145,133&116\\
+-16&2,6,7&48,231&55,15&262,216&247,173&44\\
+-19&2,6,8&78,135&185,52&162,83&164,261&156\\
+-163&2,7,8&28,26&203,44&94,251&143,119&41\\
+\end{array}
+\]
+Every determinant is nonzero, ruling out a common solution.
+For example in the elliptic disc the first equation forces
+$145\bar u=0$ while the second gives $53+133\bar u=0$.
+The obstruction includes $\bar u=0$, which represents all
+depths at least two after the centre itself has been removed.
+Each disc therefore contains just its known CM point.
+\end{proof}
+
+\paragraph{Reproducibility and scope.}
+The matrix calculation uses the saved coordinate and local
+data. A second computation works in the polynomial algebra
+of $T_3$, recovers the mixed functional from each of the six
+sets of $184$ equations and checks all three combinations
+of correspondences per centre. The two routes share inputs,
+including the finite-field libraries, residue tables and raw
+intersection sums. The accompanying guide distinguishes
+replay of certificates from regeneration of the input data.
+This result concerns the single prime $67$. No asymptotic
+uniformity bound is used.
+
+\paragraph{AI disclosure.}
+The arguments, programs, numerical tests, manuscript and
+internal reviews were produced by OpenAI Codex and its agents,
+using the earlier AI-assisted project notes. No independent
+human review or formal verification is claimed.
+
+\appendix
+\input{appendix67logs}
+\input{refs}

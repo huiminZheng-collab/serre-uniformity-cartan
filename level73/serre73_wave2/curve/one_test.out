@@ -1,0 +1,6 @@
+-7 in [5, 13, 20] Z [17, -77, 33] trace 0 Q 2051 =293 x 7
+-11 in [2, 13, 20] Z [25, 38, -31] trace 0 Q 6153 =293 x 21
+-28 in [2, 5, 20] Z [53, 44, -50] trace 0 Q -2344 =293 x -8
+-43 in [2, 5, 20] Z [8, 70, -53] trace 0 Q -8204 =293 x -28
+-163 in [2, 5, 20] Z [76, 90, -91] trace 0 Q 29593 =293 x 101
+READY 5 tests. Missing normalized third-kind values and fixed/center log contractions.

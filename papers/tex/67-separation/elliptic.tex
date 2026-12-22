@@ -1,0 +1,254 @@
+\subsection{The two rational charts at the level prime}
+\label{sec:elliptic67}
+In this subsection put $p=67$, $N=p^2-1$ and
+$K=\mathbf Q_{p^2}(\pi)$, with $\mathbf Q_{p^2}$ the unramified
+quadratic extension of $\mathbf Q_p$ and $\pi^N=p$. The integer
+$1728$ has residue $53$. We use the supersingular model
+\[
+ E_H:\quad y^2=x^3-3x+2pH,\qquad j(E_H)=\frac{1728}{1-p^2H^2}.
+\]
+The parameter $H$ itself need not belong to $\mathbf Q_p$.
+
+\begin{lemma}\label{lem:elliptic67}
+The map $j$ identifies $X_{\rm ns}^+(67)(\mathbf Q_p)$ as a set
+with the disjoint union of $66+p\mathbf Z_p$ and
+$1728+p^2\mathbf Z_p$. Write
+\[
+ h=(j-66)/p,\qquad t=(j-1728)/(1728p^2)
+\]
+on these respective charts. Their reductions are affine coordinates
+on the smooth opens of two distinct components of multiplicity one.
+On the second chart a model with good reduction over $\mathbf Q_p$
+exists exactly when $j=1728$ or $v_p(j-1728)$ is even.
+For the shell products $W_k$ on this chart, the reduction
+modulo $p$ in $\mathcal O_K$ can always be computed on $E_{H_0}$
+with $H_0$ unramified and $H_0^2$ lifting $\bar t$ in $\mathbf Z_p$.
+In particular the case of odd valuation uses $H_0=0$.
+\end{lemma}
+
+\begin{proof}
+Use the regular normal-crossings model of
+\cite[\S5.1, Figure 2]{HLLMP2026}. Above $1728$ this keeps
+the chain $A,G_0,H_0$ of multiplicities $33,34,1$ before the
+contraction of $G_0$ in \cite[\S3.4, Figure 6]{EdixhovenParent2022}.
+Here the component name $H_0$ is independent of the parameter
+in the statement. Away from $0,1728$, substituting
+$a=-3j/(j-1728)$, $b=-2j/(j-1728)$ in the Hasse coefficient
+$[x^{66}](x^3+ax+b)^{33}$ gives, after removing the factors
+at exceptional invariants, the supersingular polynomial
+\[
+  (j+1)(j^2+8j+45)(j^2+44j+24).
+\]
+Both quadratics are irreducible. Of the exceptional invariants
+only $1728$ is supersingular. A section meets the total special
+fibre with intersection one, hence is on an open of multiplicity one
+off the crossings. Its component is Frobenius-stable.
+Thus there are just the two possibilities $F_{66}$ and $H_0$.
+By \cite[Proposition 5.2.9 and Corollary 5.2.10]{HLLMP2026}
+the cusps specialize on $A$, and the two coordinates are as
+asserted. In particular the vertical part of
+$\operatorname{div}(j-1728)$ on the exceptional chain is
+$67G_0+2H_0$.
+
+On the first chart use the short equation with $a,b$
+given in terms of $j$. On the second take
+\[
+ H^2=\frac{1-1728/j}{p^2}=\frac{t}{1+p^2t}\in\mathbf Z_p .
+\]
+A square root lies in $\mathcal O_K$, since the unramified quadratic
+field contains square roots of $\mathbf Z_p^\times$ and
+$\sqrt p=\pi^{N/2}$. The equation $E_H$ has good reduction there.
+For $H^2\ne0$ of even valuation one can write $H^2=v^2/u$ with
+$u\in\{1,2\}$ and $v\in\mathbf Z_p$ as $2$ is nonsquare.
+The short model with $a=-3u$, $b=2upv$ has the required $j$ and
+good reduction over $\mathbf Q_p$. Take $u=1,v=0$ if $H=0$.
+Conversely on any integral short model over $\mathbf Z_p$ with
+unit discriminant and $j\equiv1728$, the coefficient $a$ is a unit
+and $j-1728$ is a unit times $b^2$. This excludes good reduction
+over $\mathbf Q_p$ at odd valuations.
+
+Take the odd parameter $T=x^{-1/2}\sim-x/y$. For either chart
+the coefficients are constant modulo $p$, with reduction over
+$\mathbf F_p$ of trace zero. Thus $[p](T)=-T^{p^2}$ modulo $p$.
+Over $\mathcal O_K$ the series $[p](\pi X)/(p\pi)$ is restricted
+and reduces modulo $\pi$ to $X-X^{p^2}$. Hensel lifting gives all
+$p$-torsion points $P_\alpha$, labelled by
+$T(P_\alpha)/\pi\equiv\alpha\bmod\pi$ for
+$\alpha\in\mathbf F_{p^2}$. The labels add by the formal group law.
+
+Let $I'$ be the subgroup of inertia fixing $\sqrt p$. It is normal
+in $G_{\mathbf Q_p}$ and fixes the chosen equation. On the labels
+it acts by the squares of $\mathbf F_{p^2}^{\times}$, since
+$\sigma(\pi)/\pi$ runs over the squares in $\mu_N$. A generator
+has projective order $34$. For $j\ne1728$ the only geometric
+automorphisms are scalars, so passing to a model over
+$\mathbf Q_p$ leaves the projective representation on $I'$ unchanged.
+A generator of order $34$ in a nonsplit Cartan normalizer
+belongs to its Cartan, since the other coset has projective order
+two. Its linear centralizer is precisely the multiplication Cartan.
+Hence at most one Cartan is possible, and it is stable under the
+full Galois group by normality of $I'$ and uniqueness of that
+centralizer. This proves existence as well.
+
+At $j=1728$ a point specifies an orbit of Cartans under
+$\operatorname{Aut}(E_0)/\{\pm1\}$, of size at most two.
+Full inertia acts on the labels by all multiplications, so its
+squares fix every member of any invariant orbit. The same
+centralizer argument forces the multiplication Cartan.
+It is Galois-stable, and the extra automorphisms act by multiplication
+as well. Thus passage to the coarse curve loses no further possibility.
+
+For the last assertion let $H$ vary in
+$\mathcal O_K\langle H\rangle$, the ring of restricted power series.
+The Hensel argument above works over this ring, complete for the
+$\pi$-adic topology, so the $P_\alpha$ are sections over
+$K\langle H\rangle$. Their Weil pairings are constant since this
+ring is a domain and $\mu_p\subset K$ by the pairing at $H=0$.
+In a fixed adapted basis of prescribed pairing the norm is
+$d\alpha^{p+1}$ for a constant $d\in\mathbf F_p^\times$, up to sign:
+two identifications with the multiplication Cartan differ by
+multiplication and possibly conjugation. The same argument works on
+the first chart with variable $h$.
+
+Each $\pi^8\psi_3(P_\alpha)$ for $\alpha\ne0$ is a unit in the
+integral restricted series ring, with reduction $3\alpha^{-8}$
+modulo $\pi$. The extra powers of $\pi$ cancel in $W_k$.
+Choose $\epsilon^2=-1$ in the unramified quadratic field.
+The isomorphism $E_H\to E_{-H}$ taking
+$(x,y)$ to $(-x,\epsilon y)$ sends $T$ to $\epsilon T$.
+It preserves $\psi_3$ and every shell because
+$\bar\epsilon^{p+1}=1$. Consequently
+\[
+ W_k(H)=W_k(-H),\qquad
+ W_k(H)\in\mathcal O_K\langle H^2\rangle^\times.
+\]
+Thus the value modulo $p$ depends only on $H^2\bmod p$.
+This uses equality of entire products before reduction.
+In particular one does not replace $\sqrt p$ by zero in
+$\mathcal O_K/p$. Taking an unramified square root of a unit lift
+of $\bar t$, or zero when $\bar t=0$, gives the claim.
+\end{proof}
+
+\subsection{From the leading coordinate to the shell coefficient}
+Fix a primitive $p$th root $\zeta$ as prescribed Weil pairing.
+Put $\delta=(\zeta-1)/\pi^{p+1}\bmod\pi$,
+$\iota^2=2$ in $\mathbf F_{p^2}$ and
+$B=[x^{p-2}](x^3+ax+b)^{(p-1)/2}$ in the residue field.
+For the two standard charts in Lemma~\ref{lem:elliptic67},
+$B=30,45$ in order. We first record the normalization
+\[
+                         d=\pm 2\iota B/\delta .
+\]
+It suffices to verify it on an unramified lift, by constancy of
+the pairing. Here is a derivation to specify the factor of two.
+
+In characteristic $p$, set $D(T)=1+aT^4+bT^6$ and
+$D(T)^{-1/2}=\sum c_j T^j$. Through degree $p+1$ this agrees with
+$D(T)^{(p-1)/2}$, so $c_{p-1}=0$ and $c_{p+1}=B$. Hence
+\[
+ f=-y\sum_{r=0}^{(p-3)/2}c_{2r}x^{(p-3)/2-r}
+       =T^{-p}-BT+O(T^3).
+\]
+It has no other pole, giving $df=-B\,dx/(2y)$ by regularity.
+Over the dual numbers let $T(Q)=\varepsilon$ with
+$\varepsilon^2=0$. The divisor $[p]^*((Q)-(O))$ is the divisor
+of $g=1+\varepsilon f^p$: its local equation at the origin is
+$1-\varepsilon/[p](T)=1+\varepsilon T^{-p^2}$ and there is
+no other support. By the translation description of the Weil
+pairing, $e_p(P,Q)$ is $g(X+P)/g(X)$ up to inversion.
+Indeed this ratio is the descent character for the
+trivialized pullback of the line bundle of $(Q)-(O)$.
+This group-scheme description agrees with the usual pairing
+up to convention on a characteristic-zero lift and then by
+finite flatness on the special fibre. With $T(P)=U$ one obtains
+$f(X+P)-f(X)=-BU+O(U^2)$ at a generic $X$ by translation
+invariance. Thus the pairing has coefficient $\pm B^p$ at
+$U^p\varepsilon$. Its lowest nonconstant homogeneous part in the
+two parameters $U,V$ is biadditive and alternating, and in degrees
+through $p+1$ the only possibility is a multiple of $U^pV-UV^p$.
+The truncations $U^{p^2}=V^{p^2}=0$ introduce no relations there.
+Lifting to the unramified ring, lower coefficients vanishing in
+the residue field are divisible by $p$. As $B^p=B$ on the two
+charts, substitution gives
+\[
+ \frac{e_p(P_\alpha,P_\beta)-1}{\pi^{p+1}}
+   \equiv\pm B(\alpha^p\beta-\alpha\beta^p)\pmod\pi .
+\]
+The labels of an adapted basis are $\alpha,\pm\iota\alpha$,
+and $d\alpha^{p+1}=1$. This proves the stated normalization.
+
+For the coefficient calculation take the unramified models of
+Lemma~\ref{lem:elliptic67}. Define
+\[
+ L'(T)=D(T)^{-1/2},\quad L(0)=0,\qquad
+ \Psi(T)=3T^{-8}+6aT^{-4}+12bT^{-2}-a^2 .
+\]
+Here $L$ is the formal logarithm and $\Psi$ is $\psi_3$ in this
+parameter. Below degree $p^2$ the formal logarithm $L$ is integral
+and $[p](T)/p$ agrees with $L$ modulo $p$ in these degrees.
+Indeed compare $L([p](T))=pL(T)$ successively, since every
+coefficient of $[p](T)$ below degree $p^2$ is divisible by $p$.
+Denote the truncation of $L$ below degree $p^2$ by $L_0$.
+For a Teichm\"uller lift $[\alpha]$ the torsion equation gives
+\[
+ L_0(T(P_\alpha))\equiv T(P_\alpha)^{p^2}/p
+       \equiv [\alpha]\pi\pmod{\pi^{N+1}} .
+\]
+Here the terms above degree $p^2$ of $[p](T)$ also vanish
+modulo $p$; for the last congruence expand
+$(1+O(\pi))^{p^2}\equiv1\bmod\pi^N$.
+Write $G$ for the compositional inverse of $\bar L_0$ and
+$w$ for the class of $\pi$ in
+$\mathcal O_K/p=\mathbf F_{p^2}[w]/(w^N)$.
+Then $T(P_\alpha)/\pi$ is represented by $G(\alpha w)/w$.
+
+For an even $2\le k\le p-3$ set $m=(p+1)(p-1-k)$ and
+\[
+ \Gamma_k=[T^m]\frac{T\Psi'(T)}{\Psi(T)}
+                   \left(\frac{L_0(T)}{T}\right)^{-m}\pmod p .
+\]
+For $U(w)=w^8\bar\Psi(G(w))/3$, the coefficient of $w^m$
+in $wU'/U$ is $\Gamma_k$, by the residue substitution $w=L_0(T)$
+performed before reduction. Up to units constant in $w$, the
+reduction of $W_k$ uses $U(\alpha w)$ with exponents congruent to
+$(d\alpha^{p+1})^k$. As $m+(p+1)k=N$, summation gives
+\begin{equation}\label{eq:coefficient67}
+ [w^m]\frac{w\bar W_k'}{\bar W_k}
+        =-d^k\Gamma_k,\qquad d=\pm 2\iota B/\delta.
+\end{equation}
+This derivative kills $p$th powers. Because of the last assertion
+of Lemma~\ref{lem:elliptic67}, it applies unchanged at all odd
+valuations of $j-1728$.
+
+On the elliptic chart, to compute at any $\bar t\in\mathbf F_p$,
+one may instead choose $u=1,2$ and $v\in\mathbf Z_p$ with
+$v^2/u\equiv t\bmod p$ and use $a=-3u$, $b=2upv$.
+In fact choose $H_0=v/\sqrt u$. This new equation is isomorphic
+to $E_{H_0}$ via scaling by a fourth root of $u$.
+The shell values are invariant by the common weight cancellation.
+For a direct check, if $\lambda^4=u$ and $T'=T/\lambda$, then
+$B'=\lambda^{p+1}B$, $\Gamma'_k=\lambda^m\Gamma_k$.
+Here $u\in\{1,2\}$ has a fourth root in the unramified quadratic
+ring, and $\bar\lambda^N=1$, so $(B')^k\Gamma'_k=B^k\Gamma_k$.
+
+Finally, the logarithm quotient modulo $p$ has form $A+HB_1$
+on the elliptic chart, with $\operatorname{ord}_T B_1\ge p-1$:
+to compute it, expand $D(T)^{-1/2}$ modulo $p^2$ and divide
+the coefficient of $T^{n-1}$ by $n<p^2$. Dependence on $H$
+can occur only at multiples of $p$. On the first chart the same
+statement holds with $H$ replaced by $h$. Since
+$-m=1+k+pk-p^2$ and $p(p-1)>m$, one may replace
+$(A+HB_1)^{-m}$ modulo $T^{m+1}$ by
+$(A+HB_1)^{1+k}A(T^p)^k$.
+Thus $\Gamma_k$ is a polynomial of degree at most $k+1$.
+On the elliptic chart changing $H$ to $-H$ scales $T$ by
+$\epsilon$ with $\epsilon^4=1$, and $4\mid m$. Hence this
+polynomial is even and has degree at most $k/2$ in $\bar t$.
+The script \path{codex67_elliptic/elliptic67.py} interpolates
+from the unramified samples. In particular the two eighth
+coefficients, before multiplication by $B^8$, are
+\begin{align*}
+ \Gamma_{8,53}(t)&=59t(t-3)(t^2+36t+22),\\
+ \Gamma_{8,66}(h)&=23(h+7)(h+11)(h+60)(h+63)(h+65)\\
+   &\hspace{20mm}{}\cdot(h^4+51h^3+14h^2+53h+43).
+\end{align*}

@@ -1,0 +1,67 @@
+\section{Uniqueness in the eight level-\texorpdfstring{$41$}{41} residue discs}\label{sec:local83}
+
+Use the notation of Section~\ref{sec:bad_lattice}. We prove local uniqueness by comparing two first-order congruences on each of the eight discs isolated by Proposition~\ref{prop:global41}, without relying at any point on~\cite{BBM2013}.
+
+\subsection{Correspondences and local parameters}
+The default correspondences are $Z_1=5C_2-4C_8$ and $Z_2=3C_2-4C_{10}$. At $D=-28$ we use $Z_2$ and $Z_c=C_3+C_6-3C_2$. At $D=-7$ we use $Z_a=C_6-C_3$ and $Z_b=C_3-2C_{10}$. These correspondences are symmetric and the trace table gives trace zero for each of them.
+
+We verify that none of the constituent cyclic correspondences passes through the reduction of $(y_D,y_D)$ at $q$. The following bound lets us do the test even when there are self-loops on the underlying $j$-line. Let $p$ be the level, suppose $q>4$, $(pq,nD)=1$, $4n<p^2$, and $n|D|<p^2$. A self-loop would give a degree-$n$ endomorphism $\alpha$ of the reduced elliptic curve whose action on $p$-torsion normalizes the CM Cartan. Put $\gamma=\sqrt D$ in the specialized CM order. If $\alpha$ centralizes the Cartan on the torsion, the commutator is $[p]\eta$. Its derivative vanishes because derivatives of elliptic endomorphisms commute, hence any nonzero $\eta$ is inseparable of degree at least $q$. But the triangle inequality for the square root of the reduced norm gives $\deg[\alpha,\gamma]\le4n|D|<qp^2$. Thus $\alpha$ commutes with $\gamma$. In the outer coset $\Trd(\alpha)\equiv0\bmod p$, so the trace bound gives $\Trd(\alpha)=0$. The anticommutator with $\gamma=2\omega_D-\delta$ is the scalar $2\Trd(\alpha\omega_D)$, even, divisible by $p$, and of absolute value at most $2\sqrt{n|D|}<2p$. It is zero, which contradicts separability of both factors by taking derivatives. In the centralizing case $\alpha$ must belong to the CM field, and then to the original order. Indeed its multiple by the conductor lies in that order; killing the conductor torsion in the special fiber is equivalent to killing it in the generic fiber, since the conductor is prime to $q$. Division by that conductor in the original endomorphism ring proves the assertion. An allowed self-loop must therefore come from a primitive norm-$n$ element of the original order.
+
+For the six default discs, $2$ is inert in the CM field, and the three degrees $2,8,10$ have odd $2$-adic valuation. For $D=-7$ the degrees $3,6,10$ each have an inert prime of odd valuation. For $D=-28$, this also handles $3,6,10$, and the order at conductor $2$ has no solution of $a^2+7b^2=2$. This verifies the no-self-loop condition in all eight discs. The certificate additionally checks the Cartan-level loops by isogeny enumeration at the supersingular targets $D=-11,-12,-27$.
+
+For each center, $\delta=j-j(y_D)$ is an integral formal uniformizer on $\mathcal{D}_{\bar y_D}(X_{\Z_q})\simeq\Spf\Z_q[[\delta]]$. Away from $j\equiv 0,1728\pmod q$ this follows from the moduli description since $q=83$ is prime to the level. The only exceptional reduction in our list is $y_{-3}$ ($j=0$). Its cubic automorphisms fix its Cartan, and in the deformation model $Y^2=X^3+A X+1$ they act on $A$ by cube roots of unity. The coarse parameter is $A^3$, and $j=1728\cdot 4A^3/(4A^3+27)=256A^3+O(A^6)$ has leading coefficient $256\in\Z_{83}^\times$. In this model the weight-two forms have terms of degrees $2,5,\ldots$ in $A$. If $F$ is the form giving $\omega$, we use $\omega/dj=-\Delta F/(E_4^2 E_6)$ with $E_4=-48A$, $E_6=864$, and $\Delta=-16(4A^3+27)$. This gives $\omega/dj$ at zero from the coefficient of $A^2$ in $F$ divided by $4608$. An independent Ramanujan expansion checks the two coefficients used in the calculation.
+
+\subsection{Congruences on a single disc}
+Take $y=y_D$ and suppose $z\in X(\Q)\setminus\{y\}$ has the same mod-$q$ reduction $\bar z=\bar y$. We establish both $\tau:=j(z)-j(y)\in q\Z_q\setminus\{0\}$ and generic support disjointness without invoking~\cite{BBM2013}. First, by a purely local argument, since $\delta=j-j(y)$ is an integral formal uniformizer on $\mathcal{D}_{\bar y}(X_{\Z_q})\simeq\Spf\Z_q[[\delta]]$, evaluation $x\mapsto\delta(x)$ maps $\mathcal{D}_{\bar y}(X(\Q_q))$ bijectively onto $q\Z_q$; hence $z\ne y$ immediately implies $\tau=\delta(z)\in q\Z_q\setminus\{0\}$ without assuming $z$ is non-CM, and mod-$q$ Cartan self-loop-freeness at $\bar y$ forces every point of $\supp(\Fix Z-Z(y)-Z(z))$ to reduce modulo~$q$ outside $\mathcal{D}_{\bar y}$, guaranteeing generic support disjointness from $z-y$. Second, one also verifies directly that $z$ is non-CM: if $z$ had complex multiplication, then $j(z)\in\Q$ would belong to one of the thirteen imaginary quadratic orders of class number one ($D'=-3,-4,-7,-8,-11,-12,-16,-19,-27,-28,-43,-67,-163$) by the Baker--Heegner--Stark theorem~\cite{Baker1966,Heegner1952,Stark1967}. Modulo~$739$, those thirteen rational CM $j$-invariants reduce to the pairwise distinct residues
+\[
+0,\; 250,\; 320,\; 610,\; 487,\; 53,\; 25,\; 586,\; 92,\; 432,\; 712,\; 219,\; 692 \pmod{739},
+\]
+whereas Proposition~\ref{prop:global41}(c) forces $j(z)\equiv j(y_D)\pmod{739}$ (bypassing the mod-$83$ $j$-collision $j(\OO_{-16})\equiv j(y_{-27})\equiv 67\pmod{83}$); hence $j(z)=j(y_D)$. Above an inert rational CM $j$-invariant $j(y_D)$, the projective mod-$p$ image of $\Gal(\overline{\Q}/\Q(\sqrt{D}))$ contains a cyclic nonsplit subgroup of order at least $(p+1)/3\ge 14 > 2$, whose unique normalized non-split Cartan subalgebra in $\PGL_2(\F_p)$ is $\OO_D/p\OO_D$. Thus $y_D$ is the unique $\Q$-rational point of $\Xns(p)$ above $j(y_D)$, contradicting $z\ne y_D$.
+
+Set $P=[z-y]$, write $\tau=qt$ with $t=\tau/q\in\Z_q\setminus\{0\}$, and put $D_Z=\Fix Z-2Z(y)$ for one of the chosen correspondences. Trace zero gives $\deg D_Z=0$. Write
+\begin{align*}
+ E_y(\omega)&=(\omega/dj)(\bar y),&
+ \nu_Z&=\overline{(\omega_{D_Z}/dj)(y)},\\
+ H_Z&=\bar\beta(E_y,\overline{\kappa[D_Z]}),&
+ Q_Z&=\bar\beta(E_y,ZE_y),\qquad L_Z=\nu_Z-H_Z.
+\end{align*}
+Here $\omega_{D_Z}$ is the normalized differential of the third kind. The height identity with the bad correction, proved by the cancellations in Section~\ref{sec:bad_lattice}, is
+\begin{equation}\label{eq:local-identity83}
+ \int_y^z\omega_{D_Z-Z(z-y)}
+      = h(P,[D_Z])-h(P,ZP)+w_Z\log_q 41 .
+\end{equation}
+This is the identity of \cite[\S3]{Jaswal121} with the additional bad term. Since there is no constituent self-loop on this disc, all divisors in the integral reduce modulo~$q$ outside $\mathcal{D}_{\bar y}$. The difference $Z(z-y)$ has degree zero in every mod-$q$ residue disc, so its third-kind differential on $\mathcal{D}_{\bar y}$ lies in $q\Z_q[[\delta]]\,d\delta$ by \cite[Proposition 2.6(a) and Lemma 2.8]{Jaswal121}, while $\omega_{D_Z}\in\Z_q[[\delta]]\,d\delta$. For every $m\ge 1$ and $q\ge 3$, $q^m\ge 3^m > m+1$ gives $v_q(m+1)\le m-1$, so any $\tau\in q\Z_q\setminus\{0\}$ satisfies $v_q(\tau^m/(m+1))\ge m-(m-1)=1$. Integrating in $\delta=j-j(y)$ and dividing by $\tau\ne 0$ therefore shows that $\tau^{-1}\int_y^z\omega_{Z(z-y)}\in q\Z_q$ and $\tau^{-1}\int_y^z\omega_{D_Z}\equiv\nu_Z\pmod{q\Z_q}$. The same termwise valuation bound on regular differentials gives an exact factorization $\kappa(P)=t\widetilde E_y(\tau)$ in $L^\vee$ with $\widetilde E_y(\tau)\equiv E_y\pmod{qL^\vee}$. Using Proposition~\ref{prop:saturated83}, if $w_Z=0$ we divide \eqref{eq:local-identity83} by $\tau=qt\ne 0$ in $\Q_q$ (cancelling $qt$ in $h(P,[D_Z])=q\,\beta(t\widetilde E_y(\tau),\kappa[D_Z])$ and $h(P,ZP)=q\,\beta(t\widetilde E_y(\tau),tZ\widetilde E_y(\tau))$ before reducing modulo~$q$) to obtain
+\begin{equation}\label{eq:lin83}
+ L_Z+(t\bmod q)Q_Z \equiv 0 \pmod q.
+\end{equation}
+In particular \eqref{eq:lin83} holds for deep points with $v_q(\tau)\ge 2$ ($t\equiv 0\pmod q$), where it forces $L_Z\equiv 0\pmod q$. For arbitrary $w_Z$, dividing \eqref{eq:local-identity83} by $q$ instead and using $\log_q(41)/q\equiv -\fq_{83}(41)\equiv -36\pmod{83}$ gives
+\begin{equation}\label{eq:quad83}
+ (t\bmod q)\bigl(L_Z+(t\bmod q)Q_Z\bigr)+36w_Z \equiv 0 \pmod q.
+\end{equation}
+
+\subsection{The finite-field certificate}
+The evaluations of $\nu_Z,H_Z,Q_Z$, in correspondence order, are as follows. The method and reproducible inputs are specified in Appendix~\ref{app:certificate}.
+\begin{center}
+\begin{tabular}{@{}rcllll@{}}
+\toprule
+$D$&$Z$&$(\nu_Z)$&$(H_Z)$&$(Q_Z)$&Roots of \eqref{eq:lin83}\\
+\midrule
+$-3$  & $Z_1,Z_2$ & $(74,63)$ & $(57,3)$ & $(81,21)$ & $50,\ 9$\\
+$-11$ & $Z_1,Z_2$ & $(28,10)$ & $(81,19)$ & $(64,78)$ & $54,\ 48$\\
+$-12$ & $Z_1,Z_2$ & $(4,45)$  & $(52,3)$ & $(62,50)$ & $57,\ 39$\\
+$-19$ & $Z_1,Z_2$ & $(18,56)$ & $(13,5)$ & $(53,57)$ & $14,\ 69$\\
+$-27$ & $Z_1,Z_2$ & $(9,3)$   & $(65,60)$& $(81,40)$ & $55,\ 45$\\
+$-28$ & $Z_2,Z_c$ & $(64,78)$ & $(20,63)$& $(19,43)$ & $37,\ 73$\\
+$-67$ & $Z_1,Z_2$ & $(77,55)$ & $(34,66)$& $(46,71)$ & $55,\ 6$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For clarity, the matrices in \eqref{eq:vertical41} can be reproduced from
+\[
+ B_{C_2}=\begin{pmatrix}0&1&0&0\\3&0&0&2\\0&0&2&1\\0&2&1&0\end{pmatrix},\quad
+ B_{C_3}=\begin{pmatrix}1&0&1&0\\0&1&2&1\\3&2&0&1\\0&1&1&2\end{pmatrix},\quad
+ B_{C_5}=\begin{pmatrix}0&0&1&1\\0&2&3&1\\3&3&0&2\\3&1&2&2\end{pmatrix}.
+\]
+Use $B_{C_6}=B_{C_2}B_{C_3}$, $B_{C_8}=B_{C_2}^3-5B_{C_2}$, $B_{C_{10}}=B_{C_2}B_{C_5}$. Equation~\eqref{eq:vertical41} gives $w_Z=0$ for every row of the table for every component of $z$. Across the seven rows, every $L_Z=\nu_Z-H_Z\bmod 83$ is nonzero---taking values $(17,60)$, $(30,74)$, $(35,42)$, $(5,51)$, $(27,26)$, $(44,15)$, and $(43,72)$---which rules out $t\equiv 0\pmod{83}$, while the distinct nonzero roots of~\eqref{eq:lin83} rule out $v_{83}(\tau)=1$ in each of those seven discs.
+
+At $D=-7$ the pairs of values for $Z_a,Z_b$ are $(\nu_a,\nu_b)=(47,4)$, $(H_a,H_b)=(50,31)$, $(Q_a,Q_b)=(54,15)$, and $(L_a,L_b)=(80,56)$. For $j(z)\bmod41$ equal to $0$ or $3$, equation~\eqref{eq:vertical41} gives $(w_a,w_b)=(-1/20,1/40)$. For $28$ or $32$ both values are zero. Thus $Z_a+2Z_b$ has zero bad term on every component; since $L_{Z_a+2Z_b}=80+2\cdot 56\equiv 26\not\equiv 0\pmod{83}$, deep points $t\equiv 0\pmod{83}$ are excluded, and \eqref{eq:lin83} for $Z_a+2Z_b$ gives $26+(t\bmod 83)\equiv 0\pmod{83}$, so $t\equiv 57\pmod{83}$. Substitution in the two instances of \eqref{eq:quad83} gives $(27,28)$ in the first two components and $(62,52)$ in the other two. This excludes a second point in the eighth disc and, together with Proposition~\ref{prop:global41}, proves Theorem~\ref{thm:main41}.

@@ -1,0 +1,10 @@
+conductor 2 {'-32': [{'j': [241, 64], 'lift': [26904, 70384], 'trace_square': 586}]}
+-32 0.08 weights [(60, 143), (107, 4), (126, 10)] (254, 0)
+-32 3.27 torsion jets (2664, 294, 2) lambda^2 [1, 0]
+-32 3.91 contracted logs
+-32 4.56 contracted Cartier
+-32 4.89 all contractions
+-32 4.92 Cartier PASS
+O(-32) [118 191 130 160 177 144 181  42] O(-8)(T2-I) [118 191 130 160 177 144 181  42]
+rank T2-I 192
+PASS complete axis transport and 193 coordinates of T2 test

@@ -1,0 +1,10 @@
+293 through j 0 72 0.2
+293 through j 100 215 2.47
+293 through j 200 361 5.28
+293 PASS psi5 472 rows 8024 values [(0, 172), (1, 112), (36, 9)] 8.31
+439 through j 0 36 0.03
+439 through j 100 155 3.45
+439 through j 200 314 7.94
+439 through j 300 506 10.19
+439 through j 400 693 12.27
+439 PASS psi5 784 rows 13328 values [(0, 216), (1, 208), (36, 15)] 13.25

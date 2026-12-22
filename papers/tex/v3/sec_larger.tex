@@ -1,0 +1,273 @@
+\section{The calculations at levels 47 and 53}\label{sec:large}
+\input{sec_global4753}
+
+\subsection{The integral pairing before reduction}\label{sec:pairlarge}
+Let $L$ be the good integral lattice of regular differentials and use
+row vectors for its dual. Set $T=T_5$ at $47$ and $T=T_3$ at $53$,
+$\mathcal A=\Z_q[T]$, and $\mathcal M=J(\Q)\otimes\Z_q$.
+The determinant test in Proposition~\ref{prop:rank4753} shows that
+$J(\Q)$ has no $q$-torsion and $\kappa=q^{-1}\log_J$ maps
+$\mathcal M$ to $L^\vee$. Indeed, multiplication by $\#J(\F_q)$,
+a unit, puts each point in the kernel of reduction.
+We write
+\[
+ B_q=(q+1)-T_q,\qquad v(Y)=\overline{\kappa([B_qY])},\qquad
+ G_D=[B_q Y_D],\qquad v_D=v(Y_D)
+\]
+for a rational divisor $Y$ and the inner CM divisor $Y_D$
+(the sum over the ideal classes). Write $O_D$ for the outer
+divisor specified in Appendix~\ref{app:geometry}.
+For clarity, the vector $v(Y)$ is defined even for positive degree $Y$.
+
+\begin{proposition}\label{prop:beta-large}
+At each level $\kappa$ is an isomorphism of integral lattices. With
+the splitting of Section~\ref{sec:bad_lattice}, the Coleman--Gross
+height has the form $h(U,V)=q\beta(\kappa U,\kappa V)$ on
+$\mathcal M$, for an integral symmetric form $\beta$.
+\end{proposition}
+\begin{proof}
+Put $P_D=(v_DT^i)_{0\le i<g}$, with the displayed vectors as rows.
+The expansions described in Appendices~\ref{app:CMlogs47}
+and~\ref{app:CMlogs53} give
+\[
+\begin{array}{c|rrr|rrr}
+ &D_1&D_2&D_3&\rk P_{D_1}&\rk P_{D_2}&\rk P_{D_3}\\ \hline
+47&-267&-403&-907&73&73&73\\
+53&-103&-403&-67&96&96&95
+\end{array}
+\]
+Thus $\kappa$ is surjective by Nakayama's lemma and is injective by
+the rank calculation. For $i=1,2$ the powers of $T$ on $G_{D_i}$
+give a basis of $\mathcal M$ over $\Z_q$.
+First work in characteristic zero. The calculations below show that
+$\ell(S)=q^{-1}h(G_{D_1},S G_{D_2})$ is integral for a set of $T_m$
+whose coordinates in $\mathcal A$ have rank $g$ modulo $q$.
+They span $\mathcal A$ integrally. By self-adjointness for the
+chosen splitting \cite[Lemmas 2.1 and 2.2]{Jaswal121},
+$q^{-1}h(aG_{D_1},bG_{D_2})=\ell(ab)$ for $a,b\in\mathcal A$.
+This proves integrality on the entire lattice.
+\end{proof}
+
+For the finite calculation, solve for $\bar\ell(T^i)$, $0\le i<g$,
+then extend by the characteristic polynomial of $T$. With row
+conventions the required matrix is
+\begin{equation}\label{eq:hankel}
+ \bar\beta=P_{D_1}^{-1}
+  \big(\bar\ell(T^{i+j})\big)_{0\le i,j<g}P_{D_2}^{-t}.
+\end{equation}
+For the control pair $(D_1,D_3)$ we test the full matrix identity
+after multiplication on both sides. At level $53$, $P_{D_3}$ cannot
+be inverted.
+
+\subsection{Mixed heights and the fibre at 47}
+Take $a=-267$, $d=-403$ or $-907$, and $q=283$. The discriminants
+in either pair are coprime, odd and fundamental, have two units,
+and are inert at $47$. Principal splitting at $q$ follows from
+$4q=8^2+4\cdot267=27^2+403=15^2+907$. Each divisor $B_qY$ used
+in the pair has degree zero in every residue disc. The ordinary
+endomorphism algebras are distinct, even after applying any
+isogenies. Thus the $q$-term lies in $q^2\Z_q$
+by \cite[Corollary 2.7]{Jaswal121}.
+
+Let $f(v)=(v^{q-1}-1)/q\bmod q$ for primes $v\ne q$.
+For $(n,47)=1$ use the ideal counts $R(x)$ and exponent $b(x)$
+of \cite[Theorem 1.3]{Jaswal121} for $\Delta=ad$,
+$0<x<n\sqrt{\Delta}$, $x\equiv n\bmod2$,
+$M_x=(\Delta n^2-x^2)/4$. Retain terms with a unique obstructing
+prime above $v\ne q$. Define $A_d(n)$ by summing $f(v)R(x)$ times
+\[
+ \begin{cases}
+ (b(x)+1)/2 & v\ne47,\quad 47^2\mid M_x,\\
+ (b(x)-1)/2+1/46 & v=47,\\
+ 0 & \text{otherwise}.
+ \end{cases}
+\]
+This is the prime-level case of parts (a) and (b) of that theorem,
+since $47\equiv3\bmod4$. The signs of $x$ cancel the factor $1/2$
+and $x=0$ gives no contribution. The constant $1/46$ includes
+$b(x)=1$. Filtering this part by $47^2\mid M_x$ would lose terms.
+Dual isogenies transpose the correspondences. In particular for
+$(m,47q)=1$ we may move $B_q$ across the local intersection pairing
+away from $q$, and use $T_q^2=T_{q^2}+q$ on divisors. Thus
+\[
+ q^{-1}h(G_a,T_mG_d)\equiv A_d(m)-2A_d(mq)+A_d(mq^2)\pmod q .
+\]
+Here the positive-degree pairing at $47$ is the one in the cited
+theorem. We pass to the degree-zero symbol after applying $B_q$
+on both sides. The sign uses $-\log_q(v)/q\equiv f(v)\bmod q$.
+
+For an explicit check, order the supersingular invariants as
+$0,9,10,36,44$, put $E=\operatorname{diag}(3,1,1,2,1)$ and
+$u=E^{-1}\mathbf1$. Let $S_n$ count subgroups of order $n$ on the
+components, with sources indexing columns, so $S_n^tE=ES_n$.
+Reducing the three class divisors in order gives the columns
+\[
+ c_a=(1,1,0,0,0)^t,\quad c_{-403}=(0,0,2,0,0)^t,\quad
+ c_{-907}=(0,2,0,1,0)^t.
+\]
+By \cite[Lemma 12.2]{Jaswal121} the sum of $R(x)$ above $47$
+with both signs identified is half the number of degree-$n$ isogenies
+between the reduced divisors. Each kernel with target $i$ yields
+$2E_{ii}$ isomorphisms, giving $c_a^t E S_n c_d$.
+For $d_i=((q+1)I-S_q)c_i$ the projected constant term is therefore
+$f(47)d_a^t E S_m d_d/46$. It agrees with the vertical term for
+$I_{47}=12uu^t-46E^{-1}$, since $I_{47}E d_a/46=-d_a$.
+We use it only once.
+
+For the disc computations the minimal intersection matrix and the
+pullback coefficients follow from \cite[Theorem 3.8, Figure 6]{EdixhovenParent2022}.
+The central component of multiplicity $23$ has square $-7$ and
+meets the surviving component at $36$ directly. For the pullback of
+component $j$ let $\alpha_j$ be the central coefficient. The intermediate
+coefficient at $i\ne36$ is $2(\alpha_j+\delta_{ij})/E_{ii}$ and
+its tail has half this coefficient. Orthogonality to the central
+component gives $\alpha_j=6u_j$. Each class of the split trace-zero
+order gives $23$ outer points reducing on the ordinary central open,
+with total intersection one there. The CM enumeration in
+Appendix~\ref{app:geometry} gives the following inner contributions
+and counts $a(n)$ of outer classes.
+\[
+\begin{array}{r|r|c|c}
+ n&\Tr T_n&\text{inner}=\operatorname{diag} S_n&a(n)\\ \hline
+ 5&-19&(0,0,0,2,2)&2\\
+10&-10&(0,2,4,2,2)&2\\
+11&-37&(0,2,4,0,0)&4\\
+13&-20&(2,6,4,6,4)&2\\
+15&-33&(0,8,2,4,8)&4\\
+22&-7&(6,6,10,4,14)&2
+\end{array}
+\]
+Thus $\md(\Fix C_n)=\operatorname{diag}S_n+6a(n)u$.
+Solving $I_{47}v=e_i-e_j$ with $v=E(e_j-e_i)/46$ gives
+$v^t(\md(\Fix C_n)-S_n(e_i+e_j))=0$ for every pair $i,j$,
+by weighted symmetry. This handles the vertical part for every
+trace-zero combination used below.
+
+The nonsquares $2\le m\le101$ prime to $47$ give $89$ mixed values
+for each pair. Either the first or the last $73$ span the algebra
+modulo $q$, and all $16$ further tests agree. For $D_2,D_3$ respectively
+the first six power moments starting at exponent zero are
+\[
+ (280,72,16,146,60,124),\qquad (49,134,27,195,214,65).
+\]
+The two reconstructions by~\eqref{eq:hankel} agree in all $5329$
+entries and have rank $73$.
+
+\input{sec_height53}
+
+\subsection{Disc equations at the two levels}\label{sec:disc-large}
+For each index $n$ let $t_n=\Tr T_n$. Put
+\[
+ Z_{ab}=\frac{-t_b C_a+t_a C_b}{\gcd(t_a,t_b)}.
+\]
+Use $Z_{ab},Z_{ac}$ for a triple $(a,b,c)$ in Table~\ref{tab:large}.
+For either correspondence $Z$ and centre $y$ put $D_Z=\Fix Z-2Z(y)$,
+extending the diagonal intersection linearly. Its degree is zero
+by trace zero. The pointwise tests in Appendix~\ref{app:geometry}
+show that no constituent has a loop at $\bar y$.
+Suppose $z\ne y$ is a rational point of this disc and $P=[z-y]$.
+The supports used in the following identity are disjoint by reduction.
+\begin{equation}\label{eq:disc-large}
+ \int_y^z\omega_{D_Z}-\int_y^z\omega_{Z(z-y)}
+  = h(P,[D_Z])-h(P,ZP).
+\end{equation}
+Indeed, away from $q$, intersect $z-y$ with
+$\Fix Z-Z(y)-Z(z)$. On a smooth chart the norm of the difference
+of the two local parameters along one projection cuts out the
+fixed divisor. Evaluating at a section $x$ gives the horizontal
+intersection with $C_n(x)$. The two cross terms cancel by transposition,
+as in Section~\ref{sec:bad_lattice}.
+At good primes the diagonal cannot become a component, including
+at primes dividing $n$. In the Tate product for $\Phi_n(X,X)$
+the two pole orders for $ae=n$ differ since $n$ is nonsquare.
+The leading coefficient is a rational root of unity, hence a unit.
+At the bad prime use \cite[Proposition 5.3.9]{HLLMP2026} on the
+smooth components, since $1<n<p^2/4$ and $(n,p)=1$.
+The two preceding fibre calculations give zero vertical remainder.
+This proves~\eqref{eq:disc-large} with the conventions of
+\cite[Lemma 3.1]{Jaswal121}.
+
+Use $e=(\omega_i/dj)(\bar y)$ for the row of tangent values, and put
+\[
+ d_Z=(v(\Fix Z)-2v(y)Z)(I-T_q)^{-1},\qquad
+ H_Z=\bar\beta(e,d_Z),\qquad Q_Z=\bar\beta(e,eZ).
+\]
+Here $Z$ also denotes the induced matrix.
+The expression for $d_Z$ follows by applying $B_q$ to $[D_Z]$
+and reducing on the integral lattice.
+Set $\nu_Z=(\bar\omega_{D_Z}/dj)(\bar y)$, $L_Z=\nu_Z-H_Z$.
+For $\tau=j(z)-j(y)=q u\ne0$ the argument of
+Theorem~\ref{thm:tau_rem173} applies with the present $q$.
+Indeed $Z(z-y)$ has degree zero in every residue disc, so its normalized
+differential on this disc belongs to $q\Z_q[[\tau]]d\tau$
+by \cite[Proposition 2.6 and Lemma 2.8]{Jaswal121}.
+The first differential is integral, and
+$\kappa(P)=u(e+O(q))$ using any integral lift of $e$.
+Divide~\eqref{eq:disc-large} by $\tau$ in $\Q_q$, using
+$v_q(\tau^m/(m+1))\ge1$ for $m\ge1$. This gives
+\[
+ L_Z+\bar u Q_Z=0\quad\text{in }\F_q .
+\]
+In particular $\bar u=0$ is included.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Ordered pairs for $Z_{ab},Z_{ac}$. The last column is
+$L_1Q_2-L_2Q_1$ in $\F_q$.}\label{tab:large}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{rrcccccr}
+\toprule
+$p$&$D$&$(a,b,c)$&$\nu$&$H$&$L$&$Q$&$\det$\\
+\midrule
+47&$-12$&5,10,11&100,184&90,112&10,72&11,140&42\\
+&$-27$&5,10,11&265,66&181,199&84,150&22,5&233\\
+&$-3$&5,10,11&91,238&142,20&232,218&147,16&249\\
+&$-8$&5,10,13&43,242&23,207&20,35&260,255&245\\
+&$-7$&5,10,13&189,18&68,139&121,162&17,131&79\\
+&$-28$&5,10,13&73,53&230,64&126,272&253,181&119\\
+&$-16$&10,11,15&221,255&74,40&147,215&272,54&115\\
+&$-4$&11,15,22&19,55&125,104&177,234&83,134&51\\
+\midrule
+53&$-8$&7,10,13&11,106&1,48&10,58&41,75&84\\
+&$-67$&7,10,13&48,13&10,21&38,99&57,33&105\\
+&$-19$&6,10,13&13,13&94,1&26,12&20,80&21\\
+&$-12$&6,10,11&1,70&45,98&63,79&98,83&55\\
+&$-27$&6,10,11&17,63&81,101&43,69&65,87&5\\
+&$-3$&6,10,11&28,72&14,38&14,34&68,58&105\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Correction to the preliminary level-53 data}\label{sec:correction}
+The outer packet $O_{-28}$ in $\Fix C_7$ has
+$j=16581375\equiv13\bmod107$. The earlier candidate generator used
+$14$. One can detect the error already from
+$\Phi_2(49,Y)=(Y-49)^2(Y-13)$ over $\F_{107}$, where
+$49\equiv-3375\bmod107$ is the invariant of discriminant $-7$.
+There is also a test independent of the labelling of the orders.
+Projection by the octic quotient gives $j=14$ on both old orbits.
+Interpolating $\Phi_7(X,Y)$ in $X$ at nine distinct reductions of
+class-number-one invariants gives
+\[
+ \Phi_7(14,14)=13,\qquad \Phi_7(13,13)=0 \quad\text{in }\F_{107}.
+\]
+Indeed the degree in $X$ is eight. Each specialization is calculated
+by the complex product over cyclic subgroups with integer coefficients
+isolated by ball arithmetic. Thus the old points cannot even have
+a degree-seven loop after forgetting the Cartan structure.
+We use the two corrected degree-$13$ orbits. The CM lift in the
+global logarithm calculation had the correct $j$ and its logarithm
+also satisfies the $T_2$ relation in Appendix~\ref{app:CMlogs53}.
+Replacing the local support changes the two $\nu$ pairs
+$(60,4),(101,73)$ at $D=-8,-67$ to $(11,106),(48,13)$.
+Their determinants change from $23,39$ to $84,105$.
+The corrected values agree using a Cartier calculation and an
+Artin--Schreier pencil. The other four discs do not use $C_7$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:large}]
+By Proposition~\ref{prop:global4753} there are only the indicated
+discs. Every determinant in Table~\ref{tab:large} is nonzero, so the
+two equations have no common vector $(1,\bar u)^t$ in any disc.
+Each centre is rational by complex multiplication. This proves
+the two equalities.
+\end{proof}

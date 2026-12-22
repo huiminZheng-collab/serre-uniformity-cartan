@@ -1,0 +1,175 @@
+\subsection{A local test for the Cartan label at 61}\label{sec:badlabel61}
+
+Write $p=61$, $N=p^2-1=3720$ and $k\in\{2,6,10\}$. For the
+three modular units $W_k$ formed using $\psi_3$, we will use the
+following implication of equality of the global labels.
+
+\begin{lemma}\label{lem:badlabel61}
+Let $P$ be a rational point and $y=y_D$ one of the six CM centres.
+Suppose $W_k(P)/W_k(y)$ is a $p$th power in
+$\mathbf Q(\zeta_p)^+$ for all three indices. Then
+$j(P)\equiv j(y)\pmod {61^2}$.
+In particular the two sections meet the same smooth component at
+$61$, even the same point of that component.
+\end{lemma}
+
+\begin{proof}
+First take any $\mathbf Q_p$-point. In the normal crossings model
+of \cite[Theorem 3.8, Figure 6]{EdixhovenParent2022} the
+multiplicity-one components are precisely the five $F_s$ above
+the supersingular invariants
+\[
+       9,\quad41,\quad50,\quad42+4\sqrt2,\quad42-4\sqrt2 .
+\]
+These invariants can also be enumerated by the Hasse polynomial.
+A section has intersection one with the total fibre, so meets
+one such component away from its crossings. Frobenius fixes the
+component, hence $s$ belongs to $9,41,50$. The cusps specialize
+on the central component, of multiplicity $30$. By
+\cite[Proposition 5.2.9 and Corollary 5.2.10]{HLLMP2026}, we have
+$j\equiv s\bmod p$ and $(j-s)/p$ is a parameter on this smooth
+open. This rules out nonintegral $j$, ordinary reduction and the
+elliptic invariants without imposing a condition on the point.
+
+Use $E:y^2=x^3+ax+b$, $a=-3j/(j-1728)$, $b=-2j/(j-1728)$.
+The model has good reduction. Changing to it is legitimate:
+geometric automorphisms are scalars, a quadratic twist does not
+change the projective action, and the common scaling cancels in
+$W_k$. Use the parameter $T=x^{-1/2}$ with $T\sim-x/y$ at the
+origin. The formal logarithm normalized to start with $T$ satisfies
+\[
+  L'(T)=(1+aT^4+bT^6)^{-1/2}.
+\]
+The special curve over $\mathbf F_p$ has trace zero, so its
+$p$-power Frobenius squared is $[-p]$. Consequently
+$[p](T)\equiv -T^{p^2}\bmod p$. The coefficients of $L$ below
+degree $p^2$ are integral, and in those degrees
+$[p](T)/p\equiv L(T)\bmod p$. Indeed, compare coefficients of
+$L([p](T))=pL(T)$ inductively. In degree $n$, $2\le n<p^2$,
+the coefficient of $L_n$ is $p-p^n$ and the terms from
+$L_i$, $2\le i<n$, are divisible by $p^2$.
+
+In a complete unramified extension containing the Teichm\"uller
+lifts of $\mathbf F_{p^2}^\times$, adjoin $\pi$ with $\pi^N=p$.
+The series $[p](\pi X)/(p\pi)$ reduces to $X-X^{p^2}$.
+Hensel lifting gives $T_\alpha$ with
+$T_\alpha/\pi\equiv\alpha\bmod\pi$ for every
+$\alpha\in\mathbf F_{p^2}$. These are all $p$-torsion points.
+The leading coordinates are additive by the formal group law.
+Inertia acts on them by the full multiplicative group.
+A generator has projective order $p+1$, whereas every element
+outside a Cartan in its normalizer has projective order two.
+The Cartan attached to the point is therefore the multiplication
+Cartan of $\mathbf F_{p^2}$. Its norm form in these coordinates
+is $d\alpha^{p+1}$ for some $d\in\mathbf F_p^\times$, since the
+two field identifications differ by multiplication and possibly
+conjugation. One $d$ works for all $k$.
+
+Let $L_0$ be the truncation of $L$ below degree $p^2$, and let
+$G$ be its compositional inverse over the residue field.
+For a nonzero torsion point,
+\[
+ L_0(T_\alpha)\equiv T_\alpha^{p^2}/p
+             \equiv [\alpha]\pi\pmod{\pi^{N+1}},
+\]
+where $[\alpha]$ is the Teichm\"uller lift. The first congruence
+follows from the coefficient comparison and the vanishing of
+all other coefficients of $[p]$ modulo $p$. For the second,
+raising $1+O(\pi)$ to $p^2$ gives $1+O(\pi^N)$ by the binomial
+theorem. Thus $T_\alpha/\pi$ modulo $p$ is represented by
+$G(\alpha w)/w$ in $\mathbf F_{p^2}[w]/(w^N)$, with $w$ the
+class of $\pi$. This division uses only coefficients of $G$ up
+to degree $N$.
+
+Write
+\[
+ \Psi(T)=3T^{-8}+6aT^{-4}+12bT^{-2}-a^2,\qquad
+ U(w)=w^8\Psi(G(w))/3 .
+\]
+Every factor $\psi_3(T_\alpha)$ has $\pi$-order $-8$.
+The total order is zero since the shell exponents sum to zero.
+Up to constant factors its normalized product modulo $p$ is
+the product of $U(\alpha w)$ with exponents reducing to
+$(d\alpha^{p+1})^k$. The ambient field contains $\mu_p$ by the
+Weil pairing. The operator $w\,d/dw$ is defined on the truncated
+ring and kills $p$th powers. Put $m=(p+1)(p-1-k)$ and
+\[
+ \Gamma_k(j)=[T^m]\left(
+ \frac{T\Psi'(T)}{\Psi(T)}
+       \left(\frac{L_0(T)}{T}\right)^{-m}\right)\pmod p .
+\]
+Changing variables $w=L_0(T)$ in the coefficient residue gives
+$[w^m]wU'(w)/U(w)=\Gamma_k(j)$. The change of variables can be
+made first with integral series in characteristic zero and then
+reduced. Since $m+(p+1)k=N$, the coefficient of degree $m$ in
+the logarithmic derivative of $W_k$ is
+$N d^k\Gamma_k(j)=-d^k\Gamma_k(j)$ modulo $p$.
+Equality of the Kummer classes in the lemma therefore implies
+equality of the triples $(\Gamma_2,\Gamma_6,\Gamma_{10})$ up to
+the simultaneous action $x_k\mapsto c^k x_k$,
+$c\in\mathbf F_p^\times$.
+
+These triples depend only on $j\bmod p^2$.
+Compute $L'$ modulo $p^2$, divide coefficient $n-1$ by $n$
+for $1\le n<p^2$, and reduce modulo $p$. At most one factor
+of $p$ is lost in each division. The resulting finite test is
+given by \path{codex61_beta/badlabel.py}. Among the $183$ inputs
+$s+ph$, $0\le h<p$, there are $181$ distinct orbits and none
+contains points on two different components. Each of the
+following six orbits has a single input:
+\[
+\begin{array}{r|r|rrr}
+D&j\bmod p^2&\Gamma_2&\Gamma_6&\Gamma_{10}\\ \hline
+-7 &346 &40&19&48\\
+-8 &558 &9&11&2\\
+-11&721 &54&43&25\\
+-28&599 &29&20&14\\
+-43&2449&43&26&5\\
+-67&468 &52&43&60
+\end{array}
+\]
+This proves the claim.
+\end{proof}
+
+\begin{corollary}\label{cor:single61}
+One good prime $367$, together with the bad prime $61$, suffices
+for the six-disc localization. It also identifies the bad component.
+\end{corollary}
+\begin{proof}
+Use $k=2,6,8,10$. The additional index $8$ satisfies the same
+valuation test as the others: the sum of the Tate orders weighted
+by the eighth power of the norm vanishes modulo $61$.
+The proof of Lemma~\ref{lem:badlabel61} computes the local
+coefficient also for this $k$. For the complete reduction of
+$y_{-11}$ at $367$, the unique point over $j=262$, the four
+\emph{raw} readings are
+\[
+ R=(50,45,13,14),\qquad
+ (\Gamma_k(721))_k=(54,43,50,25).
+\]
+Here $721=-32768\bmod 61^2$. For each $k$, this reference
+class generates the one-dimensional global unit line because
+$R_k\ne0$. For a rational point $P$ write $u_k$ for its
+exponent relative to this reference, so that its raw reading
+at $367$ is $u_kR_k$. Taking the local logarithmic derivative
+of the quotient by the reference raised to $u_k$ shows that
+a necessary tuple at $367$ is
+\[
+ \left(R_k\frac{\Gamma_k(j)}{\Gamma_k(721)}c^k\right)_k,\qquad
+ j=s+61h,\quad s\in\{9,41,50\},\quad 0\le h<61,\quad 1\le c\le30 .
+\]
+Here $c$ is the ratio of the two norm scalings up to sign.
+In particular no evaluation of the local Weil pairing is needed.
+
+The program \path{codex61_beta/lock.py} matches these $5490$
+possibilities against the $466$ complete residue points at $367$,
+including the cusps, counting with multiplicity on each side.
+The successive totals are $42095,677,17,6$. The final triples
+$(j\bmod367,j\bmod3721,c)$ are
+\[
+ (46,468,25),\ (75,2449,24),\ (262,721,1),\
+ (293,558,24),\ (295,346,25),\ (315,599,1).
+\]
+The six known points have distinct $j$ modulo $367$ and occupy
+this list. This check does not use the table at $977$.
+\end{proof}

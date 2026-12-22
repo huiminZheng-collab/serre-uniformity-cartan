@@ -1,0 +1,6 @@
+Phi_2 at 8000 H -32 additional root 8000
+Phi_2 at -32768 H -44 additional root None
+Phi_2 at 287496 H -64 additional root 1728
+PASS T2 Y-4 = Y-4 + 2 Y-16 on all 228 log coordinates
+v(F12) candidate prefix [5, 305, 24, 118, 45, 147, 250, 96, 46, 308]
+Conditional candidates only. No claim on third-kind differentials or seven-disc uniqueness.

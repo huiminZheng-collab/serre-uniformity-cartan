@@ -1,0 +1,196 @@
+\section{Modular-unit Kummer descent and global localization at level \texorpdfstring{$41$}{41}}\label{sec:descent}
+
+In this section we establish the global localization half of Theorem~\ref{thm:main41}: every rational point of $\Xns(41)$---without assuming integrality of its $j$-invariant---reduces modulo both $q=83$ and $q=739$ to the reduction (including full Cartan level structure) of one of the eight canonical CM points $y_D$. Because the same modular-unit formalism will be used at level~$43$ in Section~\ref{sec:level43}, we set up the division-polynomial construction for an odd prime $p\ge 5$ before specializing to $p=41$.
+
+\subsection{Coarse Cartan points, cusps, and division-polynomial modular units}\label{subsec:modunits}
+
+Let $p\ge 5$ be a prime, fix a nonsquare $\nu\in\F_p^\times$ (we take $\nu=3$ for both $p=41$ and $p=43$), and realize the non-split Cartan subgroup $C_{\mathrm{ns}}(p)\subset\GL_2(\F_p)$ as the regular representation of $\F_p[\sqrt{\nu}]^\times$ in the basis $(1,\sqrt{\nu})$:
+\[
+C_{\mathrm{ns}}(p) = \left\{\begin{pmatrix} x & \nu y \\ y & x \end{pmatrix} : (x,y)\in\F_p^2\setminus\{(0,0)\}\right\},
+\qquad
+\Cns(p) = C_{\mathrm{ns}}(p) \rtimes \left\langle\begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}\right\rangle.
+\]
+Thus $|\Cns(p)| = 2(p^2-1)$, and the outer coset $\Cns(p)\setminus C_{\mathrm{ns}}(p)$ consists of trace-zero matrices whose squares are scalar. Over $\Z[1/p]$, $\Xns(p)$ is the smooth projective coarse moduli curve compactifying $Y_{\mathrm{ns}}^+(p)=\Xns(p)\setminus\mathrm{Cusps}$. Let $\zeta_p$ be a primitive $p$-th root of unity, $F=\Q(\zeta_p)^+$, and $G=\Gal(F/\Q)\simeq\F_p^\times/\{\pm 1\}$, where $\sigma_d\in G$ lifts $\zeta_p\mapsto\zeta_p^d$. Because $p\nmid 2(p^2-1)$, the unipotent subgroup $U=\langle(\begin{smallmatrix}1&1\\0&1\end{smallmatrix})\rangle\subset\SL_2(\F_p)$ meets $\Cns(p)$ trivially, while $|\Cns(p)\cap\SL_2(\F_p)|=2(p+1)$ (as $\Nm_{\F_{p^2}/\F_p}\colon C_{\mathrm{ns}}(p)\to\F_p^\times$ is surjective); hence every cusp of $\Xns(p)$ has width~$p$, and there are $|\SL_2(\F_p)|/\bigl(2(p+1)p\bigr)=d_p:=(p-1)/2$ geometric cusps. By Shimura reciprocity on $X(p)$ (cf.~\cite[\S3]{Baran2014}), $\Gal(\Q(\zeta_p)/\Q)\simeq\F_p^\times$ acts at the standard cusp $\infty$ through $\operatorname{diag}(d,1)\in\GL_2(\F_p)$, which lies in $\Cns(p)U$ if and only if $d=\pm 1$ (any matrix in $\Cns(p)$ with first column $(d,0)^{\mathsf t}$ is $\operatorname{diag}(d,\pm d)$); thus the cusps are defined over $F$ and form a single regular $G$-orbit $\{c_d : d\in I\}$, where $I=\{1,2,\dots,(p-1)/2\}$ represents $\F_p^\times/\{\pm 1\}$. In particular, since $d_p>1$ for $p\ge 5$, $\Xns(p)(\Q)$ contains no cusps.
+
+For an elliptic curve $E$ in short Weierstrass form $y^2=x^3+ax+b$ over a field $L$ of characteristic prime to $6p$ equipped with a $\Cns(p)$-orbit of bases of $E[p](\overline{L})$ and a choice of $\zeta_p\in\overline{L}$, choose a basis $(P_1,P_2)$ in the orbit whose Weil pairing satisfies $e_p(P_1,P_2)=\zeta_p$. Write $P_{(a_1,a_2)}=a_1P_1+a_2P_2\in E[p]$ and define the quadratic norm shells
+\[
+Q(a_1,a_2) = a_1^2 - \nu a_2^2 \in \F_p,\qquad
+\OO_n = \{(a_1,a_2)\in\F_p^2\setminus\{(0,0)\} : Q(a_1,a_2)\in\{n,-n\}\}\quad (n\in I).
+\]
+Since $Q$ is anisotropic on $\F_p^2$, each shell $\OO_n$ has cardinality $2(p+1)$, and $\F_p^2\setminus\{(0,0)\} = \bigsqcup_{n\in I}\OO_n$. Fix an auxiliary integer $m\ge 2$ coprime to $p$, and let $\psi_m\in\Z[a,b,x,y]$ denote the standard $m$-division polynomial on $E$ (when $m$ is odd, $\psi_m$ is a polynomial in $x$ alone of degree $(m^2-1)/2$, with $\psi_m(-P)=\psi_m(P)$). For any integer exponent vector $e=(e_n)_{n\in I}\in\Z^I$ of total weight $\sum_{n\in I} e_n = 0$, put
+\begin{equation}\label{eq:We_def}
+W_e(E) = \prod_{n\in I}\prod_{v\in\OO_n} \psi_m(P_v)^{e_n}.
+\end{equation}
+
+\begin{lemma}[Well-definedness and Galois equivariance]\label{lem:We_props}
+Let $p\ge 5$ be prime, $\gcd(m,p)=1$ with $m$ odd, and $\sum_{n\in I} e_n = 0$.
+\begin{enumerate}[label=(\alph*)]
+\item $W_e$ is invariant under Weierstrass coordinate rescaling $(x,y)\mapsto(u^2x,u^3y)$ and independent of the choice of Weil-normalized basis $(P_1,P_2)$ in the $\Cns(p)$-orbit. It descends to a rational function $W_e\in F(\Xns(p))^\times$ whose divisor is supported entirely on the cusps, satisfying
+\[
+\sigma_d(W_e) = W_{\sigma_d e},\qquad (\sigma_d e)_n = e_{[n/d]}\quad (d\in I),
+\]
+where $[x]\in I$ denotes the representative of $\pm x\in\F_p^\times/\{\pm 1\}$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Under a Weierstrass rescaling, $\psi_m(P_v)$ scales by the same factor $u^{m^2-1}$ for every $v$. Since $|\OO_n|=2(p+1)$ and $\sum_n e_n=0$, the factors cancel. A basis change by $M\in\Cns(p)$ scales the Weil pairing by $\det M$ and $Q(v)$ by $\pm\det M$. Thus changes with determinant $1$ preserve every shell. Under $\zeta_p\mapsto\zeta_p^d$, the shells are permuted by $n\mapsto[dn]$, proving the claimed Galois covariance. This invariance also includes all automorphisms preserving the Cartan object, so the function descends to the coarse scheme. Since $m$ is prime to $p$, $\psi_m$ has neither a zero nor a pole at a nonzero point of order $p$. Hence the divisor of $W_e$ is supported on the cusps.
+\end{proof}
+
+\subsection{Tate-curve expansions and exact cusp characters}\label{subsec:tate_cusps}
+
+To analyze $W_e$ at the cusps and at nonintegral $p$-adic or $\ell$-adic points without appealing to complex $q$-expansions alone, we compute directly on the Tate curve $\mathrm{Ta}(Q_E)$ with parameter $Q_E=t^p$, where $t$ is a uniformizer at the standard cusp $c_1$. On $\mathrm{Ta}(Q_E)$, $p$-torsion points are parameterized by $u=\zeta_p^b t^a$ with $0\le a<p$ and $b\in\Z/p\Z$, $(a,b)\ne(0,0)$. Set
+\[
+\theta(u;Q_E) = (1-u)\prod_{r\ge 1}\frac{(1-Q_E^r u)(1-Q_E^r u^{-1})}{(1-Q_E^r)^2}.
+\]
+Comparing divisors and scaling factors shows that $\psi_m(u)$ agrees, up to a factor depending only on $Q_E$ and $m$ (which cancels in $W_e$ because $\sum_n e_n=0$), with
+\[
+u^{m(m-1)/2}\frac{\theta(u^m;Q_E)}{\theta(u;Q_E)^{m^2}}.
+\]
+Write $ma = ph + r$ by Euclidean division with $h\ge 0$ and $0\le r<p$, so $u^m = Q_E^h \zeta_p^{mb} t^r$. Iterating the functional equation $\theta(Q_E x; Q_E) = -x^{-1}\theta(x;Q_E)$ $h$ times gives
+\[
+\theta(u^m;Q_E) = (-1)^h \zeta_p^{-mhb}\, t^{-ph(h-1)/2 - hr}\,\theta(\zeta_p^{mb}t^r; Q_E).
+\]
+Consequently, the $t$-adic valuation of the $(a,b)$-factor is
+\begin{equation}\label{eq:tate_order}
+w_m(a) = \frac{am(m-1)}{2} - \frac{ph(h-1)}{2} - hr,
+\end{equation}
+and the leading coefficient as $t\to 0$ is $(-1)^h\zeta_p^{b(m(m-1)/2-mh)}$ when $a>0$ and $r>0$; $(-1)^h\zeta_p^{b(m(m-1)/2-mh)}(1-\zeta_p^{mb})$ when $a>0$ and $r=0$ (which cannot occur since $\gcd(m,p)=1$ and $0<a<p$); and $\zeta_p^{bm(m-1)/2}(1-\zeta_p^{mb})/(1-\zeta_p^b)^{m^2}$ when $a=0$ (where $h=r=0$ and $b\ne 0$). Under the shell-preserving involution $b\mapsto -b$, the root-of-unity phases cancel in pairs, while for $a=0$ the pair $(0,b)$ and $(0,-b)$ contributes
+\[
+\frac{(1-\zeta_p^{mb})(1-\zeta_p^{-mb})}{\bigl((1-\zeta_p^b)(1-\zeta_p^{-b})\bigr)^{m^2}} = \frac{\eta_{[mb]}}{\eta_{[b]}^{m^2}},
+\qquad \eta_b := (1-\zeta_p^b)(1-\zeta_p^{-b})\in \OO_F.
+\]
+
+Write the classical Bernoulli sum as
+\[
+ 2A(n)=\frac{1}{12p}\sum_{(a,b)\in\OO_n}(6a^2-6pa+p^2),\qquad 0\le a<p.
+\]
+At $p=41$, $m=9$, the Tate formula gives $\sum_{v\in\OO_n}w_9(v_1)=22960-80(2A(n))$. The integers $2A(n)$ in shell order are
+\[
+(-5,\, 1,\, 7,\, -21,\, -23,\, 19,\, -17,\, -1,\, -37,\, 19,\, 23,\, 27,\, 27,\, -1,\, 7,\, -5,\, -33,\, 17,\, 11,\, -15).
+\]
+The common constant $22960$ cancels since $\sum_n e_n=0$. Therefore
+\[
+ \ord_{c_1}(W_e)=-80\sum_{n=1}^{20}(2A(n))e_n,\qquad
+ \ord_{c_d}(W_e)=-80\sum_{n=1}^{20}(2A(n))e_{[n/d]}.
+\]
+
+At both levels use $K_p=\{2,4,\ldots,18\}$. For $k\in K_p$ lift the vector $(n^k)_{n\in I}\bmod p$ to an integer vector $e^{(k)}$ of sum zero, using $\sum_{n\in I}n^k=0\bmod p$. The direct Tate sum, consistent with the Bernoulli criterion of \cite[Proposition~3.1]{CarlucciPaper}, shows for each $k\in K_p$ and $d\in I$ that
+\begin{equation}\label{eq:p_div_cusp}
+p \mid \ord_{c_d}\bigl(W_{e^{(k)}}\bigr),
+\end{equation}
+and the leading coefficient of $W_{e^{(k)}}$ at $c_d$ (with respect to any $F$-rational uniformizer, well-defined in $F^\times/F^{\times p}$ by~\eqref{eq:p_div_cusp}) has class in $F^\times/F^{\times p}$ given by
+\begin{equation}\label{eq:cusp_leading}
+\gamma_{c_d}\bigl(W_{e^{(k)}}\bigr) = \prod_{b\in I} \eta_{[mb]}^{e^{(k)}_{[-\nu b^2/d]}}\,\eta_b^{-m^2 e^{(k)}_{[-\nu b^2/d]}}
+\equiv \prod_{b\in I} \eta_b^{(m^{-2k}-m^2)(-\nu)^k d^{-k} b^{2k}} \pmod{F^{\times p}}.
+\end{equation}
+Notice that for $p\equiv 3\pmod 4$ and $m=3$ (such as $p=43$), the extra even exponent $k=(p-3)/2=20$ satisfies $m^{-2k}-m^2\equiv 0\pmod p$, so $W_{e^{(20)}}$ has $p$-divisible Tate orders only because the multiplier $(m^{-2k}-m^2)$ kills a unit cusp-group eigenvalue ($\sum_{n=1}^{21} (2A(n))n^{20}\equiv 1\pmod{43}$); thus $k=20$ does not belong to the genuine modular-unit descent kernel $K_{43}$.
+
+\subsection{Integrality, nonintegral \texorpdfstring{$j$}{j}, and local residue symbols}\label{subsec:nonintegral_j}
+
+Let $S=\{\mathfrak{p}\}$ be the unique prime of $F=\Q(\zeta_p)^+$ above~$p$, and let
+\[
+F(S,p) = \{x\in F^\times/F^{\times p} : p\mid v_{\mathfrak{l}}(x)\text{ for all finite primes }\mathfrak{l}\notin S\}.
+\]
+
+\begin{proposition}[Global Kummer descent for arbitrary rational points]\label{prop:kummer_nonintegral}
+Let $p\in\{41,43\}$, with $m=9$ for $p=41$ and $m=3$ for $p=43$. Let $P\in\Xns(p)(\Q)$ be any rational point and $k\in K_p$.
+\begin{enumerate}[label=(\alph*)]
+\item For every rational prime $\ell\ne p$ and every prime $\mathfrak{l}\mid\ell$ of $F$, one has $p\mid v_{\mathfrak{l}}(W_{e^{(k)}}(P))$. Consequently, $[W_{e^{(k)}}(P)]\in F(S,p)$ (and in fact $p\mid v_{\mathfrak{p}}(W_{e^{(k)}}(P))$ as well).
+\item Let $q\equiv1\pmod p$ be an auxiliary prime and fix a primitive $p$-th root $\bar\zeta_p\in\F_q^\times$. This selects a prime $\mathfrak q$ of $F$ over $q$. Define $\lambda_q\colon\F_q^\times\to\F_p$ by $r^{(q-1)/p}=\bar\zeta_p^{\lambda_q(r)}$. For elements of valuation in $p\Z$, use $\lambda_q(u\bmod\mathfrak q)$ to mean the symbol of the unit part, which is independent of the choice of uniformizer. If $P$ reduces to a noncuspidal point $\bar P$, then $\lambda_q(W_{e^{(k)}}(P)\bmod\mathfrak q)=\lambda_q(W_{e^{(k)}}(\bar P))$. If $v_q(j(P))<0$ and $P$ reduces to the cusp $c_d$, then its Tate parameter $Q_E$ is a $p$-th power in $\Q_q^\times$, and $W_{e^{(k)}}(P)$ has the same class as $\gamma_{c_d}(W_{e^{(k)}})$ in $\Q_q^\times/\Q_q^{\times p}$. Thus
+\begin{equation}\label{eq:split_cusp_symbol}
+\lambda_q\bigl(W_{e^{(k)}}(P)\bmod\mathfrak{q}\bigr) = (m^{-2k}-m^2)(-\nu)^k d^{-k} H_q(2k) \pmod p,
+\qquad H_q(r) := \sum_{b\in I} b^r \lambda_q(\bar\eta_b).
+\end{equation}
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Since $\Xns(p)(\Q)$ has no cusps, $P$ is noncuspidal with $j(P)\in\Q$. Fix a prime $\ell\ne p$.
+
+\emph{Case 1: $v_\ell(j(P))\ge 0$.} Choose an elliptic curve $E/\Q_\ell$ with $j(E)=j(P)$ whose mod-$p$ torsion representation on $E[p]$ lands in $\Cns(p)$ after a finite extension if $j(P)\in\{0,1728\}$ (or directly over $\Q_\ell$ otherwise). Over a finite extension $L/\Q_\ell$ over which $E$ acquires good reduction $\mathcal{E}/\OO_L$ and full $p$-torsion $E[p](L)$, the divisor of $\psi_m$ on the smooth N\'eron model $\mathcal{E}$ is the horizontal Cartier divisor $[m]^*(O)-m^2(O)$. On any Weierstrass equation over $\Q_\ell$ used to define $\psi_m$, $\operatorname{div}(\psi_m)$ differs from $[m]^*(O)-m^2(O)$ only by a vertical divisor $V$ independent of the torsion point $P_v$. Because $\ell\ne p$, multiplication by $p$ on $\mathcal{E}$ is finite \'etale (this holds even when $\ell\in\{2,3\}$ or $\ell\mid m$), so each nonzero $P_v\in E[p]$ reduces to a point $\overline{P}_v\in\overline{\mathcal{E}}(k_L)$ of exact order~$p$. Since $\gcd(p,m)=1$, $\overline{P}_v\notin\overline{\mathcal{E}}(k_L)[m]$ (in particular $\overline{P}_v\ne\overline{O}$), so the section $P_v$ does not meet the support of $[m]^*(O)-m^2(O)$ on the special fiber. Therefore $v_L(\psi_m(P_v))$ equals the constant vertical valuation $v_L(V)$ for every $v\ne(0,0)$. Summing over $v\in\OO_n$ and applying $\sum_{n\in I} e^{(k)}_n = 0$ gives $v_L(W_{e^{(k)}}(P))=0$, hence $v_{\mathfrak{l}}(W_{e^{(k)}}(P))=0$ for all $\mathfrak{l}\mid\ell$. Moreover, if $\ell=q\equiv 1\pmod p$ and $v_q(j(P))\ge 0$, taking a Weierstrass model with good reduction modulo~$q$ after any needed base change to good reduction, with the extended Cartan structure, shows $W_{e^{(k)}}(P)\in\OO_{F,\mathfrak{q}}^\times$ reduces directly to $W_{e^{(k)}}(\bar P)$.
+
+\emph{Case 2: $v_\ell(j(P))<0$.} Here $j(P)\notin\{0,1728\}$, so $\Aut_{\overline{\Q}}(E)=\{\pm 1\}$ acts trivially on Cartan subalgebras. Thus $P\in\Xns(p)(\Q)$ equips any elliptic curve $E/\Q$ of $j$-invariant $j(P)$ with a $\Gal(\overline{\Q}/\Q)$-stable $\Cns(p)$-structure. Over $\Q_\ell$, $E$ is at most a quadratic twist of the Tate curve $\mathrm{Ta}(Q_E)$ with $Q_E\in\Q_\ell^\times$ and $v_\ell(Q_E)=-v_\ell(j(P))>0$; twisting multiplies $\bar\rho_{E,p}$ by a $\pm 1$-valued character, which lies in the center $\{\pm I\}\subset\Cns(p)$. Hence $\Gal(\overline{\Q}_\ell/\Q_\ell)$ maps into $\Cns(p)$ on $\mathrm{Ta}(Q_E)[p]$. In the standard Tate basis $(\zeta_p, Q_E^{1/p})$, the inertia group $I_\ell$ acts unipotently via $\sigma(Q_E^{1/p})=\zeta_p^{c(\sigma)}Q_E^{1/p}$ because $\ell\ne p$. Every nontrivial unipotent matrix in $\GL_2(\F_p)$ has order~$p$, whereas $\gcd(p,|\Cns(p)|)=\gcd(p,2(p^2-1))=1$. Thus $I_\ell$ acts trivially on $Q_E^{1/p}$, which implies $p\mid v_\ell(Q_E)$ and $Q_E = u t_0^p$ with $t_0\in\Q_\ell^\times$ and $u\in\Z_\ell^\times$ becoming a $p$-th power over an unramified extension of $\Q_\ell$. Substituting into the Tate expansion of Subsection~\ref{subsec:tate_cusps} and using~\eqref{eq:p_div_cusp} (together with $\eta_b\in\OO_{F,\mathfrak{l}}^\times$ since $\ell\ne p$) gives $p\mid v_{\mathfrak{l}}(W_{e^{(k)}}(P))$. Finally, at $\mathfrak{p}\mid p$, the unique valuation $v_{\mathfrak{p}}\colon F^\times/F^{\times p}\to\F_p$ is $G$-invariant, whereas $\sigma_d([W_{e^{(k)}}(P)]) = d^{-k}[W_{e^{(k)}}(P)]$ with $d^{-k}$ nontrivial for $k\in K_p$, forcing $p\mid v_{\mathfrak{p}}(W_{e^{(k)}}(P))$ as well.
+
+Now suppose $\ell=q\equiv 1\pmod p$ and $v_q(j(P))<0$. To preserve actual $p$-th power residue symbols in $\F_q^\times/\F_q^{\times p}$, passing to a degree-$p$ unramified extension would kill the target group; instead we use the full decomposition group $D_q=\Gal(\overline{\Q}_q/\Q_q)$. Because $q\equiv 1\pmod p$, we have $\mu_p\subset\Q_q^\times$, so the cyclotomic character on $D_q$ is trivial modulo~$p$. Consequently, the \emph{entire} decomposition group $D_q$ acts on $\mathrm{Ta}(Q_E)[p]$ by upper-triangular unipotent matrices $\bigl(\begin{smallmatrix}1 & c(\sigma)\\ 0 & 1\end{smallmatrix}\bigr)$, where $c\colon D_q\to\F_p$ represents the Kummer class of $Q_E$ in $\Q_q^\times/\Q_q^{\times p}$. Since the image of $D_q$ lies in $\Cns(p)$ and $p\nmid |\Cns(p)|$, we must have $c=0$, i.e.,
+\[
+Q_E \in \Q_q^{\times p}.
+\]
+Thus $t = Q_E^{1/p}$ lies in $\Q_q^\times$ itself (choosing the root corresponding to the cusp $c_d$ to which $P$ reduces). In the Tate expansion at $c_d$, the power $t^{\ord_{c_d}(W_{e^{(k)}})}$ is a $p$-th power in $\Q_q^\times$ by~\eqref{eq:p_div_cusp}, and the higher-order $(1+t\Z_q[[\dots]])$-series evaluates at $t\in q\Z_q$ to a $1$-unit in $1+q\Z_q\subset\Q_q^{\times p}$ (as $p\ne q$). Therefore $W_{e^{(k)}}(P)$ has the exact same class in $\Q_q^\times/\Q_q^{\times p}$ as $\gamma_{c_d}(W_{e^{(k)}})$, and applying $\lambda_q$ to~\eqref{eq:cusp_leading} gives~\eqref{eq:split_cusp_symbol}.
+\end{proof}
+
+\subsection{Cyclotomic units, global Kummer labels, and finite-field enumeration at \texorpdfstring{$p=41$}{p=41}}\label{subsec:sieve41}
+
+For $p\in\{41,43\}$, direct computation of the rational Bernoulli numbers $B_{2k}$ for $2\le 2k\le p-3$ verifies that none of their numerators is divisible by~$p$ (for $p=41$, the residues of $\mathrm{num}(B_{2k})\bmod 41$ for $2k=2,4,\dots,38$ are $1,40,1,40,5,6,7,32,38,8,32,7,11,39,19,21,38,40,22$, all nonzero). By Kummer's criterion, $p$ is a regular prime, so $\Cl(\Q(\zeta_p))[p]=0$ and a fortiori $\Cl(F)[p]=0$.
+
+\begin{lemma}[Uniform global character coordinates]\label{lem:global_label}
+Let $p\in\{41,43\}$ and $S=\{\mathfrak{p}\}$.
+\begin{enumerate}[label=(\alph*)]
+\item The $d_p=(p-1)/2$ classes $[\eta_b]$ ($b\in I$) form an $\F_p$-basis of $F(S,p)$, making $F(S,p)\simeq\F_p[G]$ a free $\F_p[G]$-module of rank~$1$. Equivalently, the Fourier elements $u_{2j} = \sum_{b\in I} b^{2j}[\eta_b]$ ($0\le j < d_p$) form an $\F_p$-eigenbasis of $F(S,p)$ with $\sigma_d(u_{2j})=d^{-2j}u_{2j}$.
+\item Fix a rational base point $y_0\in\Xns(p)(\Q)$. For every $P\in\Xns(p)(\Q)$, there exists a unique global label $\phi(P)=(\phi_k(P))_{k\in K_p}\in\F_p^9$ such that in $F(S,p)$,
+\begin{equation}\label{eq:global_phi}
+\bigl[W_{e^{(k)}}(P) / W_{e^{(k)}}(y_0)\bigr] = \phi_k(P)\, u_k \qquad (k\in K_p).
+\end{equation}
+At every auxiliary prime $q\equiv 1\pmod p$, reducing modulo $\mathfrak{q}\mid q$ yields the compatibility equation
+\begin{equation}\label{eq:local_compat}
+H_q(k)\,\phi_k(P) = \lambda_q\bigl(W_{e^{(k)}}(P)\bmod\mathfrak{q}\bigr) - \lambda_q\bigl(W_{e^{(k)}}(y_0)\bmod\mathfrak{q}\bigr) \quad\text{in }\F_p,
+\end{equation}
+where the first term on the right is evaluated on $\bar P\in\Xns(p)(\F_q)$ via Proposition~\ref{prop:kummer_nonintegral}(b).
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Because $\Cl(F)[p]=0$, the exact sequence $1\to \OO_{F,S}^\times/\OO_{F,S}^{\times p}\to F(S,p)\to\Cl_S(F)[p]\to 1$ identifies $F(S,p)$ with $\OO_{F,S}^\times/\OO_{F,S}^{\times p}$, of $\F_p$-dimension $d_p$ by Dirichlet's unit theorem (note $-1\in F^{\times p}$ as $p$ is odd). The element $\eta_1=(1-\zeta_p)(1-\zeta_p^{-1})$ is an $S$-unit of valuation $v_{\mathfrak{p}}(\eta_1)=1$, while for $b\in I\setminus\{1\}$ the ratios $\eta_b/\eta_1\in\OO_F^\times$ are the squares of the standard real cyclotomic units. By Sinnott's index theorem~\cite{Sinnott1978}, the cyclotomic units have index $h^+(p)=|\Cl(F)|$ in $\OO_F^\times$, which is coprime to~$p$ by regularity; since $2$ is also coprime to~$p$, the classes $\{[\eta_b/\eta_1] : b\ne 1\}$ span $\OO_F^\times/\OO_F^{\times p}$, and adjoining $[\eta_1]$ spans $F(S,p)$ (cf.~\cite[Proposition~4.2]{Jaswal25}). Since $\sigma_d(\eta_b)=\eta_{[db]}$, $[\eta_1]$ generates $F(S,p)$ freely over $\F_p[G]$, and the Vandermonde transform on $I$ yields the eigenbasis $\{u_{2j}\}$. By Lemma~\ref{lem:We_props} and Proposition~\ref{prop:kummer_nonintegral}(a), $[W_{e^{(k)}}(P)/W_{e^{(k)}}(y_0)]$ lies in the $\sigma_d\mapsto d^{-k}$ eigenspace $\F_p\cdot u_k$, giving~\eqref{eq:global_phi}. Applying $\lambda_q$ at the prime $\mathfrak{q}\mid q$ picked out by $\zeta_p\equiv\bar\zeta_p\pmod{\mathfrak{q}}$ gives~\eqref{eq:local_compat} since $\lambda_q(u_k)=H_q(k)$. Moreover, replacing $\bar\zeta_p$ by $\bar\zeta_p^c$ ($c\in I$) multiplies $\lambda_q$ by $c^{-1}$ while shifting $\bar\eta_b\mapsto\bar\eta_{[cb]}$ and changing the Weil-normalized basis $(P_1,P_2)$ by determinant~$c$ ($e^{(k)}\mapsto \sigma_c e^{(k)}\equiv c^{-k}e^{(k)}\pmod p$); hence both $H_q(k)$ and the right-hand side of~\eqref{eq:local_compat} scale by $c^{-k-1}\in\F_p^\times$, leaving the recovered coordinate $\phi_k(P)$ completely independent of the choice of $\bar\zeta_p\in\F_q^\times$.
+\end{proof}
+
+We now describe the complete enumeration of $\Xns(p)(\F_q)$ at primes $q\equiv 1\pmod p$ satisfying $(\sqrt{q}+1)^2 < p^2$. Every point of $\Xns(p)(\F_q)$ is either one of the $d_p$ cusps $c_d$ ($d\in I$) or lies in the coarse fiber above some $j_0\in\F_q$.
+\begin{itemize}[leftmargin=2em]
+\item \emph{Non-exceptional fibers $j_0\notin\{0,1728\bmod q\}$.} Pick a single short Weierstrass curve $E/\F_q$ with $j(E)=j_0$. Any other $\F_q$-model is a quadratic twist, which multiplies the $q$-power Frobenius $\pi_E\in\GL(E[p])$ by $-I\in Z(\Cns(p))$ and leaves both the stabilized Cartan subalgebras and the weight-zero values $W_e$ unchanged. Since $q\equiv 1\pmod p$, $\det(\pi_E)\equiv 1\pmod p$. Let $t=\Tr(\pi_E) = q+1-\#E(\F_q)$.
+  \begin{enumerate}[label=(\roman*)]
+  \item If $t\not\equiv 0\pmod p$ and $t^2-4$ is a nonsquare in $\F_p$, then $\pi_E\bmod p$ is regular semisimple nonsplit, so it lies in a unique Cartan $C_{\mathrm{ns}}(p)$ (its centralizer) and in no outer normalizer coset (since outer elements have trace zero). Thus the fiber over $j_0$ has $1$ point in $\Xns(p)(\F_q)$.
+  \item If $t\equiv 0\pmod p$, then $\pi_E\bmod p$ has characteristic polynomial $T^2+1$. When $p\equiv 1\pmod 4$ (as for $p=41$), $-1$ is a square in $\F_p$, so $\pi_E\bmod p$ is diagonalizable with eigenvalues $\pm\sqrt{-1}$; it lies in no non-split Cartan, while anticommutation $A\pi_E = -\pi_E A$ on trace-zero generators $A$ with $A^2=\nu I$ (modulo sign) cuts out $(p-1)/2 = 20$ non-split Cartans. When $p\equiv 3\pmod 4$ (as for $p=43$), $-1$ is a nonsquare in $\F_p$, so $\pi_E\bmod p$ centralizes $1$ non-split Cartan ($\F_p[\pi_E]$) and anticommutes with $(p+1)/2 = 22$ others, giving $(p+3)/2 = 23$ non-split Cartans.
+  \item If $t\not\equiv 0\pmod p$ and $t^2-4$ is a nonzero square in $\F_p$, $\pi_E\bmod p$ is regular split of nonzero trace and stabilizes $0$ non-split Cartans.
+  \item If $t^2\equiv 4\pmod p$, the only elements of $\Cns(p)$ with characteristic polynomial $(T\mp 1)^2$ are the scalars $\pm I$, which would imply $p^2\mid \#E(\F_q)$ (for $+I$) or $p^2\mid \#E^{\mathrm{tw}}(\F_q)=q+1+t$ (for $-I$). Since $(\sqrt{q}+1)^2 < p^2$, the Hasse bound $0 < q+1\mp t \le (\sqrt{q}+1)^2 < p^2$ excludes both $\pm I$.
+  \end{enumerate}
+\item \emph{Exceptional fibers $j_0\in\{0,1728\bmod q\}$.} Let $A=\Aut_{\overline{\F}_q}(E)/\{\pm 1\}$ (cyclic of order~$3$ at $j_0=0$ and order~$2$ at $j_0=1728$). By Galois descent on finite-field twists, every coarse point in $\Xns(p)(\F_q)$ above $j_0$ is represented by an $\F_q$-rational Cartan structure on at least one $\F_q$-twist $E_\xi$ of $E$ ($y^2=x^3+g^k$ for $0\le k<\gcd(6,q-1)$ at $j_0=0$, and $y^2=x^3+g^k x$ for $0\le k<\gcd(4,q-1)$ at $j_0=1728$, where $\langle g\rangle=\F_q^\times$). Moreover, by the twisted Burnside lemma ($\pi_E$ normalizes $A$ acting on the $p(p-1)/2$ non-split Cartan subalgebras), each $\pi_E$-stable $A$-orbit contributes $|A|$ to $\sum_{\alpha\in A}|\Fix(\alpha\pi_E)|$, and grouping $\alpha\in A$ into $H^1(\F_q,\Aut(E))$-twist classes of equal size shows that the exact number of coarse $\F_q$-points above $j_0$ is the average of $|\operatorname{Stab}_{\text{Cartans}}(\pi_{E_\xi})|$ across the full twist family $\{E_\xi\}$. Because $W_e$ is a well-defined coarse function (Lemma~\ref{lem:We_props}), distinct raw $W_e$-tuples across $\{E_\xi\}$ necessarily arise from distinct coarse points.
+\end{itemize}
+
+\begin{proposition}[Global localization on $\Xns(41)$]\label{prop:global41}
+Fix $p=41$, $\nu=3$, $m=9$, and base point $y_0=y_{-19}$ ($j(y_{-19})=-884736$).
+\begin{enumerate}[label=(\alph*)]
+\item At $q=83$ and $q=739$ (both $\equiv 1\pmod{41}$, with $(\sqrt{739}+1)^2 < 841 < 41^2$), the cyclotomic Fourier multipliers $H_q(k)$ for $k=(2,4,6,8,10,12,14,16,18)$ (with primitive $41$-st root $\bar\zeta_{41}=3\in\F_{83}^\times$ and $\bar\zeta_{41}=20\in\F_{739}^\times$, or normalized invariantly) are
+\[
+\theta_{83} = (32, 34, 16, 29, 33, 38, 40, 11, 6),\qquad
+\theta_{739} = (7, 39, 16, 29, 25, 2, 17, 22, 17),
+\]
+every coordinate of which is nonzero in $\F_{41}$.
+\item Twisted Burnside counting gives $\#\Xns(41)(\F_{83})=180$ and $\#\Xns(41)(\F_{739})=810$. Explicit evaluation of the normalized label map $\Phi_q\colon \Xns(41)(\F_q)\to\F_{41}^9$ yields $180$ distinct labels at $q=83$ and $810$ distinct labels at $q=739$; hence $\Phi_{83}$ and $\Phi_{739}$ are both \emph{injective} on complete coarse Cartan points.
+\item The intersection $\operatorname{im}(\Phi_{83})\cap\operatorname{im}(\Phi_{739})\subset\F_{41}^9$ consists of exactly eight labels, realized by the eight canonical rational CM points listed in Table~\ref{tab:labels41}. Consequently, for every $P\in\Xns(41)(\Q)$, there exists a unique $D\in\{-3,-7,-11,-12,-19,-27,-28,-67\}$ such that $P\equiv y_D$ in $\Xns(41)(\F_{83})$ and $P\equiv y_D$ in $\Xns(41)(\F_{739})$.
+\end{enumerate}
+\end{proposition}
+
+\begin{table}[htbp]
+\centering
+\caption{The eight surviving global Kummer labels $\phi(y_D)\in\F_{41}^9$ on $\Xns(41)$ relative to $y_{-19}$, and their coarse reductions at $q=83$ and $q=739$.}\label{tab:labels41}
+\small
+\begin{tabular}{@{}rrrrl@{}}
+\toprule
+$D$ & $j(y_D)$ & $j\bmod 83$ & $j\bmod 739$ & Global label $\phi(y_D)\in\F_{41}^9$ ($k=2,4,\dots,18$) \\
+\midrule
+$-19$ & $-884736$ & $44$ & $586$ & $(0, 0, 0, 0, 0, 0, 0, 0, 0)$ \\
+$-3$ & $0$ & $0$ & $0$ & $(1, 31, 2, 38, 37, 36, 28, 10, 16)$ \\
+$-67$ & $-147197952000$ & $66$ & $219$ & $(4, 34, 37, 3, 2, 0, 20, 40, 22)$ \\
+$-27$ & $-12288000$ & $67$ & $92$ & $(18, 14, 5, 38, 32, 6, 0, 10, 30)$ \\
+$-11$ & $-32768$ & $17$ & $487$ & $(26, 10, 24, 34, 11, 39, 23, 22, 28)$ \\
+$-12$ & $54000$ & $50$ & $53$ & $(33, 13, 30, 8, 4, 22, 9, 1, 38)$ \\
+$-7$ & $-3375$ & $28$ & $320$ & $(36, 1, 16, 9, 22, 38, 32, 6, 28)$ \\
+$-28$ & $16581375$ & $50$ & $432$ & $(39, 13, 27, 34, 13, 35, 9, 29, 30)$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{proof}
+Applying the ordinary and exceptional fiber counts just given, and including the $20$ cusps, gives totals $180$ and $810$. These agree with the independent Hecke trace point counts. Because every coordinate of $\theta_{83}$ and $\theta_{739}$ is invertible in $\F_{41}$, Lemma~\ref{lem:global_label}(b) assigns a full $9$-tuple $\Phi_q(x)\in\F_{41}^9$ to each $x\in\Xns(41)(\F_q)$. Computing $\Phi_{83}$ and $\Phi_{739}$ via~\eqref{eq:We_def} (using symplectic $41$-torsion bases normalized by Miller's Weil-pairing algorithm and cross-checked via $\psi_9(P)=\psi_3(3P)\psi_3(P)^9$) and~\eqref{eq:split_cusp_symbol} produces $180$ and $810$ distinct $9$-tuples, proving injectivity of both $\Phi_{83}$ and $\Phi_{739}$.
+
+Intersecting the two image sets leaves the eight tuples in Table~\ref{tab:labels41}, all noncuspidal at both primes. The orders listed in the table have class number one and are inert at $41$, so the associated CM points are rational and have labels in the intersection. Their $j$-invariants modulo $739$ are distinct, so they account for all eight labels. At $83$, the points $y_{-12}$ and $y_{-28}$ have the same reduced $j$-invariant, but their distinct Cartan structures have distinct labels. The injectivity at each prime proves the proposition for every rational point.
+\end{proof}

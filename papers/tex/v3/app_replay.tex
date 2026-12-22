@@ -1,0 +1,29 @@
+\section{Checking the four-level archive}\label{app:replay}
+The archive separates the two earlier calculations in \path{anc/}
+from the new material in \path{checks/}. Run
+\path{python -B -X utf8 verify.py} from the extracted root.
+This verifies the file manifest and works in a temporary copy.
+It checks saved inputs and rebuilds the two larger final systems,
+including the negative comparison to the original level-$53$ data.
+The option \path{--geometry} additionally verifies the two sets of
+diagonal witnesses against saved source traces, recomputes the
+two sets of coarse jets, and repeats the level-$53$ projective
+and Cartier checks. Neither invocation regenerates all inputs.
+
+Under \path{checks/}, the directories starting with \path{codex47}
+and \path{codex53} contain separate generators and reports.
+The entry points for the final linear algebra are
+\path{codex47_fixed_verify/join.py} and
+\path{codex53_curve/join.py}. For the latter the files
+\path{coordinates.json}, \path{nu.json} and \path{results.json}
+are the corrected data. The old input \path{wrong_O28.json} is
+retained for a negative control. The historical directories
+\path{level47_all_discs/} and \path{level53_all_discs/}
+provide selected discovery code and comparison data only.
+In particular the historical level-$53$ certificate does not give
+the corrected local equations. The archive guide lists the dependencies
+and the order of the longer computations, including the steps
+that create the source traces. The two larger calculations use
+shared candidate coordinates, followed by independent membership,
+projection, residue and lift tests. This distinction matters when
+assessing what the replay establishes.

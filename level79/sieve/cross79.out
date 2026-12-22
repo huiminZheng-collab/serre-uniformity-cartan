@@ -1,0 +1,20 @@
+317 points 391 cusps 39 fibres [(0, 165), (1, 147), (41, 5)] H [25, 16, 72, 54, 77, 66, 26, 78, 64, 9, 18, 73, 77, 59, 7, 44, 52, 17]
+1423 points 1085 cusps 39 fibres [(0, 737), (1, 677), (41, 9)] H [59, 38, 16, 63, 17, 15, 77, 51, 29, 64, 16, 8, 40, 16, 39, 22, 77, 69]
+joint sizes [424235, 5364, 86, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7]
+PASS k=2,4,8 alone yields the same seven full pairs
+46 194 11 370 [-19]
+75 533 294 50 [-16]
+105 690 75 885 [-8]
+162 974 84 1193 [-67]
+202 477 143 305 [-4]
+216 1068 200 1384 [-11]
+227 428 75 1386 [-163]
+PASS seven good-place pairs without bad labels
+PASS all 391*18 psi3 comparisons
+-19 Kimi psi3 index (1-based) 185
+-16 Kimi psi3 index (1-based) 176
+-8 Kimi psi3 index (1-based) 323
+-67 Kimi psi3 index (1-based) 261
+-4 Kimi psi3 index (1-based) 103
+-11 Kimi psi3 index (1-based) 364
+-163 Kimi psi3 index (1-based) 44

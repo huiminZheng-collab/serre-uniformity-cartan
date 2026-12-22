@@ -1,0 +1,16 @@
+1423 through j 0 39 0.05
+1423 through j 100 133 5.31
+1423 through j 200 182 9.95
+1423 through j 300 226 13.45
+1423 through j 400 311 17.42
+1423 through j 500 398 20.28
+1423 through j 600 482 22.95
+1423 through j 700 537 26.86
+1423 through j 800 586 30.19
+1423 through j 900 677 34.55
+1423 through j 1000 764 38.78
+1423 through j 1100 847 42.28
+1423 through j 1200 895 45.61
+1423 through j 1300 982 48.89
+1423 through j 1400 1074 52.88
+1423 PASS psi5 1085 rows 19530 values [(0, 737), (1, 677), (41, 9)] 53.8

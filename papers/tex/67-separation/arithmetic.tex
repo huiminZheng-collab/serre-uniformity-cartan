@@ -1,0 +1,284 @@
+
+\section{Arithmetic localization at level 67}
+We now apply the calibrated polynomials to actual modular
+units, keeping only indices for which we verify the required
+valuation conditions. In this section $B$ denotes the Cartier
+coefficient, and $\delta$ the cyclotomic leading coefficient,
+independently of the deformation notation in Section~\ref{sec:def}.
+The uniform parameters at the level prime are specified below.
+\subsection{Modular units and shell labels}
+\label{sec:global67}
+Put $p=67$, $q=269$, $F=\mathbf Q(\zeta_p)^+$ and
+$I=\{1,\ldots,33\}$. In this section $k=2,4,8$,
+with $14$ used for a separate check. We use the unit descent
+of \cite[Section 2]{Four} with the following explicit data.
+For each $k$ choose integers $e_i\equiv i^k\bmod p$ of sum
+zero. Write $[u]$ for the representative in $I$ up to sign,
+and in a Cartan-adapted basis of fixed Weil pairing put
+\[
+ W_k=\prod_{(x,y)\ne(0,0)}
+       \psi_3(P_{x,y})^{e_{[x^2-2y^2]}},\qquad
+ U_k=\prod_{i\in I}\eta_i^{e_i},\qquad
+ \eta_i=(1-\zeta_p^i)(1-\zeta_p^{-i}).
+\]
+The common weight cancels since every shell has $136$ elements.
+The determinant-one normalizer preserves the norm up to sign.
+Changing the pairing by $d$ relabels the shells by $d^{-1}$,
+so the classes of $W_k(P)$ and $U_k$ for a rational point $P$
+have character $\omega^{-k}$ modulo $p$th powers.
+
+
+Here $\zeta_p$ is the chosen Weil pairing and $P_{x,y}$ is
+the torsion point with the indicated coordinates. There are
+no rational cusps, since the cusps form a single orbit of
+degree $33$. The following auxiliary calculation will identify
+the irregular character without dividing by a vanishing number.
+
+\input{unit_formula}
+\input{elliptic}
+
+\subsection{The good prime 269 and the irregular character}
+All valuations of $W_k(P)$ are multiples of $p$. In potential
+good reduction away from $p$, pass to good reduction with full
+level structure, of ramification degree prime to $p$. There
+we allow generalized integral Weierstrass equations also at $2,3$.
+Indeed potential good reduction inertia has order at most $24$,
+and at good reduction the $p$-torsion is unramified. The
+nonzero $p$-torsion sections miss the zeros and poles of
+$\psi_3$, up to a common vertical factor. In potential
+multiplicative reduction the unipotent part of inertia on the
+Tate curve is trivial modulo $p$ by the normalizer order, so
+the Tate parameter has valuation divisible by $p$. In its
+$p$th root the order of the factor indexed by $(x,y)$ up to
+a common term is
+\[
+  w(x)=3x-ph(h-1)/2-hu,\qquad 3x=ph+u,\quad 0\le x,u<p .
+\]
+The weighted sum $\sum_{x,y}w(x)(x^2-2y^2)^k$ vanishes modulo
+$p$ since $2k<p-1$, also after the corresponding change of
+cusp coordinates. The same degree argument with an extra factor
+$y$ removes the purely root-of-unity terms in the leading product.
+The leading factors are units away from $p$.
+The unique valuation over $p$ kills all the indicated
+nontrivial characters modulo $p$.
+
+The class number of $F$ is one by \cite[Theorem 1.1]{Miller}.
+The unit space modulo $p$th powers has dimension one at each
+nontrivial character by Dirichlet's theorem and the integral
+character projectors. Take $\zeta_p\mapsto 5$ at $q$, and define
+$\lambda(v)$ by $5^{\lambda(v)}=v^{4}$ after removing the
+uniformizer power and reducing. Directly
+\[
+ H(k)=\sum_{i\in I} i^k\lambda(\eta_i),\qquad
+ (H(2),H(4),H(8),H(14))=(27,20,23,24).
+\]
+Thus $U_k$ generates each line and there is a unique
+$\rho_k\in\mathbf F_p$ such that $W_k(P)/U_k^{\rho_k}$ is a
+$p$th power in $F$. At $q$ this gives
+$\rho_k=\lambda(W_k(P))/H(k)$, also for reductions to cusps
+using the leading coefficient.
+
+\paragraph{Complete enumeration.}
+The geometric structures over an elliptic curve before
+automorphisms are the $2211$ trace-zero matrices $J$ with
+$J^2=2I_2$, modulo sign. The Frobenius matrix has determinant
+one and cannot be scalar: a twist would have all $p^2$ torsion
+points rational, contrary to Hasse's bound. A nontrivial
+Jordan block stabilizes no structure. For nonzero trace
+modulo $p$, the count is one for irreducible Frobenius and
+zero for split Frobenius. At trace zero, Frobenius is
+conjugate to $\left(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\right)$.
+There is one commuting structure since $-1$ is nonsquare.
+The anticommuting matrices have entries $(a,b;b,-a)$ with
+$a^2+b^2=2$, giving another $34$ modulo sign.
+
+At $j=0,1728$ one must count fixed geometric orbits. The
+automorphism acting on structures can be represented respectively
+by $\operatorname{diag}(z,z^{-1})$ with $z$ of order three
+and by $\left(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\right)$.
+At $j=0$, Frobenius interchanges the eigenlines, and one can
+take its matrix to be the latter matrix. At $j=1728$ it
+commutes with the automorphism, and its scalar part is half
+the trace of the curve. Direct enumeration gives $737,1123$
+geometric orbits and $35,1$ fixed orbits, respectively.
+Equivalently the sums of the fixed counts over twists are
+$70,4$, to be divided by $2,4$. The full reading tuples over
+the twists attain these orbit counts.
+
+We compute in a basis $P,\operatorname{Fr}P$ with checked
+Weil pairing, using Frobenius orbit norms for the shell
+products. If the pairing in the chosen basis is $5^e$, a binary
+norm form of discriminant $8$ is read with the additional
+factor $e$ on its values, by the determinant change of basis.
+The $33$ cusps have raw readings
+$(3^{-2k}-9)(-2)^kd^{-k}H(2k)$ for $d\in I$, by the Tate
+leading term. Here the full local unipotent image at $q$ is
+trivial since $q\equiv1\bmod p$ makes the cyclotomic character
+trivial modulo $p$ and the normalizer has order prime to $p$. The numbers of $j$-fibres of
+sizes $0,1,35$ are $119,139,11$. Thus the table in
+\path{codex67_global/table269.txt} has $557$ complete points,
+including cusps. The code \path{codex67_global/audit67.py}
+independently counts every fibre and checks every cusp.
+
+\paragraph{Comparison without a reference CM point.}
+Retain the notation $B,\pi,\delta,\Gamma_k$ of \eqref{eq:coefficient67}, so the norm multiplier is
+$d=\pm2\iota B/\delta$ with $\iota^2=2$ and
+$\delta=(\zeta_p-1)/\pi^{p+1}\bmod\pi$.
+In particular $\delta^{p-1}=-1$ by the cyclotomic equation.
+Put $r=p-1-k$ and $m=(p+1)r$. After division by its constant
+term, $U_k$ in the variable $t=\zeta_p-1$ is represented
+modulo $p$ by
+\[
+ \prod_{a=1}^{33}
+ \left(\left(\frac{(1+t)^a-1}{at}\right)^2
+                   (1+t)^{1-a}\right)^{a^k}
+ =1+c_kt^r+O(t^{r+1})
+ \quad\bmod t^{p-1}.
+\]
+Indeed one can replace $\eta_a$ by $\eta_a/\eta_1$ since
+the exponents sum to zero. The normalized factors have
+constant term one and their $p$th powers are one in this ring.
+Direct multiplication, or Lemma~\ref{lem:unitcoeff}, gives
+\[
+ (c_2,c_4,c_8,c_{14})=(24,26,0,29).
+\]
+In fact the whole product at $k=8$ is one modulo $t^{66}$,
+in accord with $67\mid B_{58}$ for the Bernoulli number.
+Thus a nonzero global unit line can have trivial local image.
+Indeed, after removing the Teichm\"uller unit, the logarithm
+in $F_{\mathfrak p}$ lies in $p\mathcal O_{F_{\mathfrak p}}$.
+It lies in $p\mathfrak p$ since the quotient is trivial as
+a Galois module and the character is nontrivial. Here logarithm
+identifies principal units with $\mathfrak p$ as the absolute
+ramification index is $33<p-1$.
+
+For the sieve only the coefficient at degree $m$ is needed.
+Taking the logarithmic derivative with respect to $\pi$ in
+the truncated ring as in the local calculation, comparison
+of the coefficient for $W_k$ with that for $U_k^{\rho_k}$
+gives
+\[
+ -d^k\Gamma_k=\rho_k m c_k\delta^r,
+ \qquad
+ 8^{k/2} B^k\Gamma_k=\rho_k m c_k .
+\]
+Write $G_k=B^k\Gamma_k$. We obtain the necessary conditions
+\[
+ G_8=0,\qquad \rho_2=52G_2,\qquad \rho_4=16G_4.
+\]
+In particular the irregular index contributes a local
+vanishing condition without division by $c_8$.
+
+\paragraph{Intersection.}
+Use parameter $h$ on the component $s=66$, where
+$j\equiv66+67h\bmod67^2$, and $t=(j-1728)/(1728p^2)\bmod p$ on $s=53$. For the latter we use representatives with
+$a=-3u$, $b=2upv$ and $u=1,2$, so $t=v^2/u$. The program
+\path{codex67_global/lock67.py} computes the local coefficients
+directly at the $134$ parameters, checking the following
+polynomials at every argument $X=h$ or $X=t$:
+\[
+\begin{array}{c|ll}
+ &s=66&s=53\\ \hline
+ G_2&50X^3+X^2+25X+3&39X+66\\
+ G_4&12X^5+63X^4+29X^3+51X^2+36X+61&47X^2+39X+11
+\end{array}
+\]
+\[
+\begin{aligned}
+ G_{8,66}&=64(X+7)(X+11)(X-7)(X-4)(X-2)\\
+          &\qquad\cdot(X^4+51X^3+14X^2+53X+43),\\
+ G_{8,53}&=15X(X-3)(X^2+36X+22).
+\end{aligned}
+\]
+The seven rational roots are $2,4,7,56,60$ on $66$ and
+$0,3$ on $53$. Matching against the $557$ points at $269$
+in columns $2,4$ gives $68$ and then four pairs, counting
+multiplicities. Equivalently, of $1114$ gcds of the three
+conditions, $1110$ are one and four are linear. The final
+list, labelled only now by the known CM points, is
+\[
+\begin{array}{r|r|r|r|r|c}
+ D&\text{row}&j\bmod269&s&h\ \text{or}\ t&(\rho_2,\rho_4)\\ \hline
+ -4&31&114&53&0&(15,42)\\
+ -16&305&204&66&2&(46,20)\\
+ -19&244&5&66&60&(6,62)\\
+ -163&221&142&66&4&(63,64)
+\end{array}
+\]
+The four $j$-invariants are distinct modulo $269$, so these
+are exactly their complete reductions. Dropping $G_8=0$
+and using $\rho_{14}=37G_{14}$ instead gives the same list
+by successive counts $1127,24,4$.
+
+\input{calibration67}
+
+\begin{proof}[Proof of Theorem~\ref{thm:lock}]
+Every rational point must meet one of the two smooth charts
+by Lemma~\ref{lem:elliptic67}. Its reductions satisfy the
+unit conditions and hence appear in the four rows above.
+The four CM orders have class number one and $67$ is inert
+in their quadratic fields. The CM algebras on torsion are
+Galois-stable, giving rational points with respective
+$j$-invariants $1728,287496,-884736,-262537412640768000$.
+Their reductions realize all four rows, proving the assertion.
+\end{proof}
+
+\paragraph{Comparison with geometric separation.}
+For the elliptic chart of Section~\ref{sec:tests}, with
+$a=-1$ and $b=pH$, the arithmetic parameter here equals
+$27H^2/4$ modulo $67$. Under this conversion, the two
+calculations with different equations coincide at all $134$
+parameters for all fourteen common indices.
+For the low triple $(2,4,6)$ the successive numbers of
+distinct bad-prime triples truncated to one, two and three
+coordinates are $67,132,134$. Yet the comparison with $269$
+leaves five pairs. The additional pair has $j=199\bmod269$
+and $(s,h)=(66,23)$. Thus even geometric separation in
+Theorem~\ref{thm:small} does not imply sharp arithmetic
+localization. In the thirteen readable columns
+$2,4,6,12,14,\ldots,30$ of this $\psi_3$ table, $216$ of the
+$286$ triples leave four pairs and every two-column choice
+leaves at least thirteen. This comparison omits the separate
+zero constraint from the irregular eighth column.
+
+\paragraph{Scope and verification.}
+The local formulas, implementation checks and explicit finite
+ranges are recorded in the accompanying files. In particular
+the bound through $2000$ concerns the two odd coefficients
+on nonelliptic lines. The closed-immersion test through $127$
+uses resultants on all lines. Neither finite calculation proves
+a uniform closed immersion theorem. The arithmetic test uses
+no bound on heights and no assertion of uniqueness inside a
+residue disc. This working note and the computations were
+produced by OpenAI Codex and its agents. Some calculations
+share finite-field libraries or input tables. No independent
+human review or proof-assistant verification is claimed.
+
+\begin{thebibliography}{99}
+\bibitem{BFL} M. Bisatt, L. Furio and D. Lombardo,
+\emph{Explicit $p$-adic Hodge theory for elliptic curves and non-split
+Cartan images}, \href{https://arxiv.org/abs/2603.04021}{arXiv:2603.04021}.
+
+\bibitem{EdixhovenParent2022} B. Edixhoven and P. Parent,
+\emph{Regular models of modular curves in prime level over
+$\mathbf Z_p^{\mathrm{ur}}$}, Doc. Math. \textbf{29} (2024),
+1017--1058, \href{https://doi.org/10.4171/DM/974}{doi:10.4171/DM/974}.
+
+\bibitem{HLLMP2026} S. Hashimoto, G. M. Lido, D. Lombardo,
+N. Mascot and P. Parent, \emph{Equationless quadratic Chabauty
+for non-split Cartan modular curves},
+\href{https://arxiv.org/abs/2608.10919}{arXiv:2608.10919}.
+
+\bibitem{Miller} J. C. Miller, \emph{Real cyclotomic fields of prime
+conductor and their class numbers},
+\href{https://arxiv.org/abs/1407.2373}{arXiv:1407.2373}.
+
+\bibitem{Four} \emph{Rational points on the non-split Cartan modular
+curves of levels 41, 43, 47 and 53}, working manuscript v3,
+15 December 2026, supplied with this note.
+
+\bibitem{SixtyOne} \emph{Rational points on the non-split Cartan
+modular curve of level 61}, working note, 15 December 2026,
+supplied with this note.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,621 @@
+\documentclass[11pt,reqno]{amsart}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage[expansion=false]{microtype}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=green!50!black,urlcolor=blue!60!black]{hyperref}
+\hypersetup{pdftitle={Rational points on the non-split Cartan modular curve of level 59},pdfsubject={Arithmetic of modular curves}}
+
+\setlength{\textwidth}{6.1in}
+\setlength{\oddsidemargin}{0.2in}
+\setlength{\evensidemargin}{0.2in}
+\setlength{\topmargin}{-0.1in}
+\setlength{\textheight}{8.6in}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{assumption}[theorem]{Hypothesis}
+
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Q}{\mathbf{Q}}
+\newcommand{\Z}{\mathbf{Z}}
+\newcommand{\F}{\mathbf{F}}
+\newcommand{\C}{\mathbf{C}}
+\newcommand{\R}{\mathbf{R}}
+\newcommand{\Pp}{\mathbf{P}}
+\newcommand{\OO}{\mathcal{O}}
+\newcommand{\TT}{\mathbb{T}}
+\newcommand{\Xns}{X_{\mathrm{ns}}^+}
+\newcommand{\Cns}{C_{\mathrm{ns}}^+}
+\newcommand{\GL}{\mathrm{GL}}
+\newcommand{\PGL}{\mathrm{PGL}}
+\newcommand{\SL}{\mathrm{SL}}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Jac}{\operatorname{Jac}}
+\newcommand{\Lie}{\operatorname{Lie}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Spf}{\operatorname{Spf}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Trd}{\operatorname{Trd}}
+\newcommand{\Nm}{\operatorname{Nm}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\Fix}{\operatorname{Fix}}
+\newcommand{\md}{\operatorname{md}}
+\newcommand{\fq}{\operatorname{fq}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\Cl}{\mathrm{Cl}}
+\newcommand{\Frob}{\mathrm{Frob}}
+\newcommand{\Ha}{\mathrm{Ha}}
+
+\title[The non-split Cartan curve at level 59]{Rational points on the non-split Cartan modular curve of level 59}
+\author{}
+\date{15 December 2026}
+\begin{document}
+\begin{abstract}
+We give a computer-assisted argument that the rational points of
+$\Xns(59)$ are the nine canonical points of complex multiplication.
+The genus and the Mordell--Weil rank are both $121$. Three modular-unit coordinates suffice at two split primes.
+We use $709$-adic quadratic Chabauty, with mixed heights on three
+cyclic bases. A trace calculation recovers the contributions of
+Hecke images to a differential of the third kind without constructing
+those images individually.
+\end{abstract}
+\maketitle
+\begin{center}\small Companion to the four-level working manuscript, v3\\
+Computer-assisted research draft for independent human review\end{center}
+
+\section{Statement and global reduction}
+Let $X=\Xns(59)$ denote the smooth projective curve for the normalizer
+of a non-split Cartan, and $J$ its Jacobian. Fix $p=59$, $q=709$
+and $r=827$. For an imaginary quadratic order of class number one
+and discriminant $D$ inert at $p$, let $y_D$ denote the point with
+Cartan algebra induced by CM on $p$-torsion. This point is rational
+because the algebra is Galois stable.
+\begin{theorem}\label{main}
+The complete list is
+\[
+ X(\Q)=\{y_D:D=-3,-4,-7,-12,-16,-19,-27,-28,-163\}.
+\]
+\end{theorem}
+\begin{corollary}
+For every non-CM elliptic curve over $\Q$, the image of the
+mod-$59$ representation is $\GL_2(\F_{59})$.
+\end{corollary}
+\begin{proof}
+The subgroup reduction in \cite[Theorem 2.3]{Lemos} puts a
+nonsurjective image in a conjugate of the normalizer, hence gives
+a point contradicting Theorem~\ref{main}.
+\end{proof}
+
+\subsection{Three characters at an irregular prime}
+We follow the modular-unit argument of \cite[Section 2]{Four},
+giving the changes at this level. Set $F=\Q(\zeta_p)^+$ and
+$I=\{1,\ldots,29\}$. Use $[a]\in I$ for the representative up to
+sign. In a Cartan-adapted basis of fixed Weil pairing, use the norm
+$x^2-2y^2$. For each $k=2,6,8$ take lifts $e_i\equiv i^k\bmod p$
+with $\sum_i e_i=0$, and put
+\[
+ W_k=\prod_{(x,y)\ne(0,0)}\psi_3(P_{x,y})^{e_{[x^2-2y^2]}}.
+\]
+All shells have the same size, so the common weight cancels.
+The determinant-one normalizer preserves the norm up to sign.
+Changing the pairing by $d$ changes shell labels by $d^{-1}$.
+These are modular units on $X_F$ with classes in character
+$\omega^{-k}$, where $\omega$ is the Teichm\"uller character.
+
+There are no rational cusps, since the cusps form a single
+closed point of degree $29$. For $P\in X(\Q)$ the valuations of
+$W_k(P)$ are divisible by $p$. Indeed, away from $p$, in potential
+good reduction the $p$-torsion sections avoid the zeros and poles
+of $\psi_3$, after a good reduction extension. Any common vertical
+factor cancels. At a pole of $j$ the unipotent inertia on the Tate
+curve is trivial on $p$-torsion, as the normalizer has order prime
+to $p$ and the twist is scalar. Hence the Tate parameter has
+valuation divisible by $p$. With $3x=ph+u$, $0\le u<p$, the
+individual order in its $p$th root is
+$w(x)=3x-ph(h-1)/2-hu$. Direct summation gives
+$\sum_{x,y\in\F_p}w(x)(x^2-2y^2)^k=0\bmod p$ for each of the
+three $k$, using $0\le x<p$. The other cusps rescale this by a unit,
+and the leading factors are units away from $p$. The unique
+valuation above $p$ is invariant and so kills these nontrivial
+characters modulo $p$.
+
+Although $59\mid B_{44}$, the real field $F$ has class number one
+by \cite[Theorem 1.1]{Miller}. Thus the classes come from units.
+Every nontrivial character of $\Gal(F/\Q)$ occurs once in units
+modulo $p$th powers by Dirichlet's theorem and the integral
+idempotents, since $29$ is invertible. Put
+$\eta_i=(1-\zeta_p^i)(1-\zeta_p^{-i})$.
+Use primitive roots $\bar\zeta_s=20,25$ for $s=q,r$ and write
+$\bar\zeta_s^{\lambda_s(a)}=a^{(s-1)/p}$ after removing the
+uniformizer power. For $\prod_i\eta_i^{e_i}$ the readings
+$H_s(k)=\sum_{i\in I} i^k\lambda_s(\eta_i)$ are
+\[
+ (H_q(2),H_q(6),H_q(8))=(45,55,40),\qquad
+ (H_r(2),H_r(6),H_r(8))=(49,15,39).
+\]
+In particular these units generate the required lines, so
+$\lambda_s(W_k(P))/H_s(k)$ must agree at both places.
+If the reduction is noncuspidal, take good reduction and a full
+level structure after extension. The weight-zero product is a
+unit there. Its reduction depends only on the coarse point, since
+simultaneously transporting the curve and its Cartan structure
+preserves the product. This includes the elliptic fibres.
+At a pole of $j$ the generic automorphisms are just $\{\pm1\}$,
+so the normalizer argument applies directly.
+For a cusp $c_d$ the unnormalized symbol is
+$(3^{-2k}-9)(-2)^kd^{-k}H_s(2k)$ by the Tate leading term.
+Here $\mu_p\subset\Q_s$ makes the entire unipotent part trivial
+and the Tate parameter a $p$th power. No integrality assumption
+on $j$ is used.
+
+\subsection{Complete point pairs}
+For each $j$ and twist use the actual trace of Frobenius. A scalar
+case is impossible by Hasse's bound applied to a possible quadratic
+twist with all $p^2$ torsion points. Nontrivial Jordan blocks are
+excluded by the group order. For distinct eigenvalues and nonzero
+trace there is one stable Cartan in the irreducible case and none
+in the split case. Trace zero gives one commuting and thirty
+anticommuting structures. For each nonempty fibre the program
+constructs a basis $P,\Frob_s P$, verifies its Weil pairing and
+enumerates binary forms of discriminant $8$ up to sign preserved
+up to sign. At $0,1728$ it counts the stable geometric orbits by
+averaging over all twists. Indeed each Frobenius-stable orbit
+contributes one to this average by the orbit-stabilizer formula.
+The distinct raw symbol tuples for the thirteen exponents
+$2,4,\ldots,26$ there attain that count. Only $2,6,8$ are
+used for the descent. The numbers of fibres of sizes $0,1,31$ are
+$(309,395,5)$ and $(464,349,14)$, respectively. Adjoin the $29$
+cusps on both sides. The point counts $579,812$ also agree with
+the traces $131,16$ by Eichler--Shimura.
+
+Keeping every occurrence of each tuple, successive matching gives
+$7996,134,9$ pairs. In particular the $812$ points give only $811$
+distinct triples at $r$. The nine pairs are as follows.
+\[
+\begin{array}{r|rr|r}
+D&j\bmod709&j\bmod827&\text{label}\\\hline
+-163&358&162&(18,3,52)\\
+-28&701&25&(31,3,25)\\
+-27&388&393&(11,16,27)\\
+-19&96&154&(2,18,51)\\
+-16&351&527&(49,14,39)\\
+-12&116&245&(24,27,1)\\
+-7&170&760&(38,9,15)\\
+-4&310&74&(42,21,44)\\
+-3&0&0&(57,1,33)
+\end{array}
+\]
+The nine rational points of the statement must realize different
+pairs by their $j$-invariants. They therefore exhaust the list,
+including each complete Cartan structure.
+
+\section{Rank and height}
+Our height calculation follows the approach of
+\cite{HLLMP2026,Jaswal121}. All tangent vectors and logarithms
+are rows, with Hecke operators acting on their right.
+\subsection{A rank bound from the modular symbols}
+Use the Hecke-equivariant isogeny of \cite{Chen} with the Fricke
+plus new quotient at $59^2$. Modular symbols give dimension
+$121$ and the rational orbit dimensions
+$2,2,3,6,8,8,16,20,56$. For the normalized eigenforms the sign
+is negative. For each embedding compute the partial sum through
+$n=58$ in
+\[
+ L'(f,1)=2\sum_{n\ge1}\frac{a_n(f)}{n}
+     \Gamma(0,2\pi n/59).
+\]
+This follows by the split Mellin integral. With $c=2\pi/59$ the
+tail has absolute value at most
+$4e^{-59c}/(59c(1-e^{-c}))<0.011768454$, by
+$|a_n|\le2n$ and $\Gamma(0,x)\le e^{-x}/x$.
+The computation isolates the roots of the simple generator below
+at 768 and 1024 bits and evaluates the Hecke polynomials by interval
+arithmetic. After subtraction of the tail every lower endpoint
+exceeds $0.610810462$. Thus the rank-one theorem for newform
+factors, as recalled in the appendix to \cite{DograLeFourn},
+gives $\rk J(\Q)=121$. The rank bound precedes the saturation test.
+
+Write $Y_D$ for the sum of the inner CM points over the ideal
+classes and $O_D$ for the sum of the anticommuting structures
+over the classes of a split order as described below. Set
+$B_q=(q+1)-T_q$ and $G_D=[B_qY_D]$. We use $\kappa=q^{-1}\log_J$
+and write a bar for reduction modulo $q$.
+
+\begin{proposition}\label{prop:beta-large}
+For $L$ the lattice of regular differentials over $\Z_q$,
+$\kappa=q^{-1}\log_J$ identifies $J(\Q)\otimes\Z_q$ with $L^\vee$.
+For the Hecke-stable integral splitting in
+\cite[Lemmas 2.1 and 2.2]{Jaswal121}, the cyclotomic height
+$h(U,V)=q\beta(\kappa U,\kappa V)$ has $\beta$ integral.
+\end{proposition}
+\begin{proof}
+The data below give $\det T_q\equiv80\bmod q$ on differentials,
+so Cartier is invertible. Also $\#J(\F_q)\equiv627\bmod q$, so the
+normalized logarithm is integral and there is no rational
+$q$-torsion. They give two full cyclic bases modulo $q$.
+Nakayama's lemma and the rank bound give the first claim.
+For the second, the functional
+$\ell(S)=q^{-1}h(G_{-7},S G_{-19})$ is integral on an integral
+spanning set by the local calculations below. For $a,b$ in the
+integral Hecke algebra, self-adjointness gives
+$q^{-1}h(aG_{-7},bG_{-19})=\ell(ab)$. The two cyclic generators
+give the claim on the whole lattice before reduction.
+\end{proof}
+
+\input{sec_beta59}
+
+
+\section{Geometry of the five correspondences}
+Let $C_n$ denote the cyclic correspondence of degree $d_n$,
+and $t_n$ its trace on regular differentials. We use
+$C_8=T_8-T_2$ and $C_{18}=T_{18}-T_2$, with $C_n=T_n$ for
+$n=2,6,10$. In particular on rows of logarithms
+$C_8=T_2^3-5T_2$ and $C_{18}=T_2(T_3^2-4I)$.
+The subtraction removes the noncyclic subgroups containing full
+$2$-torsion or full $3$-torsion, respectively. In the table the
+bracket $[a,b,\ldots]$ denotes $Y_{-a}+Y_{-b}+\cdots$.
+\[
+\begin{array}{c|r|r|r|l}
+ n&d_n&t_n&\deg\Fix C_n&\Fix C_n\\\hline
+ 2&3&-13&32&[4]+2[7]+O_{-8}\\
+ 6&12&-21&66&2[20,15]+O_{-24}\\
+ 8&12&-20&64&2[28,16,7]+O_{-32}\\
+10&18&-16&68&2[36,15,4]+O_{-40}\\
+18&36&-10&92&2[71,68,63,36]+O_{-72}
+\end{array}
+\]
+Indeed a nonreal CM element of norm $n$ has
+$4n=t^2+|D|f^2$. Enumerate signed $t$ and positive $f$ with
+$D$ an order discriminant. In the basis
+$1,(b+\sqrt D)/2$, $b\in\{0,1\}$ of the appropriate parity,
+the cyclicity test is $\gcd((t-bf)/2,f)=1$.
+In the commuting case use the inert orders and count each signed
+trace with weight $2/|\OO_D^\times|$ for the two choices of
+conjugate element modulo units. In the anticommuting case $t=0$.
+Here $-n$ is a nonzero square modulo $59$ for every chosen $n$.
+In an eigenbasis the anticommuting structures have off-diagonal
+matrices with nonsquare ratio, giving $29$ per ideal class.
+The stabilizer quotients at the elliptic invariants are included
+in the kernel count. On each loop the two local maps from the
+coarse isogeny curve have equal ramification index, the quotient
+of the stabilizer orders. The diagonal multiplicity is at least
+that index. The counts exhaust $2(d_n-t_n)$ by the trace formula.
+Indeed no cusp is fixed. A branch indexed by $ae=n$ multiplies
+the cusp label by $a/e$ up to sign. The congruence $a\equiv\pm e$
+is impossible since $a+e<59$ and $n$ is nonsquare.
+
+\subsection{Coordinates and the matched lifts}
+We use the construction in \cite[Appendix B]{Four}, with
+$z=q_{\rm Tate}^{1/59}$. For the cusp divisor $C$ use
+$M=K_X+C$ of degree $269$, with $29$ cusps. At a cusp of root
+$\xi=20^a$ use the nonzero torsion labels $P=(u,v)$,
+$J_0(u,v)=(v,2u)$ and $N(P)=v^2-2u^2$. In the notation for
+the weight-one slope sums $e_P$ of that appendix, take
+\[
+ \sum_{P\ne0}(\xi^{kN(P)}+\xi^{-kN(P)})
+              e_P(e_{bP+J_0P}+e_{bP-J_0P}).
+\]
+Use $b=2,\ldots,6$ with $1\le k\le28$, then $b=7$ with
+$1\le k\le9$. The ranks in degrees one through three are
+$149,418,687$. The nullspace of cusp evaluation has dimension
+$121$, with first $121$ positive coefficients independent at
+$a=1$. Products are tested with $1+i\deg M$ coefficients
+in degree $i$. The full linear system has ideal generated by
+quadrics since $\deg M\ge2g+2$ \cite{SaintDonat}.
+All $10757$ quadratic relations are checked at the $155$ closed
+points, or $291$ geometric points, used in the fixed divisors
+and centre evaluations together. A quotient of octics gives $j$.
+The denominator vanishes to order at least $59$ at every cusp
+and is nonzero at the points used. Equality after multiplication
+is checked through $75$ coefficients per cusp, with
+$29\cdot75>8\cdot269$. The class polynomials are computed
+by isolating integral coefficients from complex balls.
+
+Appendix~\ref{app:59logs} covers the ordinary lifts. We explain
+the remaining identification. Write $i^2=2$ over $\F_{709}$.
+For the outer packets the reduced $j$-invariants, up to conjugation,
+are respectively
+\[
+\begin{array}{r|l|l}
+ D&j&\text{degrees of the isogeny chain}\\\hline
+ -8&201&2\\
+ -24&491+8i&2,3\\
+ -32&477+5i&2,2,2\\
+ -40&66,\ 626&2,5\\
+ -72&607+12i&2,3,3
+\end{array}
+\]
+All are supersingular. For $D=-71,-68$ the representatives are
+$239+26i,464+138i,475+76i,626$ and $424+284i,498+63i$.
+Use a chain of degrees $2,3,3$ and absolute trace $1,2$
+respectively for these two inner packets. In particular the
+invariant $626$ belongs to two different calculations.
+
+We enumerate kernels along each indicated chain, including all
+isomorphisms back up to sign, on the models
+$y^2=x^3-3kx-2k$, $k=j/(j-1728)$. Each rational function
+$x\mapsto N/H$ of degree $\ell$ is checked by the identity
+\[
+ (N'H-NH')^2(x^3+Ax+B)=H(N^3+A'NH^2+B'H^3).
+\]
+Matrices of the returning maps are computed in a verified Weil
+basis over $\F_{q^4}$. The trace modulo $59$ distinguishes the
+actual traces up to sign since $4\sqrt n<59$. Reduction of the
+required CM element occurs among these chains, since $q\nmid n$.
+For an inner packet there is a unique commuting Cartan for all
+surviving matrices. For an outer packet we require anticommutation
+for all the surviving trace-zero matrices. In each case we obtain
+the full count already allowed by one matrix, so this test does
+identify the required specializations. After evaluation of the
+slope sums the geometric points in each packet are distinct.
+The $j$-coordinate alone would not suffice for this check.
+
+For a supersingular target $P$ with unramified CM lift $u$
+of $j$, use the source $\sigma P$, with $\sigma$ arithmetic
+Frobenius, even if $j(P)$ is rational in the residue field.
+This reindexes the sum over the full CM divisor. On reduction the
+unique order-$q$ subgroup is the Frobenius kernel. Moreover the
+$q^2$-power Frobenius acts on the torsion by a scalar at these
+nonelliptic invariants. Thus all images reduce to the complete
+point $\bar P$. Hensel lift the individual class polynomials and put
+\[
+ \Phi_q(\sigma u,u+X)=X^{q+1}+\sum_{m=1}^{q+1}b_m X^{q+1-m}.
+\]
+The term $(q+1)P$ has zero displacement. For the negative image
+term in $B_q$, the power-sum argument of Appendix~\ref{app:59logs}
+therefore yields the local contribution
+\[
+ \sum_{m=1}^{710}(b_m/q)[X^{m-1}](\omega/dj)
+ \pmod q ,
+\]
+followed by the trace from the residue field of the complete
+point. The last coefficient must be retained. For example, the
+six inner values of $b_{710}/709$ reduce to
+$619,630,270,304,331,687$ in the order above. The vanishing of
+the last term in the ordinary calculation uses a horizontal root.
+We lift the two basis points
+by $x(30P)=x(29P)$ for the outer packets, with unit derivative
+$(30y(30P)-29y(29P))/y(P)$, then use the slope addition formulas.
+In the indicated model the factor converting a weight-two value
+to a differential divided by $dj$ is $1/(12j)$.
+For the logarithms only $O_{-8},O_{-24},O_{-40}$ need direct
+calculation, by the two outer identities of Section~\ref{sec:beta59}.
+All five supports are constructed for the local differentials.
+
+For each of the six inner supersingular closed points we also
+solve the completed coarse equations. At a point choose a chart
+$f_h=1$ and parameter $t=f_l/f_h-(f_l/f_h)(0)$,
+and check the augmented Jacobian of $147$ quadrics is invertible.
+Thus the completed system equals the completed curve.
+Compute $J(t)=j$ by the octic quotient. Express
+$W(f_l,f_h)=f_h^2d(f_l/f_h)$ as a cubic by expansion.
+In this chart put $W=W(f_l,f_h)/f_h^3$.
+The differential for $f_s$ in Tate normalization, divided by $dj$,
+is $59(f_s/f_h)/(WJ'(t))$. We check $W(0)J'(0)\ne0$.
+Solving with the first $710$ powers starting at degree zero of
+$J(t)-J(0)$ gives the coefficients in the coarse parameter.
+All $4260$ Newton weights of these six closed points, the logarithms,
+the tangent values and their Cartier transforms agree with the
+torsion calculation. The analogous implicit calculation at the
+nine rational centres proves that $j-j(y_D)$ is a uniformizer
+there, including the elliptic centres.
+
+\section{Transporting poles and excluding second points}
+For a rational centre $y$ take two indices $a,b$ from its row
+in the final table. Put
+\[
+ Z_{ab}=(-t_bC_a+t_aC_b)/\gcd(t_a,t_b).
+\]
+Use $Z=Z_{ab}$ and $Z_{ac}$ for the triple $(a,b,c)$.
+For any rational divisor $Y$ write $v(Y)=\bar\kappa[B_qY]$.
+Define $D_Z=\Fix Z-2Z(y)$ by linearity, of degree zero by trace
+zero. Let $e$ be the row of differential values divided by $dj$
+at $\bar y$, in the regular basis. The quantities we compute are
+\begin{align*}
+ d_Z&=(v(\Fix Z)-2v(y)Z)(I-T_q)^{-1},&
+ H_Z&=\bar\beta(e,d_Z),\\
+ \nu_Z&=(\bar\omega_{D_Z}/dj)(\bar y),&
+ Q_Z&=\bar\beta(e,eZ),\qquad L_Z=\nu_Z-H_Z .
+\end{align*}
+Here $\omega_D$ denotes the differential of the third kind
+with residue divisor $D$ normalized by the chosen splitting.
+Applying $B_q$ to $[D_Z]$ and using $\det(I-T_q)\ne0$ modulo
+$q$ gives $d_Z=\bar\kappa[D_Z]$.
+
+\subsection{A trace test with a pole at the centre}
+For a reduced support $S$ off the cusps choose $s,t\in H^0(M-S)$
+with $s$ nonzero at all cusps and with simple zeros along $S$.
+Solve $tU=sV$ for $U,V\in H^0(2M)$. The kernel identifies with
+$H^0(M+B)$ for the common base divisor $B$. Its verified dimension
+$149+\deg S$ gives $B=S$. Thus $U/s$ gives a meromorphic
+differential with the allowed simple poles. Prescribe residues
+by $U(P)h(P)/W(s,h)(P)$, where $h(P)\ne0$.
+We verify that the residue matrix has rank $\deg S+28$ and solve
+it exactly. A closed point of degree $d$ contributes $d$ times
+its rational residue to the total. Balance by equal residues at
+the $29$ cusps.
+
+For a centre construct $\eta_y$ with residue one at $\bar y$ and
+residue $-1/29$ at each cusp. The image $C_n\eta_y$ may have
+noncuspidal poles only at $C_n(\bar y)$. Its residues there are
+the multiplicities in that divisor, by pullback and trace.
+Compute the expansion by the Tate formula of Section~\ref{sec:beta59},
+subtracting $T_2$ for $8,18$. We exhibit
+$\lambda\in H^0(M)$ with $\lambda(\bar y)=1$ in the chosen chart
+and $A_n\in H^0(2M)$ such that
+\[
+             \lambda C_n\eta_y=A_n .
+\]
+Indeed the difference lies in $H^0(2M+C_n(\bar y))$ and we
+verify $539+d_n$ coefficients at one cusp.
+This proves regularity at the centre and gives the value there.
+Since $d_n<709$, a loop could not have zero residue. The test
+proves absence of loops in all $27$ cases. It avoids constructing
+each individual image field.
+
+Here is a second loop test. At these ordinary centres the
+endomorphism order stays $\OO_D$. Indeed specialization identifies
+all prime-to-$q$ Tate modules, so the larger order in the same
+quadratic field has index a power of $q$ over $\OO_D$.
+The conductor is prime to $q$. A cyclic returning isogeny
+would require
+\[
+ (2x+by)^2+|D|y^2=4n,\qquad \gcd(x,y)=1,\quad b\equiv D\pmod 2,
+ \quad b\in\{0,1\}.
+\]
+Among the five indices the nonempty sets are $\{2,8\}$ for
+$-7$, $\{8\}$ for $-16,-28$ and $\{2,10\}$ for $-4$.
+Each triple in the final table avoids the corresponding set.
+
+\subsection{Normalization and an error check}
+Take the raw form for $\Fix C_n$ with balancing cusps and subtract
+$2C_n\eta_y$. The resulting cusp residue is $2t_n/29$, so forming
+$Z$ cancels all cusp poles. The unique Cartier-invariant form with
+these prescribed simple-pole residues is the reduction required
+by the height calculation. Indeed, for $N=\#J(\F_q)$ choose
+$f$ with divisor $N\bar D_Z$ and lift it to a rational function
+which is a unit near the centre. The remaining divisor has degree
+zero in every residue disc, so reduction gives $d\log f/N$ by
+\cite[Proposition 2.6 and Lemma 2.8]{Jaswal121}. The difference
+of any two solutions is regular and fixed by Cartier, hence zero
+by $\det(I-T_q)\ne0$.
+
+In the $dz/z$ convention the correction is found by requiring
+$c_i=c_{qi}$ for $1\le i\le121$, adding a regular form to the
+initial differential. These indices suffice by the regular basis
+test. We use $85790$ coefficients. One calculation corrects the
+source and fixed forms separately and uses that Cartier commutes
+with prime-to-$q$ trace. The other assembles the full differential
+using $A_n/\lambda$ before a single correction. It also adds an
+arbitrary test basis element to the initial form and checks
+invariance. All $27$ values agree.
+
+An early internal calculation used the factor $59$ on only one
+part of this sum. In detail, if $v$ is the evaluation of the
+regular basis in the chart and $e=59\rho v$, then a raw value
+$w$ and correction column $x$ in the $dz/z$ convention give
+$\rho(w+vx)$. The relation follows from
+$dq_{\rm Tate}/q_{\rm Tate}=59\,dz/z$. It is essential that
+the two summands have identical normalization.
+
+\subsection{The two equations}
+Suppose $z'\ne y$ is rational in the disc. Put $P=[z'-y]$.
+With the conventions of \cite[Lemma 3.1]{Jaswal121} the identity is
+\[
+ \int_y^{z'}\omega_{D_Z}-\int_y^{z'}\omega_{Z(z'-y)}
+       =h(P,[D_Z])-h(P,ZP).
+\]
+Indeed the supports are disjoint from $z'-y$ by the loop test.
+At other places
+intersect $z'-y$ with $\Fix Z-Z(y)-Z(z')$. Taking the norm of
+the difference of local parameters along a projection shows
+that a section meets the horizontal fixed divisor as it meets
+its own image. Cross terms cancel by transposition. At good primes
+a diagonal component is excluded by the unit leading coefficient
+of $\Phi_n(X,X)$, since in the Tate product the two exponents
+for $ae=n$ are distinct. This also covers primes dividing $n$.
+At $59$ use the horizontal and vertical calculation of
+Section~\ref{sec:beta59}. See \cite[Section 7]{Four} for
+the same norm argument on the smooth opens.
+
+Write $\tau=j(z')-j(y)=qu\ne0$. The first differential on this
+disc is integral. The second is divisible by $q$ since $Z(z'-y)$
+has degree zero in every residue disc and its support avoids the
+centre \cite[Proposition 2.6 and Lemma 2.8]{Jaswal121}.
+Integration gives $\kappa(P)=u(e+O(q))$. Divide by $\tau$ in
+$\Q_q$ before reducing. Since $v_q(\tau^m/(m+1))\ge1$ for $m\ge1$,
+the identity gives $L_Z+\bar uQ_Z=0$, including $\bar u=0$.
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+The global step leaves exactly the nine discs. The following
+table records the two rows for each one. The last entry is
+$L_1Q_2-L_2Q_1$ in $\F_{709}$.
+\[
+\begin{array}{r|c|c|c|c|c|r}
+D&(a,b,c)&\nu&H&L&Q&\det\\ \hline
+-3&2,6,8&45,233&282,307&472,635&241,38&320\\
+-4&6,8,18&527,531&467,192&60,339&523,197&429\\
+-7&6,10,18&356,30&599,176&466,563&460,310&338\\
+-12&2,6,8&591,520&491,410&100,110&164,156&396\\
+-16&2,6,10&697,625&342,257&355,368&19,474&335\\
+-19&2,6,8&130,227&37,188&93,39&334,680&584\\
+-27&2,6,8&51,150&555,309&205,550&189,37&59\\
+-28&2,6,10&538,255&553,83&694,172&127,706&180\\
+-163&2,6,8&22,208&504,272&227,645&534,108&554\\
+\end{array}
+\]
+Each determinant is nonzero. Thus the two equations cannot
+annihilate $(1,\bar u)^t$ in any disc. Each centre already gives
+a rational point.
+\end{proof}
+
+\paragraph{Computational scope and provenance.}
+The accompanying code gives both a matrix computation and a
+calculation in the polynomial algebra of $2T_2+3T_3$ using
+three mixed functionals. They give identical coefficients.
+Independent calculations share some inputs, notably the curve
+coordinates, normalizations and finite-field libraries. The
+replay guide specifies which checks use saved intermediate tables.
+This note, its computations and its audits were produced by
+OpenAI Codex and its agents, drawing on the earlier AI-assisted
+four-level manuscript. No complete independent human review or
+proof-assistant verification is claimed.
+
+\appendix
+\input{appendix59logs}
+
+
+\begin{thebibliography}{99}
+\bibitem{Chen} I. Chen, \emph{The Jacobians of non-split Cartan modular curves},
+Proc. Lond. Math. Soc. \textbf{77} (1998), 1--38.
+\href{https://doi.org/10.1112/S0024611598000392}{doi:10.1112/S0024611598000392}.
+
+\bibitem{DograLeFourn} N. Dogra and S. Le Fourn,
+\emph{Quadratic Chabauty for modular curves and modular forms of rank one},
+Math. Ann. \textbf{380} (2021), 393--448.
+\href{https://doi.org/10.1007/s00208-020-02112-3}{doi:10.1007/s00208-020-02112-3}.
+
+\bibitem{EdixhovenParent2022} B. Edixhoven and P. Parent,
+\emph{Regular models of modular curves in prime level over $\mathbb Z_p^{\mathrm{ur}}$},
+Doc. Math. \textbf{29} (2024), 1017--1058.
+\href{https://doi.org/10.4171/DM/974}{doi:10.4171/DM/974}.
+
+\bibitem{HLLMP2026} S. Hashimoto, G. M. Lido, D. Lombardo, N. Mascot, and P. Parent,
+\emph{Equationless quadratic Chabauty for non-split Cartan modular curves},
+preprint, 2026. \href{https://arxiv.org/abs/2608.10919}{arXiv:2608.10919}.
+
+\bibitem{Jaswal121} M. Jaswal,
+\emph{The rational points of the non-split Cartan modular curve of level 121},
+preprint, 2026. \href{https://arxiv.org/abs/2611.25183v1}{arXiv:2611.25183v1}.
+
+\bibitem{Four} \emph{Rational points on the non-split Cartan modular curves
+of levels 41, 43, 47 and 53}, working manuscript v3, 15 December 2026,
+supplied with this note.
+
+\bibitem{Lemos} P. Lemos, \emph{Serre's uniformity conjecture for elliptic curves with rational cyclic isogenies},
+\href{https://arxiv.org/abs/1702.01985}{arXiv:1702.01985}.
+
+\bibitem{Miller} J. C. Miller, \emph{Real cyclotomic fields of prime conductor and their class numbers},
+\href{https://arxiv.org/abs/1407.2373}{arXiv:1407.2373}.
+
+\bibitem{SaintDonat} B. Saint-Donat, \emph{Sur les \'equations d\'efinissant une courbe alg\'ebrique},
+C. R. Acad. Sci. Paris S\'er. A \textbf{274} (1972), 324--327 and 487--489.
+\end{thebibliography}
+\end{document}

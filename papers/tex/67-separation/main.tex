@@ -1,0 +1,240 @@
+\documentclass[11pt,reqno]{amsart}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage[expansion=false]{microtype}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=green!50!black,urlcolor=blue!60!black]{hyperref}
+\hypersetup{pdftitle={Separating supersingular parameters and localizing the rational points at level 67},pdfsubject={Arithmetic of modular curves}}
+
+\setlength{\textwidth}{6.1in}
+\setlength{\oddsidemargin}{0.2in}
+\setlength{\evensidemargin}{0.2in}
+\setlength{\topmargin}{-0.1in}
+\setlength{\textheight}{8.6in}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{assumption}[theorem]{Hypothesis}
+
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Q}{\mathbf{Q}}
+\newcommand{\Z}{\mathbf{Z}}
+\newcommand{\F}{\mathbf{F}}
+\newcommand{\C}{\mathbf{C}}
+\newcommand{\R}{\mathbf{R}}
+\newcommand{\Pp}{\mathbf{P}}
+\newcommand{\OO}{\mathcal{O}}
+\newcommand{\TT}{\mathbb{T}}
+\newcommand{\Xns}{X_{\mathrm{ns}}^+}
+\newcommand{\Cns}{C_{\mathrm{ns}}^+}
+\newcommand{\GL}{\mathrm{GL}}
+\newcommand{\PGL}{\mathrm{PGL}}
+\newcommand{\SL}{\mathrm{SL}}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Jac}{\operatorname{Jac}}
+\newcommand{\Lie}{\operatorname{Lie}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Spf}{\operatorname{Spf}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Trd}{\operatorname{Trd}}
+\newcommand{\Nm}{\operatorname{Nm}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\Fix}{\operatorname{Fix}}
+\newcommand{\md}{\operatorname{md}}
+\newcommand{\fq}{\operatorname{fq}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\Cl}{\mathrm{Cl}}
+\newcommand{\Frob}{\mathrm{Frob}}
+\newcommand{\Ha}{\mathrm{Ha}}
+
+\newcommand{\kk}{\overline{\F}_p}
+\title[Supersingular parameters and level 67]{Separating supersingular parameters and localizing the rational points of the non-split Cartan curve at level 67}
+\author{}
+\date{15 December 2026}
+\begin{document}
+\begin{abstract}
+We study the polynomial functions of a supersingular lift parameter
+obtained from division functions and the truncated formal logarithm.
+For every prime $p\ge17$ at most four indices give a finite map
+which is birational on each parameter line, with pairwise distinct
+images. Two fixed indices relative to $p$ bound coincidences between
+distinct lines by twelve. We describe the affine normalization defect
+on an individual line by one polynomial gcd. Two natural triples
+fail to separate in general. At $p=67$ three low indices give a
+closed immersion on all six geometric lines. For the associated
+arithmetic sieve an irregular character cuts the $134$ rational
+parameters down to seven. Two more readings at $269$ localize all
+rational points of $X_{\rm ns}^+(67)$ to four residue discs.
+\end{abstract}
+\maketitle
+\begin{center}\small Computer-assisted research draft for independent review\end{center}
+
+\section{The two separation problems}
+Let $p\ge17$ be prime, $K_0=\kk$ and $S$ the set of supersingular
+$j$-invariants in $K_0$. For each $s\in S$ choose one short equation
+$E_s:y^2=x^3+ax+b$. We use one affine line for each $s$, with a
+parameter obtained by taking the quotient of a first-order lift
+parameter by the extra automorphisms. These are the polynomial
+charts of interest in this paper. On the modular curve they
+correspond to the smooth opens of the multiplicity-one branches
+described by \cite[Corollary 5.2.10]{HLLMP2026}. See also
+\cite{EdixhovenParent2022,BFL} for the integral models and local representation
+theory. We make no assertion about an embedding of the whole
+nonreduced special fibre.
+
+The level-$61$ calculation \cite{SixtyOne} led to the following
+question. How many coefficients of the division functions, in
+the formal logarithm coordinate, suffice to recover a parameter
+\emph{and} its branch? There are two distinct issues. First,
+the functions may fail to separate parameters even geometrically.
+Second, a separating list need not isolate a short list of global
+points when compared with readings at an auxiliary prime.
+
+Write $P_{s,k}$ for the polynomials defined in
+Section~\ref{sec:def} and $P_k$ for the function on the disjoint
+union. Take $d=3$, except at $p=61$ where we take $d=2$. The
+integer $d$ specifies the division function. Set $Q=P_{p-3}$ and $Z=P_{p-7}$. Use the index set
+\[
+ I_p=\{p-3,p-7\}\cup
+ \begin{cases}
+ \{(p-5)/2\},&p\equiv1\pmod{12},\\
+ \{(p-5)/2,(p-13)/2\},&p\equiv5\pmod{12},\\
+ \{(p-7)/2\},&p\equiv7,11\pmod{12}.
+ \end{cases}
+\]
+
+\begin{theorem}\label{thm:main}
+The map $\coprod_{s\in S}\mathbf A^1_{K_0}\to
+\mathbf A^{|I_p|}_{K_0}$ with coordinates $P_k$ for $k\in I_p$
+is finite and is the normalization of its reduced image.
+The following more precise assertions hold.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item For two different branches, at most twelve pairs of
+geometric parameters agree even in just $Q,Z$. This bound
+includes intersection multiplicity in the two-parameter plane.
+\item On a single branch there is a computable polynomial $D_s$
+of degree at most $\lfloor(p-5)/4\rfloor$ whose degree is the
+length of the affine normalization quotient. Its nonzero roots
+describe all pairs of distinct points with identical readings.
+The root zero detects failure of immersion at the centre of
+a quadratic coordinate. The branch at $1728$, when present,
+is already embedded by $Q$ alone.
+\item One can use three functions for every $p$, allowing one
+linear combination of two of the stated columns when
+$p\equiv5\bmod12$.
+\end{enumerate}
+\end{theorem}
+
+In particular a finite exceptional set is the only obstruction
+to separation for this list. A complete test for closed immersion
+is given below. The theorem is geometric. It does not assume
+Vandiver's conjecture or imply that every index in $I_p$ defines
+a global unit class for points of nonintegral $j$.
+
+\begin{theorem}\label{thm:small}
+At each of the $25$ primes $17\le p\le127$ one of the triples
+\[
+          (2,4,6),\qquad (p-3,p-5,p-7)
+\]
+gives a closed immersion on all the geometric charts with the
+choices in Section~\ref{sec:tests}. Neither triple works for
+every prime. At $67$ both work, as do $(2,4,14)$ and $(2,4,18)$.
+\end{theorem}
+
+\begin{theorem}\label{thm:lock}
+Let $X=X_{\rm ns}^+(67)$ be the smooth compactified curve
+attached to the normalizer of a non-split Cartan. Let $y_D$ denote
+the rational point obtained from the CM algebra on the
+$67$-torsion for $D=-4,-16,-19,-163$. Then
+\[
+ \operatorname{red}_{269}X(\Q)
+   =\{\operatorname{red}_{269}y_D:
+                         D=-4,-16,-19,-163\}.
+\]
+For each of the four reductions, every such point also has the
+same reduced parameter at $67$ as the corresponding CM point.
+\end{theorem}
+
+The last theorem identifies \emph{complete modular points} in the
+residue field. It does not prove uniqueness inside these discs.
+We use the arithmetic framework of \cite{Four,SixtyOne} and give
+the details at the elliptic branch, including points with no model
+of good reduction over $\Q_{67}$.
+
+\section{Polynomials of the lift parameter}\label{sec:def}
+Choose lifts $\tilde a,\tilde b$ over an unramified ring with
+residue field containing the coefficients. One may take Witt
+vectors throughout. At a nonelliptic $s$ deform the coefficients
+with first-order terms $pAH,pBH$ in a transverse direction.
+In particular we may lift $j$ as $\tilde s+pH$ in
+\[
+   a=-3j/(j-1728),\qquad b=-2j/(j-1728).
+\]
+At $1728$ choose $\tilde b=0$, keep $\tilde a$ fixed and vary $b$
+by $pBH$ with $B$ a unit. At $0$ choose $\tilde a=0$, keep
+$\tilde b$ fixed and vary $a$ by $pAH$ with $A$ a unit.
+Set $e=1,2,3$ at nonelliptic invariants, $1728$, $0$ respectively.
+The coarse coordinate is $H^e$. At the elliptic invariants
+it agrees up to a nonzero factor with the reduction of
+$(j-1728)/p^2$ or $j/p^3$, by the formula for $j$.
+
+Transversality means that the directional derivative $\delta$
+of the Hasse coefficient below is nonzero. This holds in these
+coordinates. In the Legendre parameter the Hasse polynomial up to
+sign is $\sum_{i=0}^n\binom ni^2 x^i$, $n=(p-1)/2$.
+It does not vanish at $0,1$ and satisfies
+\[
+   x(1-x)F''+(1+(2n-1)x)F'-n^2 F=0
+\]
+by the coefficient recursion. A multiple root away from $0,1$
+would force all coefficients of its Taylor expansion to vanish,
+since its degree is less than $p$. The change to $j$ is
+unramified away from the elliptic values and cusps, as follows by
+differentiating the Legendre $j$-map. Scaling the differential
+only multiplies the Hasse coefficient by a unit. At $1728$
+the term linear in $b$ has nonzero coefficient because
+$p\equiv3\bmod4$; in the expansion of $(x^3+ax+b)^n$ choose
+$(n+1)/2$ cubic terms and one constant term. At $0$, where
+$p\equiv2\bmod3$, choose $(p-2)/3$ cubic terms and one linear
+term. These multinomial coefficients are nonzero.
+
+We spell out the coefficient calculation before specifying the
+scaling. In the next subsection $G_H$ denotes an inverse series.
+Later, $G_k$ with numerical subscript denotes an arithmetic
+reading.
+\input{sparse}
+
+\subsection{Descent to a parameter line}
+For each $s$ choose any $c_s\in\F_p^\times$ and put
+\[
+        P_{s,k}(H^e)=c_s^k\Gamma_k(H).
+\]
+Here $\Gamma_k$ uses $\psi_d$, with
+$\psi_2=2y$ and $\psi_3=3x^4+6ax^2+12bx-a^2$.
+For the descent let $\lambda$ be an automorphism multiplier of
+order $2e$ on the special curve, lifted to the same root of
+unity. Under the scaling $(x,y)\mapsto(\lambda^2 x,\lambda^3 y)$
+the parameter $T$ changes by $\lambda^{-1}$, and the two
+division functions have constant scaling factors. The coefficient
+at $m$ changes by $\lambda^m=1$ since $2e\mid p+1$. At $1728$
+this operation negates $H$ and at $0$ it multiplies $H$ by
+a primitive cube root. This proves descent as a polynomial
+identity. No equation $H^p=H$ is imposed.
+\input{geometry}
+\input{arithmetic}

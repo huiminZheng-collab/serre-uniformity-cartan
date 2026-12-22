@@ -1,0 +1,261 @@
+\subsection{Three Kummer coordinates at each of the two larger levels}
+\label{subsec:global4753}
+
+Write $X=\Xns(p)$ and $J=\Jac(X)$. We use two primes $q,r\equiv 1\bmod p$,
+with $q$ the prime used later for the local height. The last column lists
+the three exponents, in the order in which we impose the tests.
+\[
+\begin{array}{c|c|rr|rr|c}
+p&\nu&q&r&\bar\zeta_q&\bar\zeta_r&K_p^*\\ \hline
+47&5&283&659&4&14&(4,6,8)\\
+53&2&107&743&3&12&(2,4,8)
+\end{array}
+\]
+Here $\bar\zeta_s$ denotes our chosen primitive $p$th root in
+$\F_s^\times$, for $s=q,r$. In both cases we use $m=3$.
+
+\begin{proposition}\label{prop:global4753}
+Every rational point of $X$ has the same reductions at $q$ and $r$ as
+one of the points $y_D$ in the corresponding part of
+Table~\ref{tab:global4753}. Both equalities are on the coarse Cartan curve,
+including the level structure.
+\end{proposition}
+
+\begin{proof}
+Use the notation of Section~\ref{sec:descent}. Put
+$I=\{1,\ldots,(p-1)/2\}$ and $K_p=\{2,4,\ldots,20\}$ for $p=47$,
+$K_p=\{2,4,\ldots,24\}$ for $p=53$.
+For $k\in K_p$, write $W_k$ for~\eqref{eq:We_def} with
+$e_i\equiv i^k\bmod p$ and $\sum_i e_i=0$. Such a lift exists since
+the character is nontrivial. We give the checks extending the descent
+to these levels. With $3x=ph+u$, $0\le u<p$, put
+$w(x)=3x-ph(h-1)/2-hu$. The finite sums checked at each level are
+\[
+ \sum_{x,y=0}^{p-1} w(x)(x^2-\nu y^2)^k=0\quad\text{in }\F_p
+ \qquad(k\in K_p).
+\]
+By~\eqref{eq:tate_order} these are the orders modulo $p$ at $c_1$.
+The orders at $c_d$ are multiplied by $d^{-k}$ modulo $p$.
+
+For clarity, let $P\in X(\Q)$ and $F=\Q(\zeta_p)^+$. There are no
+rational cusps. The valuation argument of
+Proposition~\ref{prop:kummer_nonintegral} applies as follows. At a
+prime $\ell\ne p$ of potentially good reduction, over a good reduction
+extension all nonzero $p$-torsion sections avoid both $O$ and
+$[3]^*O$ on the special fiber. The common vertical contribution to the
+division polynomial cancels by the zero sum of the weights, including
+when $\ell=3$. At a pole of $j$, the Tate representation up to a
+scalar twist has unipotent inertia. Its image in $\Cns(p)$ has order
+prime to $p$, so this unipotent image is trivial. The Tate parameter
+has valuation divisible by $p$. The cusp orders above now give the
+required divisibility for $W_k(P)$, since the leading cyclotomic
+factors are units away from $p$. At $s=q,r$ the same argument applies
+to the entire decomposition group, as $\mu_p\subset\Q_s$. The Tate
+parameter is then a $p$th power in $\Q_s^\times$. Thus, at a cusp,
+the symbol of the unit part has the value
+\[
+ \lambda_s(W_k)(c_d)=(3^{-2k}-9)(-\nu)^k d^{-k}H_s(2k).
+\]
+Away from the cusps it is obtained by evaluating the division
+polynomial product on the reduction. At the unique prime of $F$ above
+$p$, the valuation is invariant, whereas the character of $[W_k(P)]$
+in $F^\times/F^{\times p}$ is $d\mapsto d^{-k}$ by
+Lemma~\ref{lem:We_props}. This last valuation also vanishes modulo $p$.
+
+For each $p$, exact computation gives $B_{2i}\ne0\bmod p$ for
+$1\le i\le(p-3)/2$. Kummer's criterion and the degree-two norm to $F$
+give $p\nmid h_F$. Consequently a class with all valuations divisible
+by $p$ comes from a unit. Each nontrivial character occurs once in the
+units modulo $p$th powers, by the logarithmic embedding and the
+integral character idempotents of $\Z_p[\Gal(F/\Q)]$. The class
+$\prod_{b\in I}\eta_b^{b^k}$ generates the required line since
+$H_r(k)\ne0$ throughout $K_p$. Hence the necessary equality for a
+pair of reductions $(P_q,P_r)$ is
+\begin{equation}\label{eq:pair4753}
+ H_r(k)\lambda_q(W_k)(P_q)=H_q(k)\lambda_r(W_k)(P_r).
+\end{equation}
+This form also handles $H_{107}(18)=0$. For the three selected
+coordinates we can divide on both sides. In level order the pairs $(H_q,H_r)$ are
+\[
+ ((20,1,12),(5,40,8)),\qquad ((52,15,51),(11,8,41)).
+\]
+
+We describe the enumeration to specify how multiplicities enter the
+test. At each $j\in\F_s$, use one short Weierstrass model except that
+at $0$ and $1728$ we run through all sextic and quartic twists,
+respectively. A quadratic twist acts by a scalar on the level
+structure. Compute the Frobenius trace $t$ by a quadratic character
+sum. The repeated-root case modulo $p$ contributes no point:
+a nontrivial projective unipotent cannot normalize the Cartan, and a
+scalar $\pm I$ would give $p^2\mid s+1\mp t$, contrary to Hasse's
+bound at these four primes. A split element with distinct roots and
+nonzero trace modulo $p$ also fixes no Cartan. In the remaining cases
+choose $U$ with $U,V=\Frob_s U$ independent in $E[p]$, checking
+the orders, independence and $\Frob_s V=tV-U$. When $t\equiv0\bmod p$
+and $p=53$, the eigenlines must be avoided.
+
+Write $e_p(U,V)=\bar\zeta_s^{\,a}$, computed by Miller's algorithm.
+List the forms
+\[
+ B(x,y)=b x^2+cxy+d y^2,\qquad b\in I,\qquad c^2-4bd=4\nu,
+ \qquad B(-y,x+ty)=\pm B(x,y).
+\]
+Indeed, $B(v)=\det(v,Av)$ represents a trace-zero generator with
+$A^2=\nu I$, up to sign. The determinant of Frobenius is $1$ modulo
+$p$, so this last test is exactly stability of the Cartan. In the
+chosen basis the Weil-normalized shell is $[a B(x,y)]$. There is one
+stable Cartan in the irreducible case of nonzero trace, and the
+trace-zero case gives $25$ or $26$ according as $p=47$ or $53$.
+For a Frobenius orbit of nonzero vectors the shell is constant.
+The contribution is therefore obtained by taking the finite-field norm
+of $\psi_3$ at a representative; the programs check its orbit length
+and the identity
+$\psi_3(R)=(x(R)-x(2R))(2y(R))^2$.
+
+At each exceptional $j$, the number of stable geometric automorphism
+orbits is the average of the fixed-Cartan counts over the twists.
+Indeed, summing fixed sets of $\alpha\Frob_s$ over the automorphism
+group counts each stable orbit with total weight equal to the group
+order. The cyclic twist classes have equal size. The programs verify
+that the number of distinct raw $K_p$-tuples across these models is
+this average, so every coarse point is counted once. The following
+entries count the $j$-fibers of the indicated sizes, before adjoining
+the $(p-1)/2$ cusps. Here $b_p$ is $25$ or $26$ as above.
+\[
+\begin{array}{c|r|rrr|r}
+ p&s&0&1& b_p &\# X(\F_s)\\ \hline
+ 47&283&171&106&6&279\\
+ 47&659&305&330&24&953\\
+ 53&107&40&61&6&243\\
+ 53&743&385&336&22&934
+\end{array}
+\]
+
+\begin{table}[tbp]
+\centering
+\caption{All matching pairs at the two larger levels. The last column
+is $(\lambda_s(W_k)/H_s(k))_{k\in K_p^*}$ for either $s=q$ or $r$,
+without subtracting any base point.}\label{tab:global4753}
+\small
+\begin{tabular}{@{}rrrrrc@{}}
+\toprule
+$p$&$D$&$j(y_D)$&$j\bmod q$&$j\bmod r$&Label\\
+\midrule
+47&$-28$&$16581375$&122&276&$(32,4,8)$\\
+&$-27$&$-12288000$&143&373&$(44,42,12)$\\
+&$-16$&$287496$&251&172&$(24,3,30)$\\
+&$-12$&$54000$&230&621&$(24,1,44)$\\
+&$-8$&$8000$&76&92&$(9,44,38)$\\
+&$-7$&$-3375$&21&579&$(38,36,4)$\\
+&$-4$&$1728$&30&410&$(18,43,20)$\\
+&$-3$&$0$&0&0&$(41,41,33)$\\
+\midrule
+53&$-67$&$-147197952000$&65&313&$(49,39,6)$\\
+&$-27$&$-12288000$&94&477&$(44,50,15)$\\
+&$-19$&$-884736$&47&177&$(33,41,36)$\\
+&$-12$&$54000$&72&504&$(13,27,36)$\\
+&$-8$&$8000$&82&570&$(14,30,48)$\\
+&$-3$&$0$&0&0&$(24,36,22)$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For the first $i$ selected coordinates, let $n_{s,i}(u)$ be the number
+of points with normalized tuple $u$. The numbers
+$\sum_u n_{q,i}(u)n_{r,i}(u)$ for $i=1,2,3$ are
+\[
+ (5628,120,8)\quad(p=47),\qquad (4384,94,6)\quad(p=53).
+\]
+The three-coordinate images at $r$ have sizes $951$ and $930$,
+respectively, so it is essential to include every preimage. For each
+row of Table~\ref{tab:global4753} the order has class number one,
+$p$ is inert and prime to its conductor, and hence the inner CM
+structure defines a rational point. Within each level the $j$-values
+modulo $q$ are distinct. These rational points already account for all
+the pairs allowed by~\eqref{eq:pair4753}.
+\end{proof}
+
+For reproducibility, the level-$47$ tables store the $m=2$
+normalization after computing the $m=3$ products. To recover the
+displayed triples one multiplies their columns $k=4,6,8$ by
+$16,10,35$, respectively, the values of
+$(3^{-2k}-9)/(2^{-2k}-4)$ modulo $47$. The level-$53$ tables store
+the raw $m=3$ symbols, before division by $H_s(k)$.
+
+\subsection{Analytic rank and the Hecke algebra at the auxiliary prime}
+\label{subsec:rank4753}
+
+\begin{proposition}\label{prop:rank4753}
+For $p=47,53$ the rank of $J(\Q)$ equals $g=\dim J$, namely $73,96$
+respectively. Write $T=T_5$ for $p=47$ and $T=T_3$ for $p=53$.
+The algebra $\Z_q[T]$ is finite \'etale of rank $g$ and
+$q\nmid\#J(\F_q)$.
+\end{proposition}
+
+\begin{proof}
+By the Chen isogeny~\cite{Chen}, we work with the Fricke-plus newspace
+of weight two and level $p^2$. Exact modular symbols in one complex
+conjugation sign give newspace dimensions $157,204$ before imposing
+the Fricke sign and $73,96$ after imposing it. The rational irreducible
+factor degrees of the characteristic polynomial of $T$ are
+\[
+ \begin{array}{c|l}
+ 47&16,24,33\\
+ 53&1,3,5,15,18,18,36 .
+ \end{array}
+\]
+In each case this polynomial is squarefree modulo $q$. To recover the
+Fourier coefficients use a cyclic vector $v$ with entries $i^2+1$
+in the computed basis, indexed from $1$. We verify that
+$M=(v,Tv,\ldots,T^{g-1}v)$ is invertible. For each prime $\ell<p$
+the commutation check $TT_\ell=T_\ell T$ shows that
+$M^{-1}T_\ell v$ gives the coefficients of $T_\ell$ as a polynomial
+in $T$. Evaluation at the simple roots, followed by the Hecke
+recurrence, gives $a_n(f)$ for $1\le n<p$ in every embedding.
+In particular, we do not need to identify eigenvectors numerically.
+
+The functional equation has sign $-1$. In~\eqref{eq:central-derivative}
+use $c=2\pi/p$ and retain $n<p$. The bound
+$|a_n|\le 2n$ and $\Gamma(0,x)\le e^{-x}/x$ give the discarded tail
+in absolute value at most
+\[
+ \frac{4e^{-pc}}{pc(1-e^{-c})}
+ <\begin{cases}0.009501 & (p=47),\\0.010635 & (p=53).\end{cases}
+\]
+After subtracting this bound from the interval lower endpoints, the
+following are strict lower bounds for $L'(f,1)$ in the order of the
+factor degrees above. The two factors of degree $18$ may be interchanged.
+\[
+\begin{array}{c|l}
+47&0.82273,\ 0.79965,\ 0.75404\\
+53&5.61656,\ 2.00515,\ 1.23241,\ 0.61076,\ 0.61166,\ 1.09721,\ 0.68962
+\end{array}
+\]
+The interval computations use Arb at $320$ and $512$ bits for level
+$47$, and $440$ and $640$ bits for level $53$. The rank-one theorem
+for modular abelian varieties~\cite[Appendix, Proposition~8]{DograLeFourn}
+now gives Mordell--Weil rank equal to dimension on every simple
+factor. This gives the asserted upper bound as well as equality.
+
+As a check on both enumerations, we obtain the following traces and
+determinants on the same space. We use Eichler--Shimura in the forms
+$\#X(\F_s)=1+s-\Tr(T_s)$ and
+$\#J(\F_s)=\det((1+s)I-T_s)$.
+\[
+\begin{array}{c|rr|rr}
+p&\Tr(T_q)&\Tr(T_r)&\det(I-T_q)\bmod q&\det(I-T_r)\bmod r\\ \hline
+47&5&-293&70&44\\
+53&-135&-190&41&591
+\end{array}
+\]
+Finally, the unit discriminant of the characteristic polynomial gives
+the asserted \'etaleness. The integral differential lattice at $q$
+is free of rank one over $\Z_q[T]$: each unramified factor has generic
+multiplicity one, and its lattice is torsion free. Its dual is free
+of rank one as well, by the perfect trace pairing. Thus the integral
+centralizer on differentials is precisely $\Z_q[T]$. In particular,
+the characteristic-zero Hecke coordinates computed on modular symbols
+transfer to the differential lattice and are integral at $q$. This
+argument uses Hecke equivariance in characteristic zero and imposes
+no condition on the degree of the isogeny at $q$.
+\end{proof}

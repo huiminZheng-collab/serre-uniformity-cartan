@@ -1,0 +1,125 @@
+\section{Global localization, rank \texorpdfstring{$60$}{60}, and bad-fiber potentials at level \texorpdfstring{$43$}{43}}\label{sec:level43}
+
+Let $X_{43}=\Xns(43)$ ($g=60$) and $J_{43}=\Jac(X_{43})$. In this section we establish the global $(173,431)$ Cartan localization on $X_{43}$, certify $\rk J_{43}(\Q)=60$, prove constant bad-prime vertical potentials across all five correspondence degrees $n\in\{2,3,5,7,8\}$ at $p=43$, and prove Proposition~\ref{prop:denom43}.
+
+\subsection{Joining local Kummer data with a singular Fourier coordinate}
+Set $p=43$, $\nu=3$, $m=3$, and $y_0=y_{-67}$ in Section~\ref{sec:descent}. For $k\in K_{43}=\{2,4,\ldots,18\}$ the Tate-order sum from \eqref{eq:tate_order} vanishes modulo $43$ after weighting by $n^k$ on the norm shells, and Galois covariance gives~\eqref{eq:p_div_cusp} at all $21$ cusps. Proposition~\ref{prop:kummer_nonintegral} and Lemma~\ref{lem:global_label} therefore apply to every rational point of $X_{43}$ (as verified directly from Bernoulli numerators, $43$ is a regular prime).
+
+\begin{proposition}[Joint global Cartan localization on $\Xns(43)$]\label{prop:global43}
+Every rational point $P\in X_{43}(\Q)$ is noncuspidal, and there exists a unique discriminant $D\in\{-4,-11,-16,-67\}$ such that the reductions of $P$ modulo $q=173$ and modulo $q=431$ in $X_{43}(\F_q)$ both coincide---as complete coarse Cartan points, including the $\Cns(43)$-structure on $43$-torsion---with the reductions of $y_D$. At the third auxiliary prime $q=947$, the four canonical CM points realize the exact same global Kummer labels in $\F_{43}^9$ and are disjoint from all $21$ cusps.
+\end{proposition}
+
+\begin{table}[htbp]
+\centering
+\caption{The four surviving global Kummer labels $\phi(y_D)\in\F_{43}^9$ on $\Xns(43)$ relative to $y_{-67}$, and their coarse reductions at $q=173$ and $q=431$.}\label{tab:labels43}
+\small
+\begin{tabular}{@{}rrrrl@{}}
+\toprule
+$D$ & $j(y_D)$ & $j\bmod 173$ & $j\bmod 431$ & Global label $\phi(y_D)\in\F_{43}^9$ ($k=2,4,\dots,18$) \\
+\midrule
+$-4$  & $1728$          & $171$ & $4$   & $(40,20,0,0,11,38,1,30,26)$ \\
+$-11$ & $-32768$        & $102$ & $419$ & $(19,22,29,22,27,25,3,33,5)$ \\
+$-16$ & $287496$        & $143$ & $19$  & $(7,36,4,1,35,38,1,34,8)$ \\
+$-67$ & $-147197952000$ & $22$  & $101$ & $(0,0,0,0,0,0,0,0,0)$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{proof}
+Using primitive $43$-rd roots $\bar\zeta_{43}=6\in\F_{173}^\times$ and $\bar\zeta_{43}=2\in\F_{431}^\times$ (with $(\sqrt{431}+1)^2 < 484 < 43^2$), the cyclotomic Fourier multipliers from Lemma~\ref{lem:global_label} for $k=(2,4,\dots,18)$ are
+\[
+\begin{split}
+ (H_{173}(k))_{k\in K_{43}} &= (35,33,8,10,35,13,37,0,23),\\
+ (H_{431}(k))_{k\in K_{43}} &= (33,5,10,40,25,10,17,36,40).
+\end{split}
+\]
+Because $H_{173}(16)=0$, equation~\eqref{eq:local_compat} at $k=16$ imposes a necessary homogeneous zero condition on the base-point-subtracted local symbol at $q=173$, while $\phi_{16}(P)$ is uniquely recovered at $q=431$. The finite-field enumeration of Subsection~\ref{subsec:sieve41} yields $278$ complete coarse points in $X_{43}(\F_{173})$ and $677$ in $X_{43}(\F_{431})$, including $21$ cusps at each prime, matching the independent Hecke trace point counts. At both primes all raw nine-coordinate tuples are pairwise distinct. At $q=173$ the $k=16$ zero condition leaves eleven candidate points; normalizing their eight nonsingular coordinates ($k\ne 16$) by $H_{173}(k)^{-1}$ and intersecting with the projection to $K_{43}\setminus\{16\}$ of the $677$ normalized labels at $q=431$ leaves exactly four compatible pairs, listed in Table~\ref{tab:labels43}. The four inert class-number-one CM points $y_{-4},y_{-11},y_{-16},y_{-67}\in X_{43}(\Q)$ have distinct $j$-invariants modulo $431$ (and modulo $173$) and therefore realize all four surviving pairs; the count of all $11\cdot677$ point pairs, retaining multiplicities under projection, forces $\bar P=\bar y_D$ in both $X_{43}(\F_{173})$ and $X_{43}(\F_{431})$. Their Cartan structures are independently confirmed via CM endomorphism actions and audited at $q=947$, where the same four global labels recur and avoid all $21$ cusp labels.
+\end{proof}
+
+\subsection{Mordell--Weil rank \texorpdfstring{$60$}{60} and the five-row bad-fiber table at \texorpdfstring{$p=43$}{p=43}}
+
+\begin{proposition}[Rank $60$ and constant bad-prime vertical potentials on $\Xns(43)$]\label{prop:rank_bad43}
+\leavevmode
+\begin{enumerate}[label=(\alph*)]
+\item The Fricke-plus weight-$2$ newspace $S_2(\Gamma_0(43^2))^{\mathrm{new},+}$ decomposes into nine Galois orbits over $\Q$ of dimensions $1,1,2,2,3,3,10,18,20$. Every constituent newform $f$ has root number $w(f)=-1$ and satisfies $L'(f,1)>0.69158$; hence $\rk J_{43}(\Q)=\dim J_{43}=60$. Moreover, quadratic twists by $D=-4$ and $D=-67$ have nonvanishing central $L$-values on subspaces of dimensions $59$ and $57$ whose sum spans all $60$ dimensions.
+\item For every $n\in\{2,3,5,7,8\}$, horizontal intersections in $i_{43}(z-y,\Fix C_n-C_n(y)-C_n(z))$ cancel on the regular model over $\Z_{43}^{\mathrm{ur}}$, and the vertical potential $42\Phi_{C_n}$ is constant across all four geometric multiplicity-one components of the minimal regular model of $X_{43}$, taking values $(6,6,6,6)$, $(8,8,8,8)$, $(12,12,12,12)$, $(12,12,12,12)$, and $(12,12,12,12)$ for $n=2,3,5,7,8$. Consequently, every trace-zero combination $Z\in\operatorname{span}\{C_2,C_3,C_5,C_7,C_8\}$ satisfies $w_Z(i,j)=0$ for all sixteen ordered component pairs $(i,j)$.
+\end{enumerate}
+\end{proposition}
+
+\begin{table}[htbp]
+\centering
+\caption{Fixed-divisor decompositions, minimal-model multidegrees, Brandt diagonals, and constant vertical potentials at $p=43$ in component order $\mathrm{SS}_{43}=(8,41,5u+36,38u+31)$.}\label{tab:bad43}
+\footnotesize
+\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{@{}rrrrlrrll@{}}
+\toprule
+$n$ & $\deg$ & $\Tr$ & $\deg\Fix$ & $\Fix(C_n)$ decomposition & Ord. & $\md(\Fix C_n)$ & $\operatorname{diag}(B_{C_n})$ & $42\Phi_{C_n}$ \\
+\midrule
+$2$ & $3$  & $-8$  & $22$ & $y_{-4}+O_{-8}$ & $21$ & $(4,6,6,6)$ & $(1,0,0,0)$ & $(6,6,6,6)$ \\
+$3$ & $4$  & $-11$ & $30$ & $2y_{-11}+O_{-12}+O_{-3}$ & $28$ & $(4,10,8,8)$ & $(0,2,0,0)$ & $(8,8,8,8)$ \\
+$5$ & $6$  & $-18$ & $48$ & $2y_{-4}+2y_{-11}+2y_{-16}+O_{-20}$ & $42$ & $(8,16,12,12)$ & $(2,4,0,0)$ & $(12,12,12,12)$ \\
+$7$ & $8$  & $-15$ & $46$ & $2H_{-24}+O_{-7}+O_{-28}$ & $42$ & $(6,12,14,14)$ & $(0,0,2,2)$ & $(12,12,12,12)$ \\
+$8$ & $12$ & $-16$ & $56$ & $2y_{-16}+2H_{-23}+2H_{-31}+(T_2-1)O_{-8}$ & $42$ & $(6,18,16,16)$ & $(0,6,4,4)$ & $(12,12,12,12)$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{proof}
+Part~(a) follows from~\eqref{eq:central-derivative} at $p=43$ with $N=160$ Fourier coefficients per constituent (tail bound $<7.590\cdot 10^{-11}$): certified $128$-bit and $224$-bit Arb ball evaluations confirm $L'(f,1)>0.69158$ across all $60$ embeddings, so Chen's isogeny~\cite{Chen} and the Gross--Zagier and Kolyvagin--Logachev theorems~\cite{DograLeFourn} give $\rk J_{43}(\Q)=60$, while exact modular-symbol evaluations give the $(59,57)$ twisted nonvanishing dimensions.
+
+For part~(b), horizontal cancellation holds for all five non-square degrees $n\in\{2,3,5,7,8\}$ by the norm argument of Section~\ref{sec:bad_lattice}: on the smooth noncuspidal open of the minimal regular model over $\Z_{43}^{\mathrm{ur}}$, a diagonal component in the special fiber at $43$ would yield a norm-$n$ supersingular endomorphism $\alpha$ satisfying $\Trd(\alpha)^2-4n\equiv 0\pmod{43}$, which is impossible since $0<4n-\Trd(\alpha)^2\le 4n\le 32<43$.
+
+To compute the vertical potentials, work over $\F_{43^2}=\F_{43}[u]/(u^2-3)$ and order the four surviving multiplicity-one minimal-model components by $\mathrm{SS}_{43}=(8,41,5u+36,38u+31)$, where $8\equiv 1728\pmod{43}$ and $5u+36,38u+31$ are the roots of $x^2+19x+16=0$. Put $e=(2,1,1,1)$ (elliptic automorphism orders modulo signs) and $s=(1/2,1,1,1)^{\mathsf t}$. By Edixhoven--Parent~\cite[Theorem~3.8]{EdixhovenParent2022}, after contracting the Drinfeld branch at $j\equiv 1728$ the survivor $F_1$ meets the Igusa component $A_0$ (multiplicity~$21$) directly, whereas $F_2,F_3,F_4$ meet $A_0$ through Drinfeld components of multiplicity~$44$ each carrying a multiplicity-$22$ tail, and the ordinary $j=0$ locus carries a two-component chain $A_0(21)\to T_1(14)\to T_2(7)$. The total-fiber relation gives $A_0^2=-7$. Writing $\alpha_j$ for the coefficient of $A_0$ in the pullback of $F_j$, the pullback coefficients along $T_1,T_2$ are $2\alpha_j/3,\alpha_j/3$ and those along the $i$-th Drinfeld branch ($i\ge 2$) and its tail are $2(\alpha_j+\delta_{ij}),\alpha_j+\delta_{ij}$; zero intersection with $A_0$ gives $\alpha=(3,6,6,6)$ and contracted intersection matrix
+\begin{equation}\label{eq:I43}
+ I_{43} = 12ss^{\mathsf t} - 42\operatorname{diag}(s) =
+ \begin{pmatrix}
+ -18 & 6 & 6 & 6 \\
+ 6 & -30 & 12 & 12 \\
+ 6 & 12 & -30 & 12 \\
+ 6 & 12 & 12 & -30
+ \end{pmatrix}.
+\end{equation}
+In the component ordering $\mathrm{SS}_{43}$, modular-polynomial factorization and the recursion $B_{C_8}=B_{C_2}^3-5B_{C_2}$ give the five $4\times 4$ Brandt matrices (each satisfying $B_{C_n}I_{43}=I_{43}B_{C_n}^{\mathsf t}$):
+\begin{gather*}
+ B_{C_2}=\begin{pmatrix}1&1&0&0\\2&0&1&1\\0&1&0&2\\0&1&2&0\end{pmatrix},\qquad
+ B_{C_3}=\begin{pmatrix}0&0&1&1\\0&2&1&1\\2&1&0&2\\2&1&2&0\end{pmatrix},\qquad
+ B_{C_5}=\begin{pmatrix}2&0&1&1\\0&4&1&1\\2&1&0&4\\2&1&4&0\end{pmatrix},\\[4pt]
+ B_{C_7}=\begin{pmatrix}0&2&1&1\\4&0&3&3\\2&3&2&2\\2&3&2&2\end{pmatrix},\qquad
+ B_{C_8}=\begin{pmatrix}0&0&3&3\\0&6&3&3\\6&3&4&2\\6&3&2&4\end{pmatrix}.
+\end{gather*}
+
+Enumerating primitive norm-$n$ elements in imaginary quadratic orders as in Subsection~\ref{subsec:41models} yields the fixed-divisor decompositions in Table~\ref{tab:bad43} (matching $\deg\Fix(C_n)=2\deg C_n-2\Tr(C_n\mid L)$ in every row). Because $\bigl(\frac{-n}{43}\bigr)=+1$ for all five degrees $n\in\{2,3,5,7,8\}$, every outer trace-zero fixed orbit is ordinary at~$43$:
+\begin{itemize}[leftmargin=2em]
+\item For $n\in\{2,5,7,8\}$, all ordinary outer fixed orbits have $j\not\equiv 0\pmod{43}$, total degree $21,42,42,42$, and meet the open ordinary locus of $A_0$ (multiplicity~$21$) with lengths $1,2,2,2$, contributing $\alpha,2\alpha,2\alpha,2\alpha$ to $\md(\Fix C_n)$, while the inert central CM terms ($y_{-4}$ at $F_1$, $y_{-11}$ at $F_2$, $y_{-16}$ at $F_1$, $H_{-24}$ at $F_3+F_4$, and $H_{-23}+H_{-31}$ at $2F_2+F_3+F_4$) contribute $\operatorname{diag}(B_{C_n})$.
+\item At $n=3$, the ordinary outer contribution is $O_{-12}+O_{-3}$ of degree $21+7=28$. Here $O_{-12}$ ($\deg 21$, $j=54000\equiv 21\not\equiv 0\pmod{43}$) meets the open ordinary locus of $A_0$ with length~$1$ and contributes $\alpha=(3,6,6,6)$. By contrast, $O_{-3}$ has degree~$7$ and $j=0$ identically, so its closure $\overline{O_{-3}}$ on the regular model specializes into the ordinary $j=0$ chain $A_0(21)\to T_1(14)\to T_2(7)$. Intersecting $\overline{O_{-3}}$ with the total special fiber gives
+\[
+ 7 = \deg(O_{-3}) = 21\bigl(\overline{O_{-3}}\cdot A_0\bigr) + 14\bigl(\overline{O_{-3}}\cdot T_1\bigr) + 7\bigl(\overline{O_{-3}}\cdot T_2\bigr),
+\]
+with non-negative integers $(\overline{O_{-3}}\cdot A_0,\,\overline{O_{-3}}\cdot T_1,\,\overline{O_{-3}}\cdot T_2)\in\Z_{\ge 0}^3$, uniquely forcing $(0,0,1)$: $\overline{O_{-3}}$ meets the terminal multiplicity-$7$ component $T_2$ transversely and contributes its pullback vector $\alpha/3=(1,2,2,2)$. Adding $2y_{-11}$ at $F_2$ gives $\md(\Fix C_3)=(3,6,6,6)+(1,2,2,2)+(0,2,0,0)=(4,10,8,8)$.
+\end{itemize}
+For any trace-zero combination $Z$, solving $I_{43}v=\varepsilon_i-\varepsilon_j$ via $v=(e_j\varepsilon_j-e_i\varepsilon_i)/42$ and using dual-isogeny symmetry $e_i(B_Z)_{ij}=e_j(B_Z)_{ji}$ in~\eqref{eq:vertical41} yields
+\begin{equation}\label{eq:Phi43}
+ w_Z(i,j) = \Phi_Z(j) - \Phi_Z(i),\qquad
+ 42\,\Phi_{C_n}(i) = e_i\bigl(\md(\Fix C_n)_i - (B_{C_n})_{ii}\bigr).
+\end{equation}
+From Table~\ref{tab:bad43}, $42\Phi_{C_n}$ is constant across $i\in\{1,2,3,4\}$ for all five $n\in\{2,3,5,7,8\}$, so $\Phi_Z$ is constant and $w_Z(i,j)=0$ for all $(i,j)$ and every trace-zero $Z\in\operatorname{span}\{C_2,C_3,C_5,C_7,C_8\}$.
+\end{proof}
+
+\subsection{Proof of Proposition~\ref{prop:denom43}}
+Let $\phi(y_D)$ be one of the four relative labels in Table~\ref{tab:labels43}, and let $b_k$ be the absolute Fourier coefficient of $[W_{e^{(k)}}(y_{-67})]$ at $k\in K_{43}$, recovered at $q=431$ where all $H_{431}(k)$ are nonzero. A prime $q\equiv 1\pmod{43}$ dividing the denominator of $j(P)$ forces $P$ to reduce to some cusp $c_d$, and~\eqref{eq:split_cusp_symbol} gives the necessary system
+\begin{equation}\label{eq:denom43}
+ H_q(2k)\,(m^{-2k}-m^2)(-3)^k d^{-k}
+   = H_q(k)\bigl(b_k+\phi_k(y_D)\bigr) \qquad (k=2,4,\ldots,18)
+\end{equation}
+for some $d\in\{1,\dots,21\}$ and $D\in\{-4,-11,-16,-67\}$. Direct evaluation finds zero solutions among all $15{,}807$ primes $q\equiv 1\pmod{43}$ up to $10^7$, and Proposition~\ref{prop:kummer_nonintegral}'s Tate inertia argument gives $43\mid v_q(b)$, whence $b\ge q^{43}>10^{301}$.
+
+For the exact Chebotarev density, set $K=\Q(\zeta_{43})$. The $21$ classes $[\eta_b]$ remain $\F_{43}$-independent in $K^\times/K^{\times 43}$ by Lemma~\ref{lem:global_label}(a) and restriction--norm on the quadratic extension $K/F$, so adjoining their $43$-rd roots defines a degree-$43^{21}$ Kummer extension of $K$ whose power-residue vector is equidistributed over primes above split rational primes $q\equiv 1\pmod{43}$ (changing the prime above~$q$ merely permutes the cusp index $d$). Under the invertible Fourier transform on $I$, the $14$ active coordinates of $H_q$ partition into the five directed paths
+\[
+ (1,2,4,8,16),\quad (3,6,12),\quad (5,10),\quad (7,14),\quad (9,18),
+\]
+where node $i$ denotes $H_q(2i)$. For each of the $4\cdot 21=84$ pairs $(D,d)$, the root value on each path determines all downstream values by~\eqref{eq:denom43} (vanishing identically if the root vanishes). Counting the distinct projected ratio patterns $n_S$ for each subset $S$ of nonzero path roots gives
+\[
+ \frac{\sum_S n_S\,42^{|S|}}{43^{14}}
+ = \frac{12\,347\,408\,011}{73\,885\,357\,344\,138\,503\,765\,449},
+\]
+proving Proposition~\ref{prop:denom43}.

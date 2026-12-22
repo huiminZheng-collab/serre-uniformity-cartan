@@ -1,0 +1,272 @@
+
+\section{The normalization and its defect}
+Here the first two coordinates in the argument are $Q$ and $Z$,
+independent of the branch. For clarity let $A_j$ be the
+coefficients of the logarithmic derivative of the division
+function in Section~\ref{sec:sparse67}. The following identities
+can be checked just by expanding through degree twelve:
+\[
+\begin{array}{c|cc|l}
+ d&A_4&A_6&A_{12}\\\hline
+ 2&4a/5&12b/7&248a^3/1625-372b^2/637\\
+ 3&24a/5&144b/7&32208a^3/1625-48312b^2/637 .
+\end{array}
+\]
+In particular $A_{12}=u_da^3+v_db^2$ with $v_d\ne0$ for the
+chosen $d$ at every prime considered. This is the reason for
+the change at $61$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+For even $r=2,4,6$ and $k=p-1-r$ the sparse formula has degree
+at most $r$ in the rigidified parameter $H$ since $2r<p-1$.
+Its coefficient of $H^r$ after scaling is
+\[
+       \binom{2r-1}{r} A_{2r}(\delta/c_s)^r .
+\]
+In particular $Q$ is quadratic in $H$ on every branch except
+$0$. At a nonzero $s$ we obtain the following value at infinity:
+\begin{equation}\label{eq:infinity}
+ \lim_{H\to\infty}\frac{Z}{Q^3}
+       =\frac{462 A_{12}}{27 A_4^3}
+       =u'_d+v'_d\,\frac{b^2}{a^3},\qquad v'_d\ne0.
+\end{equation}
+This value is a function of the branch alone, and distinguishes
+all nonzero invariants by $j=1728\cdot4a^3/(4a^3+27b^2)$.
+A zero value means the numerator drops in degree. There is no
+need to exclude it.
+
+On two different nonelliptic branches, homogenize the two
+differences of $Q$ and $Z$ in the plane of their two parameters
+to degrees two and six. The first equation at infinity forces
+both parameter coordinates nonzero. The second would imply
+equality in \eqref{eq:infinity}, which is impossible. Thus there
+is no common component, and B\'ezout gives the bound twelve.
+On the $1728$ line $Q$ has degree one and $Z$ degree at most
+three in the coarse parameter. Eliminating the linear parameter
+gives degree six against a nonelliptic branch by the same
+leading ratio. On the $0$ line $Q$ is constant and $Z$ has
+degree two in the coarse parameter, since $a=0$, $b\ne0$.
+This gives a bound of four against a nonelliptic branch and two
+against the $1728$ line. This proves (i).
+
+On a nonelliptic line put $v=4$ if $p\equiv1\bmod4$ and
+$v=6$ if $p\equiv3\bmod4$. Take $k=(p-1-v)/2$. Then $k+1$ is
+odd and the coefficient of $H^{k+1}$ is
+\[
+                 c_s^k\delta^{k+1} A_v^p\ne0 .
+\]
+Thus the degrees of this coordinate and $Q$ are coprime.
+On the $0$ line use $v=6$ for $p\equiv11\bmod12$ and $v=12$
+for $p\equiv5\bmod12$. In both cases the leading coefficient is
+again nonzero. The degree in the coarse variable is respectively
+$(p-5)/6$ or $(p-11)/6$, both odd. We have a quadratic coordinate
+and an odd-degree one on each line where $Q$ alone does not
+already give an embedding.
+
+Here is the precise algebra behind the odd-degree test.
+Translate the coarse variable to $T$ so that the quadratic
+coordinate ($Z$ on the $0$ line) is affine linear in $U=T^2$.
+Decompose each selected coordinate as
+$E_i(U)+T O_i(U)$, and write $D_s=\gcd_i O_i$ with monic
+normalization. Some $O_i$ is nonzero. With $K_0=\kk$, the
+image algebra on this branch is exactly
+\begin{equation}\label{eq:conductor}
+ K_0[U]+T D_s(U)K_0[U]\ \subset\ K_0[T].
+\end{equation}
+In fact the algebra contains $U$, and subtracting the even
+parts and taking a B\'ezout combination gives $TD_s(U)$.
+The opposite inclusion follows by multiplication. This proves
+birationality, since $T$ belongs to the fraction field. The
+normalization is finite and the quotient has dimension
+$\deg D_s$. Multiplication by $1,T$ shows that the conductor
+in the normalization is $D_s(T^2)K_0[T]$. For $u\ne0$ the pair
+$\pm\sqrt u$ is identified exactly when $D_s(u)=0$.
+The centre has zero tangent map exactly when $D_s(0)=0$.
+The odd-degree coordinate bounds $\deg D_s$ by half its
+degree minus one half, hence by $\lfloor(p-5)/4\rfloor$.
+For the linear branch take $D_s=1$. This proves (ii).
+Each branch is finite over its image since it has a nonconstant
+polynomial coordinate. There are finitely many branches and
+their images are distinct by (i), proving the normalization
+assertion.
+
+Finally suppose $p\equiv5\bmod12$. Let $R_4,R_{12}$ denote the
+extra columns corresponding to $v=4,12$. Use
+$R_4+\lambda R_{12}$. On a nonelliptic branch the leading
+odd degree of $R_4$ is strictly larger, and is preserved.
+On the $0$ line, after centering $Z$, the odd part of $R_{12}$
+is nonzero. At most one $\lambda$ can cancel the whole odd
+part, so even $\lambda\in\{0,1\}$ suffices for a suitable choice.
+On this line the degree of $R_4$ is at most $(p-5)/6$, so the
+bound in (ii) still holds. This proves (iii).
+\end{proof}
+
+\begin{corollary}\label{cor:aggregate}
+On any $s_0$ of the parameter lines, the number of unordered
+pairs of distinct geometric points with equal values of the
+stated coordinates is at most
+\[
+   12\binom{s_0}{2}+\sum_s\deg D_s.
+\]
+In particular on $s_0$ rational lines the number of distinct
+images of the $ps_0$ rational parameters is at least
+$ps_0-12\binom{s_0}{2}-s_0\lfloor(p-5)/4\rfloor$.
+\end{corollary}
+\begin{proof}
+Count pairs on different lines by (i), and pairs on the same
+line by (ii). A fibre containing $m$ rational points loses
+$m-1\le\binom m2$ values in passing to the image.
+\end{proof}
+
+\begin{remark}
+There is a short exact test for a closed immersion for any
+enlargement of this list. Check that every $D_s=1$, then
+exclude common solutions for distinct lines among the at most
+twelve candidates of (i). These conditions suffice because each
+branch is then embedded with closed image and the images are
+disjoint. Conversely a closed immersion has both properties.
+The same test works with a different list containing $Q,Z$
+if an odd part survives on each quadratic branch.
+\end{remark}
+
+\subsection{Testing the odd parts with Eisenstein series}
+The next calculation gives alternatives to the middle indices
+in Theorem~\ref{thm:main}. It is useful because detecting a
+nonzero cubic or quintic term yields the stronger bound one or
+two for the individual normalization defect when the relevant
+high columns are included.
+\input{odd}
+
+\begin{corollary}
+For $17\le p\le2000$, on every nonelliptic geometric line,
+the three columns $p-3,p-5,p-7$ give an affine normalization
+quotient of dimension at most two. Outside the eight primes
+listed above it is at most one.
+\end{corollary}
+\begin{proof}
+Apply \eqref{eq:conductor} to the odd parts of the quartic and
+sextic after centering the quadratic. The finite computation
+ensures that at least one is nonzero. The factor $d^{12}-d^2$
+is invertible for the prescribed choice of $d$. For the
+quartic, $d^8-d^2$ is likewise invertible for $p\ge17$.
+\end{proof}
+
+\section{Closed immersions and explicit collisions}\label{sec:tests}
+Here we fix the conventions for Theorem~\ref{thm:small}.
+Use $\F_{p^2}=\F_p[i]$, with $i^2$ the least positive
+quadratic nonresidue. Lift the two coefficients of each
+invariant in the basis $1,i$ by least residues. Use the
+displayed $j$-model on a nonelliptic chart. If its
+$p^2$-Frobenius is $[p]$, twist it to get $[-p]$ by the
+first nonsquare $a_0+i$ for $a_0=0,\ldots,p-1$.
+On the $1728$ and $0$ charts take respectively
+$(a,b)=(-1,pH),(pH,1)$. In all cases we check
+$\#E_s(\F_{p^2})=(p+1)^2$ by enumeration. We take
+\[
+        c_s=\left([x^{p-2}](x^3+ax+b)^{(p-1)/2}\right)^p
+\]
+in the residue field, verifying $c_s\in\F_p^\times$. The
+dependence on the scale is important in comparisons between
+different lines. The arithmetic reason for this choice is
+explained at level $67$ below.
+
+\begin{proof}[Proof of Theorem~\ref{thm:small}]
+The file \path{codex67_separation/charts.py} computes
+the Hasse polynomial and all its roots, then the first-order
+lift polynomials in the two-dimensional unramified ring.
+For $D=1+aT^4+bT^6$, compute $D^{-1/2}$ as
+$D^{(p^3-1)/2}$ modulo $(p^2,T^{p^2-1})$. Indeed all relevant
+nonconstant binomial coefficients of $D^{p^3}$ vanish in
+that ring. Divide the coefficient of $T^{n-1}$ by $n$ before
+reducing, losing at most one factor of $p$.
+For evaluation without series reversion use
+\[
+ \Gamma_k(H)=[T^m]\frac{T\Psi'(T)}{\Psi(T)}
+        \left(\frac{L_H(T)}T\right)^{-m}.
+\]
+This is formal substitution in the residue defining the
+logarithmic derivative, first in characteristic zero.
+Writing $L_H/T=A+HB_1$, we have $\ord_T B_1\ge p-1$ and
+\[
+ (A+HB_1)^{-m}\equiv (A+HB_1)^{1+k}
+       \sigma(A)(T^p)^k\pmod {T^{m+1}}
+\]
+where $\sigma$ is coefficient Frobenius. This uses
+$-m=1+k+pk-p^2$ and $p(p-1)>m$. It holds over the polynomial
+ring in $H$. At $H=1+2i$ we also use actual inverse powers.
+
+For a triple write $f_k=P_{s,k}(X)-P_{t,k}(Y)$, dividing first
+by $X-Y$ when $s=t$. A common root of the three differences
+detects a collision, or on the divided diagonal a vanishing
+tangent vector. We eliminate $Y$ by taking resultants of the
+first difference with each of the others. The degree in $X$ for
+a pair of bidegrees $(a,b),(c,d')$ is at most $ad'+bc$.
+Leading coefficients in $Y$ are nonzero constants in the
+positive-degree cases. We interpolate at more than the degree
+bound using distinct elements of $\F_{p^2}$. A nonconstant gcd
+of resultants is checked in its actual fibres whenever the
+roots split. If the first coordinate on the $0$ line is
+constant we use direct substitution via the linear second
+coordinate. A successful test excludes all common roots over
+the algebraic closure. The morphism is finite because some
+coordinate is nonconstant on each line. Every nonempty geometric
+fibre is then a single reduced point by the two tests, hence the
+map is a closed immersion by Nakayama's lemma.
+
+The scripts \path{scan.py} and \path{collisions.py} in the same
+directory give the following exhaustive failure lists in the
+specified range:
+\[
+\begin{array}{c|l}
+ (2,4,6)&29,\ 47,\ 71,\ 103\\
+ (p-3,p-5,p-7)&17,\ 79,\ 113
+\end{array}
+\]
+For the low triple, examples at the first three primes are respectively
+\[
+\begin{array}{r|rr|c}
+p&(s,X)&(t,Y)&\text{common triple}\\\hline
+29&(0,22)&(2,13)&(11,15,23)\\
+47&(36,39)&(44,29)&(39,4,36)\\
+71&(40,31)&(66,24)&(29,24,46)
+\end{array}
+\]
+Here $X,Y$ are coarse parameters. At $103$ the two roots of
+$X^2+64X+58$ on the $23$ line give the same three values.
+For the high triple the collisions at $17$ and $113$ are
+$(0,5),(8,7)$ and $(0,28),(99,47)$, respectively. At $79$
+the two roots of $X^2+9X+72$ on the $17$ line have identical
+images. Both quadratic examples are irreducible over the prime
+field, so a rational-point test alone would miss them.
+
+At $67$ the six invariants are $53,66,45\pm30i,63\pm32i$
+with $i^2=2$. All $21$ unordered pairs including the diagonal
+pairs pass the elimination test for each of the four stated
+triples, using \path{geometry.py}. In contrast, the tenth
+column from the level-$61$ example with $\psi_3$ vanishes
+identically at $67$. The next lemma explains the loss of this column.
+\end{proof}
+
+\begin{lemma}\label{lem:change}
+Let $\Gamma_{k,d}$ indicate the choice of division function.
+For $d,l\in\{2,3\}$ one has
+\[
+ (l^{-2k}-l^2)\Gamma_{k,d}=(d^{-2k}-d^2)\Gamma_{k,l}.
+\]
+In particular $\Gamma_{10,3}=0$ in characteristic $67$.
+\end{lemma}
+\begin{proof}
+The identity of division functions
+\[
+ \psi_d([l]P)\psi_l(P)^{d^2}
+       =\mathrm{const}\cdot\psi_l([d]P)\psi_d(P)^{l^2}
+\]
+follows by comparing divisors. Work on a lift in characteristic
+zero. In the formal logarithm variable the multiplication maps
+are linear. Logarithmic differentiation and extraction in degree
+$m$ therefore give the identity with $l^m,d^m$ in place of the
+negative powers. The coefficients through this degree are
+integral by the truncation argument. Reduce modulo $p$ and
+use $m\equiv-2k\bmod(p-1)$. At $67$, $3^{22}=1$ and
+$2^{22}\ne1$.
+\end{proof}

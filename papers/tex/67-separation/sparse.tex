@@ -1,0 +1,99 @@
+\subsection{Sparse coefficients}
+\label{sec:sparse67}
+
+Work over a perfect residue field of characteristic $p\ge 17$,
+with a supersingular short Weierstrass curve $y^2=x^3+ax+b$.
+Fix lifts of the coefficients to the unramified ring and consider
+a deformation with coefficients $a+pAH,b+pBH$ modulo $p^2$.
+Here $H$ is the variable on the rigidified chart. Denote by $\delta$
+the directional derivative in direction $(A,B)$ of the Hasse
+coefficient
+\[
+ {\rm Ha}(a,b)=[x^{p-1}](x^3+ax+b)^{(p-1)/2}.
+\]
+We assume $\delta\ne0$. Use $T=x^{-1/2}\sim-x/y$ and let $L_H$
+be the formal logarithm, truncated below degree $p^2$ and then
+reduced modulo $p$. Its integrality in this range follows from
+height two, by comparison in $L_H([p](T))=pL_H(T)$ before reduction.
+Write $G_H$ for the compositional inverse, and let $\Psi(T)$ be
+the division function $\psi_d$ for $d=2$ or $3$. Put
+\[
+ A_\ell=[z^\ell]\left(z\frac{d}{dz}\log\Psi(G_0(z))\right),\qquad
+ m=(p+1)(p-1-k)
+\]
+for even $2\le k\le p-3$. Logarithmic derivatives are used
+formally, so negative orders at the origin are allowed. Write
+$\Gamma_k(H)$ for the corresponding coefficient of degree $m$
+using $G_H$. No Cartan or cyclotomic multiplier is included here.
+
+\paragraph{Translation and sparse sampling.}
+We have
+\[
+ L_H=L_0+\delta H L_0^p\bmod T^{p^2},\qquad
+ G_H(z)=G_0(z-\delta H z^p)\bmod z^{p^2}.
+\]
+Indeed, write $f=1+aT^4+bT^6$, $g=AT^4+BT^6$ and
+$u=f^{-1/2}$. Only terms at $T^{ip-1}$ in $L'_H$ can
+contribute to the change in $L_H$ after division by the degree.
+Their changes divided by $pH$ are the indicated coefficients of
+\[
+ -\tfrac12 f^{-3/2}g=
+ \tfrac{p-1}{2} f^{(p-3)/2}g\, u^p\pmod p.
+\]
+The polynomial factor is even of degree at most $3p-3$.
+Its only possible exponent congruent to $-1\bmod p$ is $p-1$,
+and that coefficient is $\delta$. Dividing by $i$ for
+$1\le i<p$ gives the asserted translation. The inverse formula
+follows by composition.
+
+Taking the logarithmic derivative now gives the sparse formula
+\[
+ \boxed{\displaystyle
+ \Gamma_k(H)=\sum_{i=0}^{\min(k+1,\lfloor m/(p-1)\rfloor)}
+       \binom{k+1}{i}(\delta H)^i A_{m-(p-1)i}.}
+\]
+Indeed the series for $H=0$ is evaluated at
+$z-\delta H z^p$ and divided by $1-\delta H z^{p-1}$.
+For $\ell=m-(p-1)i$ the resulting binomial coefficient is
+$(-1)^i\binom{\ell-1}{i}=\binom{k+1}{i}$ in the residue field,
+since $i<p$ and $\ell-1\equiv i-k-2\bmod p$.
+
+For $k<(p-1)/2$, put $v=p-1-2k$. The top coefficient is
+\[
+      [H^{k+1}]\Gamma_k=\delta^{k+1} A_{pv}
+                         =\delta^{k+1} A_v^p.
+\]
+The second equality is the Cartier identity for a logarithmic
+derivative. It also follows immediately by factoring its
+underlying Laurent series into a monomial times a constant
+and factors $1-c_j z^j$. The Frobenius on $A_v$ is essential
+over a quadratic residue field.
+
+\paragraph{Eisenstein interpretation.}
+Normalize $E_n$ to have constant Fourier coefficient $1$ and put
+$G_n^{\rm Eis}=-B_n E_n/(2n)$ for even $n\ge4$.
+Evaluation on the chosen lift with differential $dx/(2y)$ uses
+$E_4=-48a$ and $E_6=864b$. The coefficient in characteristic
+zero before reduction is
+\[
+ A_n=\frac{(d^n-d^2)B_n}{n!} E_n
+    =-\frac{2(d^n-d^2)}{(n-1)!}G_n^{\rm Eis}.
+\]
+Indeed the division function is, up to a constant,
+$\sigma(dz)/\sigma(z)^{d^2}$ for the Weierstrass sigma
+function. Its logarithmic derivative has derivative
+$d^2(\wp(z)-\wp(dz))$. Comparing coefficients using
+$[z^{n-2}]\wp(z)=-(n-1)B_n E_n/n!$ gives the identity.
+All coefficient identities are universal rational identities
+in $a,b$ and hence apply to unramified lifts. In degrees under
+consideration the whole expression is reduced after cancellation,
+never by inverting a factorial divisible by $p$.
+
+In particular $v=4,6$ above reads a nonzero multiple of $E_4,E_6$,
+respectively. At $v=12$ use the integral combination
+\[
+        B_{12}E_{12}=-(441E_4^3+250E_6^2)/2730.
+\]
+This includes $p=691$. For $d=2$, $2^{12}-4=4\cdot3\cdot11\cdot31$
+is a unit for every $p\ge41$, whereas $3^{12}-9=72\cdot11^2\cdot61$
+vanishes at $61$.

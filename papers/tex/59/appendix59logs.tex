@@ -1,0 +1,167 @@
+\section{A modular-polynomial certificate and ordinary CM logarithms at level 59}
+\label{app:59logs}
+Here $p=59$ and $q=709$. Write $Y_D$ for the inner CM divisor
+of discriminant $D$ and $v_D$ for the row
+$\overline{q^{-1}\log_J[(q+1-T_q)Y_D]}$.
+
+\subsection{Computing the classical modular polynomial modulo \texorpdfstring{$q^2$}{q squared}}
+The following short certificate avoids constructing the integer
+polynomial. In this subsection $x=j(t)$ and $y=j(t^q)$ are Laurent
+series. By the Kronecker congruence, symmetry and monicity,
+\[
+ \Phi_q(X,Y)\equiv(X^q-Y)(X-Y^q)+qR(X,Y)\pmod{q^2},
+\]
+where $R$ is symmetric and has degree at most $q$ in each variable.
+Set $\delta=(x^q-y)/q\bmod q$. Substituting the Tate branch gives
+\[
+ R(x,x^q)=(x^{q^2}-x)\delta .
+\]
+In particular a candidate for $R$ can be found by rational
+reconstruction of $\delta$ as a function of $x$.
+
+Solving on short expansions gives polynomials $S,G$ of degrees
+$59,767$, respectively. We test polynomial divisibility and
+check that the proposed symmetric polynomial $R_0$ satisfies
+\[
+ R_0(X,X^q)=(X^{q^2}-X)G(X)/S(X).
+\]
+To certify the rational reconstruction put $d=\deg S$ and
+$N=q^2+q+d+1=503450$. Working modulo $t^N$ we verify
+\[
+ \big(t^dS(x)\big)\big(t^q\delta\big)=t^{q+d}G(x).
+\]
+Indeed this implies that
+$(x^{q^2}-x)(S(x)\delta-G(x))$ has strictly positive $t$-order.
+This expression is also the polynomial
+$S(x)R(x,x^q)-(x^{q^2}-x)G(x)$ in $x$ and must vanish, since
+$x$ has a pole. Finally $R-R_0$ is divisible by $Y-X^q$ and by
+$X-Y^q$ by symmetry. These relatively prime factors have product
+of bidegree $(q+1,q+1)$, forcing equality. No bound for the
+denominator of a putative rational expression for $\delta$ is
+needed in this verification.
+
+The file \path{codex59_logs/phi_rat.json} contains the coefficients
+of $G,S$ in increasing order. The script \path{phi.py} uses
+$t j(t)=E_4(t)^3/\prod_{i\ge1}(1-t^i)^{24}$ and computes $t^q\delta$
+by subtraction modulo $q^2$ before dividing by $q$. It evaluates
+$S,G$ by blocks of at most $28$ powers of $t j(t)$. All floating-point
+matrix products in this step are sums of nonnegative integer
+products bounded in total by $28(q-1)^2<2^{53}$.
+
+\subsection{The ordinary inner divisors}
+The input of this calculation consists of the nine rational centres
+of discriminants
+\[
+ -3,-4,-7,-12,-16,-19,-27,-28,-163
+\]
+and the four extra discriminants $-15,-20,-36,-63$. The first
+three extra orders each give two rational reductions. The last
+gives two quadratic places with $j$-polynomials
+\[
+ X^2+241X+505,\qquad X^2+375X+270.
+\]
+All thirteen class polynomials are individually squarefree modulo $q$.
+Here $q$ is split in all the CM fields and $p$ is inert.
+For a place of degree $d$ let $F$ be the $q^d$-power Frobenius of
+the curve, of trace $a$. The verification uses
+$y^2=x^3-3kx-2k$, $k=j/(j-1728)$ away from the elliptic invariants.
+In the basis $(FV,V)$ for any nonzero $V\in E[p]$ we have
+\[
+ F=\begin{pmatrix}a&1\\-1&0\end{pmatrix},\qquad
+ J_0=c(2F-aI),\qquad c^2(a^2-4)=2 \quad\text{in }\mathbf F_p .
+\]
+The last equation is verified at each place. In particular $F$
+has irreducible characteristic polynomial, the displayed basis
+is independent, and the CM algebra on $E[p]$ is its centralizer.
+Taking $U=J_0V$ gives the Cartan coordinates
+$J_0(u,v)=(v,2u)$ in the basis $(U,V)$.
+We check the order of the points, Frobenius action and Weil pairing.
+
+For clarity, if the order of $F$ on $E[p]$ is $2r$, then
+$F^r=-I$. A quadratic twist over the degree-$r$ extension of the
+residue field makes the torsion rational there. With twist factor
+$\Delta$, the original Frobenius in the twisted coordinates acts
+by the field Frobenius followed by scaling the two coordinates by
+$\rho^2,\rho^3$, where $\rho=\Delta^{-(q^d-1)/2}$. Slopes therefore
+scale by $\rho$. The twisted weight-two products are divided by
+$\Delta$ to recover the original normalization. We use the same
+formulas with $\Delta=1$ in odd order.
+
+\subsection{Power sums and deformation parameters}
+Let $u$ be the Hensel lift of a residual $j$-invariant of the
+specified order. For a rational reduction use
+$\Phi_q(u,u+X)$, and for a quadratic place use
+$\Phi_q(\sigma u,u+X)$ with $\sigma$ the unramified Frobenius.
+The connected horizontal kernel takes the canonical CM lift with
+invariant $\sigma u$ to the one with invariant $\sigma^2u=u$.
+The other $q$ images reduce to the target by the transpose
+Frobenius correspondence. The inner structures are transported by
+these horizontal isogenies, since they are prime to $p$.
+Both horizontal images have displacement zero in these cases.
+The constant and linear coefficients vanish modulo $q^2$ in all
+the specialized polynomials.
+
+For displacements $s_i$ put $\prod_i(1-s_i Z)=1+\sum_m b_m Z^m$.
+Each $b_m$ belongs to $q$ times the unramified integer ring.
+Taking the formal logarithm gives
+\[
+ -\sum_i s_i^m/m\equiv b_m\pmod{q^2}
+\]
+for every $m$, since $k-v_q(k)\ge2$ for $k\ge2$.
+Thus the functional on a differential $\omega$ is
+$\sum_{m=1}^q(b_m/q)[X^{m-1}](\omega/dj)$ followed by the
+residue-field trace. The term $m=q+1$ vanishes and the same
+calculation bounds the remaining tail.
+
+For a nonelliptic centre use the $j$-parameter and the differential
+factor $1/(12j)$ for the model above. For discriminant $-3$ take
+$y^2=x^3+Ax+1$, $W=A^3$ and for $-4$ take
+$y^2=x^3+x+B$, $W=B^2$. The two conversions are
+\[
+\begin{array}{c|c|c|c}
+D&j-j_0&\text{weight-two coefficient}&\omega/dj\\\hline
+-3&256W/(1+4W/27)&A^2f(W)&(1+4W/27)f(W)/4608\\
+-4&-11664W/(1+27W/4)&Bf(W)&(1+27W/4)f(W)/31104 .
+\end{array}
+\]
+We keep $2127$ and $1418$ coefficients in the respective stack
+parameters. Torsion lifts are obtained by Newton iteration on
+$x([32]P)=x([27]P)$. The derivative of the difference is
+$(32y([32]P)-27y([27]P))/y(P)$, a unit. We then check
+$[29]P=-[30]P$ and use the slope addition formulas for the
+weight-one Eisenstein series.
+
+The programs \path{direct.py} and \path{two.py} use Frobenius
+orbits to reduce the number of series required. A trace pairing
+on a power basis converts each field-valued product into a scalar
+matrix contraction. For the quadratic places we first separate
+the two coefficients in $1,\sqrt{2}$. The maximum integer sum
+before modular reduction in the double-precision contractions
+is at most $2127\cdot30^2\cdot708^3<2^{53}$.
+
+\subsection{Checks}
+In the $149$ projective coordinates the octic quotient recovers all
+the required $j$-invariants. Let $e$ be the tangent row and $w$
+the row of coefficients at exponent $q-1$ in $\omega/dj$.
+At rational reductions $eT_q=w$ by Cartier. Multiplying both
+rows by successive powers of $2T_2+3T_3$ and using a cyclic
+tangent gives an independent matrix for $T_q$. It agrees with
+the Tate expansion in all $121^2$ entries and has trace $131$
+and $\det(I-T_q)=627$ modulo $q$. At the nine rational centres
+both rows and the logarithms also agree with the completed
+coarse-curve calculation.
+
+The calculation covers $17$ closed points, accounting for $19$
+geometric points. Additional checks on the resulting rows come
+from counting CM kernels with multiplicity at the elliptic
+source points. These give
+\begin{align*}
+ v_{-3}T_2&=3v_{-12}, & v_{-3}(T_3-I)&=3v_{-27},\\
+ v_{-4}T_3&=2v_{-36}, & v_{-4}(T_2-I)&=2v_{-16},\\
+ v_{-7}(T_2-2I)&=v_{-28}, & v_{-7}T_3&=v_{-63}.
+\end{align*}
+In the last equation $3$ is inert in the order of discriminant
+$-7$. All four kernels lead to conductor $3$ and the four classes
+of discriminant $-63$ occur once each. The two quadratic places
+are also computed directly. The ranks of the cyclic logarithm
+matrices for $-7,-19,-163$ are all $121$.

@@ -1,0 +1,74 @@
+\subsection{An independent modular-symbol certificate at level 67}
+\label{sec:rank67}
+Put \(q=269\) and \(J=J_{\rm ns}^{+}(67)\). By \cite{Chen}
+we use the Fricke-positive new quotient of \(J_0(67^2)\)
+with its prime-to-\(67\) Hecke action.
+Weight-two modular symbols of one complex conjugation sign
+have dimension \(380\), and their new subspace has
+dimension \(336\). The Fricke involution has traces \(16,-16\)
+on these two spaces, so the positive parts have dimensions
+\(198,160\), respectively.
+
+On the latter positive part, the characteristic polynomial
+\(P\) of \(A=T_3\) is squarefree modulo \(q\).
+Its irreducible factors have degrees
+\[
+\begin{array}{c|l}
+ \mathbf Q &1,4,5,5,5,10,50,80\\
+ \mathbf F_q &1,1,1,2,2,3,5,5,10,10,20,20,80 .
+\end{array}
+\]
+It is coprime modulo \(q\) to the degree-\(38\) complementary
+factor on the full positive part. Thus a cyclic block of
+dimension \(160\) on the full positive part with characteristic
+polynomial \(P\) is precisely the required new summand.
+We check \(P\) independently by projection on the output of
+\texttt{msnew} in PARI/GP.
+
+On the full symbol space the program \path{codex67_rank/ambient.py}
+constructs an integral Krylov matrix
+\(K=(v,Av,\ldots,A^{159}v)\), checks its rank modulo \(q\)
+and the Fricke sign, and verifies \(P(A)v=0\).
+For primes \(\ell<67\) and \(\ell=269,1609\), it checks commutation
+with \(A\) and solves \(Kc_\ell=T_\ell v\), verifying all \(380\)
+equations over \(\mathbf Q\). Thus \(T_\ell=\sum_i c_{\ell,i}A^i\)
+on this block, with \(q\)-integral coefficients.
+The polynomials reduced modulo \(q\) give precisely the
+operators computed on the Cartan curve for
+\(\ell=2,3,5,7,11,13,17,19,269\). The script
+\path{codex67_rank/bridge.py} checks this on a cyclic vector,
+also checking commutation with \(T_3\). The Hecke recursions
+give a further comparison with the independent coordinates
+of the height calculation. All \(165\cdot160\) coefficients
+in the overlap agree modulo \(q\).
+
+By Eichler--Shimura \(\#J(\mathbf F_q)=\det((q+1)I-T_q)\).
+This integer is checked by an exact determinant on the new
+space and a resultant in the cyclic presentation. We find
+\[
+ \operatorname{tr}(T_q)=-287,\qquad
+ \operatorname{tr}(T_{1609})=65,\qquad
+ \det T_q\equiv211,\quad\det(I-T_q)\equiv199\pmod q.
+\]
+The traces recover the complete point counts \(557,1545\).
+The characteristic polynomial of Frobenius reduces modulo \(q\)
+to \(X^{160}\det(XI-T_q)\). Hence \(J\) is ordinary at \(q\)
+and \(q\nmid\#J(\mathbf F_q)\).
+
+Every normalized newform \(f\) here has functional equation
+of sign \(-1\). Splitting the Mellin integral at \(1/67\)
+and putting \(c=2\pi/67\) yields
+\[
+ L'(f,1)=2\sum_{n\ge1}a_n(f)\Gamma(0,cn)/n.
+\]
+Using \(|a_n|\le 2n\) and \(\Gamma(0,x)\le e^{-x}/x\), we
+bound the tail from \(n=67\) in absolute value by
+\(4e^{-67c}/(67c(1-e^{-c}))<0.013280886\).
+The prime coordinates and Hecke recursions determine all
+coefficients through \(66\). Isolating the \(160\) real roots
+and evaluating the partial sums by Arb at both
+\(768\) and \(1024\) bits gives
+\(L'(f,1)>0.540441528\) after subtracting the tail in every case.
+Thus the analytic rank is \(160\). Applying
+\cite[Proposition 7.1]{DograLeFourn} to each modular factor
+gives \(\operatorname{rank}J(\mathbf Q)=160\).
