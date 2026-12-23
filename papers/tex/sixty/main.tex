@@ -1,0 +1,86 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,left=26mm,right=26mm,top=27mm,bottom=28mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array}
+\usepackage[expansion=false]{microtype}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=MidnightBlue,citecolor=OliveGreen,urlcolor=MidnightBlue,
+pdfauthor={Huimin Zheng},pdftitle={The non-split Cartan case of Serre uniformity at the sixty primes between 37 and 367}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{hypothesis}[theorem]{Hypothesis}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\setlength{\emergencystretch}{1.8em}
+\setcounter{tocdepth}{1}
+\allowdisplaybreaks[1]
+\title{\Large\bfseries The non-split Cartan case of Serre uniformity at the sixty primes between 37 and 367}
+\author{Huimin Zheng}
+\date{23 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study when a non-CM elliptic curve over $\mathbb Q$ can have mod $p$ image in the normalizer of a non-split Cartan subgroup. For the sixty primes $37<p<367$, we give a conditional reduction to local height equations and explicit inequalities. We verify a real cyclotomic unit test at every level and describe how a uniquely determined local marking can supply missing coordinates at another prime. At the first thirty-five levels the terminal calculations involve 230 candidate CM centres. For the next fourteen levels a common polynomial weight gives four comparisons per level with a minimum margin greater than 21.5217. At the remaining eleven levels we isolate the estimates needed for the diagonal argument. The geometric identification of the local data, several height inputs and the transfer of estimates below Wang's stated range remain hypotheses. We do not claim a proof of strong Serre uniformity.
+\end{abstract}
+\section{The question and the range of the calculation}
+Let \(E/\mathbb Q\) be an elliptic curve without complex multiplication
+and write \(\bar\rho_{E,p}\) for its representation on \(E[p]\).
+Can its image be smaller than \(\mathrm{GL}_2(\mathbb F_p)\) for a
+prime \(p>37\)?  By \cite[Theorem~1.5]{FL}, the remaining case to
+exclude is containment in the normalizer \(N(T)\) of a non-split
+Cartan \(T\).  We examine this case with the marking retained.  A
+point of \(X_{\mathrm{ns}}^+(p)\) records more than the elliptic
+curve. For example, at \(p=79\) the CM invariants for discriminants
+\(-8\) and \(-163\) are both \(75\) modulo \(317\). A procedure
+remembering only the invariant cannot separate those centres there.
+
+The choice of endpoint comes from the descent proposition in
+Section~12 of Wang's second preprint version \cite{Wang}. A
+quadratic twist gives a direct link between that proposition and
+the normalizer problem (Proposition~\ref{prop:upper-twist}).
+There are exactly sixty primes strictly between 37 and 367.
+They fall into three groups with different obligations.
+\begin{center}
+\begin{tabular}{lrl}
+\toprule
+Prime range & Count & Last calculation\\
+\midrule
+41--211 & 35 & Exclusion of a second point in each disc\\
+223--283 & 14 & Four inequalities with one pair of weights\\
+293--359 & 11 & Fixed-level diagonal estimates\\
+\bottomrule
+\end{tabular}
+\end{center}
+The first range uses the quadratic Chabauty framework of
+\cite{HLLMP,DLF} and the computations in \cite{Zheng}.
+In the last two ranges the target is an exclusion for non-CM curves
+over \(\mathbb Q\). It does not require classifying every rational
+point of every coarse moduli curve.
+
+\paragraph{What is proved here.}
+We give a finite unit calculation, a criterion for transporting
+marked data between primes, and conditional exclusion tests.
+The inputs are deliberately separated from the last steps of the
+proofs. For example, testing a minor in a finite field does not
+certify that its entries are the correct local heights. Likewise,
+an upper bound obtained by inserting a new weight into a numerical
+formula requires a proof that the formula holds for that weight.
+The latter issue is particularly important below 367. The weights
+and local hypotheses used in each range are specified separately.
+The working draft and the numerical data were generated primarily
+by AI, as detailed at the end of the paper.
+
+\input{units}
+\input{discs}
+\input{middle}
+\input{upper}
+\input{conclusion}
+\input{refs}
+\end{document}

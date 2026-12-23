@@ -1,5 +1,11 @@
 # How to check the snapshot
 
+## Sixty-prime working paper
+
+See [the six standard-library checks and the optional 283 example](replay/sixty/README.md). These calculations are separate from the older interval extract. To compile the new paper, run pdfLaTeX three times on `main.tex` in `papers/tex/sixty`, keeping the nine TeX files together.
+
+## Earlier archive
+
 The repository contains frozen paper archives, source files for reading, selected finite computations and some exploratory work. The quickest way to check the release is to use a fresh checkout. Run each command below from the repository root. Use a short writable temporary path on Windows. Python assertions must remain enabled.
 
 ## Quick checks

@@ -1,5 +1,15 @@
 # Serre uniformity and non-split Cartan curves
 
+**23 December 2026.** [The non-split Cartan case of Serre uniformity at the sixty primes between 37 and 367](papers/sixty-primes.pdf) · [TeX source](papers/tex/sixty/main.tex) · [Reproducible calculations](replay/sixty/README.md)
+
+The new English working paper gives a conditional reduction at all 60 primes in the open interval. The first 35 levels involve 230 candidate CM centres. The next 14 use a degree-20 weight and four height bounds per level. The remaining 11 use fixed-prime diagonal comparisons. For primes at least 367, the paper explains the implication of Section 12 of [Wang v2](https://hexagonmath.org/2612.05154v2) via a quadratic twist.
+
+**We do not claim a proof of strong Serre uniformity.** The arithmetic checks start from stated data and explicit mathematical assumptions. In particular, the complete marked fibres, height and rank inputs, and the transfer of bounds to new primes and weights require independent verification. The paper and its mathematical analysis were generated primarily by AI under Huimin Zheng's direction. No full human or formal verification is claimed.
+
+The new calculation includes the seven discs at 79 and the six at 211. The earlier report below records the state before the new disc calculations. In particular the older note on a height gap at 211 concerns a different approach.
+
+## Archived snapshot from 22 December
+
 [中文说明](README.zh-CN.md) · [Two-level manuscript v2](papers/cartan-41-43-v2.pdf) · [Four-level manuscript v3](papers/cartan-41-43-47-53-v3.pdf) · [Reproduction guide](REPRODUCING.md)
 
 **Research snapshot · 22 December 2026.** We study the rational points of $X_{\mathrm{ns}}^+(p)$ and the non-split Cartan case of Serre's uniformity problem over $\mathbf Q$. The working papers report CM-only classifications at eight prime levels. The later notes give a conditional computation at 73, a localization at 79, and a separate finite-interval investigation using height estimates.

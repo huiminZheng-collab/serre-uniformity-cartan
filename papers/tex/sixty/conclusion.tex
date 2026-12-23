@@ -1,0 +1,70 @@
+\section{Scope of the reduction}
+
+\begin{theorem}[Conditional assembly]\label{thm:conditional}
+Suppose that the following inputs hold for non-CM elliptic curves
+over \(\mathbb Q\) with image in a non-split Cartan normalizer.
+\begin{enumerate}
+\item At \(41\le p\le211\), assume the localization and height
+hypotheses of Section~\ref{sec:discs}, including the stated
+component corrections and level-specific integral constraints.
+Assume that the terminal arrays in the accompanying calculation are
+the resulting reductions of the equations.
+\item At \(223\le p\le283\), assume
+Hypotheses~\ref{hyp:middle-diagonal} and~\ref{hyp:middle-cover},
+the validity of the finite marked lower bounds \(L_*\) and the
+enclosures for the constants of Section~\ref{sec:middle}.
+\item At \(293\le p<367\), assume
+Hypothesis~\ref{hyp:upper-transfer} and the finite local and
+numerical inputs of Section~\ref{sec:upper-fixed}.
+\end{enumerate}
+Then \(\bar\rho_{E,p}\) is surjective for every non-CM
+\(E/\mathbb Q\) and every prime \(37<p<367\).
+If the descent proposition of \cite[Section~12]{Wang} also holds,
+the same conclusion holds for every prime \(p>37\).
+\end{theorem}
+\begin{proof}
+At the first 35 primes the local obstructions give
+Corollary~\ref{cor:low-discs}. At the next 14,
+Proposition~\ref{prop:middle} gives a contradiction in each
+height range. The last eleven are covered by the two comparisons
+in Section~\ref{sec:upper-fixed}. Trial division gives all primes
+in the interval by these three lists. For the additional assertion
+apply Proposition~\ref{prop:upper-twist}. In each case use the
+image dichotomy of \cite[Theorem~1.5]{FL}.
+\end{proof}
+
+\paragraph{Limits of verification.}
+The checks on the arrays begin after the construction of the
+rational-point equations or the specialization of the height
+bounds. The most significant remaining tasks are to identify
+the marked reductions and component corrections in every disc,
+to certify the rank and height inputs in the exceptional cases,
+and to justify the modified diagonal estimates uniformly in the
+finite ranges actually used. In particular the spectral input
+\cite[Section~10]{Spectral} concerns the height comparison.
+By itself it provides neither the required local intersections
+nor the estimates for the modified weights. An independent
+verification at a formal endpoint of another theorem would not
+settle these questions.
+
+\paragraph{Computational material.}
+The accompanying extract is organized as
+\texttt{replay/sixty} in the
+\href{https://github.com/huiminZheng-collab/serre-uniformity-cartan}{project repository}.
+The unit calculation uses modular arithmetic. The terminal tests
+take arrays of residues as input. The middle comparisons use
+rational endpoints for the supplied intervals, with the upper
+endpoint for a cost and the lower endpoint for a saving.
+The extract does not regenerate all torsion rows or the analytic
+height data. The source of a numerical input and the consequence
+drawn from it must be checked separately.
+
+\paragraph{Authorship and AI disclosure.}
+Huimin Zheng initiated and directed this investigation.
+OpenAI Codex and its subagents developed arguments, wrote and ran
+programs, checked calculations and drafted the English text.
+The computational work also draws on project contributions made
+using Gemini, Kimi, DeepSeek and WorkBuddy.
+The manuscript and the mathematical analysis were generated
+primarily by AI. No independent human verification of the full
+argument or formal verification of the reduction is claimed.

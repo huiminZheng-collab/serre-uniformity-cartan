@@ -1,0 +1,373 @@
+\section{Residue discs at the primes from 41 to 211}\label{sec:discs}
+
+We give a conditional criterion for the lower range. It separates two
+questions. Which marked reductions can a rational point have? Once a
+reduction is known, can its disc contain a second rational point?
+The first question uses local readings of global classes. The second
+uses the logarithm and a cyclotomic height on the Jacobian. We use the
+modular quadratic Chabauty framework of Dogra and Le Fourn \cite{DLF},
+the equationless approach and regular models of \cite{HLLMP}, and the
+local height formalism of \cite{Jaswal}. The trace calculation below
+follows the level \(71\) criterion of \cite{Zheng}. We state its inputs
+explicitly because the computations at other levels use several
+different ways of supplying them.
+
+\subsection{Localisation and the choice of a centre}
+
+Put \(X=X_{\rm ns}^+(p)\), \(J_X=\operatorname{Jac}(X)\), and
+\(g=\dim J_X\). For each of the 35 primes in this range, take as
+centres the inner CM markings \(y_D\) of discriminant \(-D\) with
+\[
+ D\in\{3,4,7,8,11,12,16,19,27,28,43,67,163\},
+ \qquad \left(\frac{-D}{p}\right)=-1 .
+\]
+These orders have class number one. The action on \(p\)-torsion of
+the order modulo \(p\) gives a nonsplit Cartan, preserved by conjugation
+as an unordered structure. It therefore gives a rational marking.
+There are 230 centre tests in total. The local calculations must cover
+every putative non-CM point. A dimension count on the space of
+correspondences would not imply this covering property.
+
+Fix a nonsquare \(\nu\) modulo \(p\). Describe a marking by an axis
+\(A\) with \(A^2=\nu I\), \(\operatorname{tr} A=0\), modulo sign.
+At a good auxiliary prime \(q\equiv1\bmod p\), the condition on a
+lift to a marked model is \(F A F^{-1}=\pm A\), where \(F\) is
+Frobenius. The scalar case requires \(p^2\mid 4q-t^2\) for
+\(t=\operatorname{tr} F\). Indeed, subtracting a scalar lift gives
+an endomorphism divisible by \(p\), and translation leaves the
+discriminant unchanged. When this case is excluded, nonzero trace
+modulo \(p\) forces commutation. There is then one axis for nonsquare
+discriminant and none otherwise. At trace zero modulo \(p\) the
+anticommuting axes number \((p-1)/2\) in the split case and
+\((p+1)/2\) in the nonsplit case. In an eigenbasis this amounts to
+fixing the product of two off-diagonal entries. In the nonsplit case
+one instead fixes the norm of the coefficient of \(x\mapsto ax^p\)
+on \(\mathbf F_{p^2}\), and there is also one commuting axis.
+At the elliptic values one must count Frobenius-stable automorphism
+orbits. Equivalently one takes fixed points for all twists with
+the stabiliser weights. The cusps must be included as well.
+
+For clarity, a typical reading uses
+\(Q_A(v)=\log_{\zeta_p} e_p(v,Av)\) and an even exponent \(k\).
+Choose symmetric integral lifts of \(a^k\) on
+\(\mathbf F_p^\times/\{\pm1\}\) with sum zero. Weight the values
+of a division function at nonzero \(v\) by these exponents at
+\(Q_A(v)\). The common scale of a change of model disappears since
+the norm shells have equal sizes. The localisation input is the
+comparison of these products modulo \(p\)-th powers with the
+corresponding cyclotomic units, including the local formula at each
+place used. In particular, only a nonzero unit reading can be divided
+out. A choice of pairing root, model and axis must work simultaneously
+in all retained columns.
+
+At the bad prime use the smooth loci of multiplicity-one components
+of a regular model as in \cite{HLLMP}. A section has intersection one
+with the total fibre, so it cannot meet a higher multiplicity
+component or a node of the normal crossings model. Suppose an arm
+has coordinate \(x\in\mathbf F_p\), with readings \(f_k(x)\),
+and a marked good row prescribes \(b_k\) after the allowed changes
+of scale. The possible parameters are the roots of
+\[
+ \gcd\bigl(X^p-X,\ f_k(X)-b_k\ (k\text{ retained})\bigr).
+\]
+Equivalently one can exhaust the rational parameter values.
+A special arm may use a square or cube of a deformation coordinate.
+The full coarse parameter line, including zero, has to be covered.
+For instance, at level \(103\) sampling only the squares on the
+\(1728\) arm would give just 52 values. At levels \(139\) and \(211\)
+a comparison up to an additional common scalar leaves a spurious
+row. The absolute normalisation removes it.
+
+\subsection{The local implication of a height pairing}
+
+Fix the good prime \(q\ge5\) used for integration. Let
+\(\mathcal L\) be the lattice of integral regular differentials at
+\(q\). Use rows in its dual, with correspondences acting on the
+right. A bar denotes reduction modulo \(q\).
+
+\begin{hypothesis}\label{hyp:disc-inputs}
+For a centre \(y\) and the rational points assigned to it we require
+the following data.
+\begin{enumerate}
+\item The point has the same marked reduction at \(q\) as \(y\),
+with an integral parameter \(\tau\) vanishing at \(y\). At each bad
+prime the two sections meet the same geometric component in its
+smooth locus, or the possible intersection corrections are supplied
+separately.
+\item The scaled logarithm \(\kappa=q^{-1}\log_{J_X}\) is integral
+on the rational classes in use. The cyclotomic height, for an integral
+isotropic Hecke-stable splitting, satisfies
+\[
+ h_q(P,R)=q\,\beta(\kappa P,\kappa R)
+\]
+with an integral bilinear form on the required lattice. Its reduction
+and the reductions of the required logarithms are known. The
+normalised third-kind differential \(\omega_D\) is integral on a
+disc disjoint from the reduction of its support. If \(D\) has degree
+zero in every geometric residue disc, then \(\omega_D\) is divisible
+by \(q\) on that disjoint disc. These local assertions must hold also for divisors supported
+on ramified points, as in \cite[Proposition 2.6 and Lemma 2.8]{Jaswal}.
+\item The correspondences \(C_i\) are integral, symmetric, of
+bidegree \((d_i,d_i)\), and commute with \(T_q\). They have finite
+flat specialisation at \(q\), and their special fibres avoid
+\((\bar y,\bar y)\). Write \(F_i=\Delta^* C_i\) on the generic
+fibre, with the actual intersection multiplicities. Put
+\(t_i=\operatorname{Tr}(C_i\mid H^0(X,\Omega^1))\).
+We require \(\deg F_i=2d_i-2t_i\) and the local intersection
+calculation for \(F_i-C_i(y)-C_i(z)\) described below.
+\end{enumerate}
+\end{hypothesis}
+
+The second condition can be established by a rank bound
+\(\operatorname{rank}J_X(\mathbf Q)\le g\), a unit
+\(\det(I-T_q)\) on \(\mathcal L\), and \(g\) rational classes with
+a unit determinant of reduced logarithms, together with a height
+calculation. Indeed the determinant condition gives
+\(q\nmid\#J_X(\mathbf F_q)\) by Eichler--Shimura. Multiplication by
+this group order puts points in the formal group, proving integrality
+of \(\kappa\). The logarithms then identify
+\(J_X(\mathbf Q)\otimes\mathbf Z_q\) with \(\mathcal L^\vee\).
+If \(V_1,V_2\) are two such basis matrices and \(M_{12}\) the
+matrix of mixed heights divided by \(q\), the identity
+\(V_1\beta V_2^{\mathsf t}=M_{12}\) recovers \(\beta\).
+This requires integrality of the mixed heights after division.
+The pairing itself may be singular modulo \(q\), as at level \(113\).
+The nonordinary calculation at \(109\) needs a separate integral
+splitting and local comparison. Invertibility of \(I-T_q\) alone
+does not provide them.
+
+For \(Z=\sum_i a_i C_i\) with \(\sum_i a_i t_i=0\), put
+\[
+ D_Z=\sum_i a_i(F_i-2C_i(y)),\qquad
+ e=(\bar\omega/d\tau)(\bar y)_{\omega\ {\rm in\ a\ basis\ of}\ \mathcal L}.
+\]
+The degree of \(D_Z\) is zero. Write \(B_q=(q+1)I-T_q\) and
+\(v(Y)=\bar\kappa[B_qY]\) for a rational divisor of any degree.
+When \(I-T_q\) is invertible modulo \(q\), set
+\[
+ \begin{split}
+ d_Z'&=\sum_i a_i\bigl(v(F_i)-2v(C_i(y))\bigr)(I-T_q)^{-1},\\
+ L_Z&=(\bar\omega_{D_Z}/d\tau)(\bar y)-\bar\beta(e,d_Z'),
+ \qquad Q_Z=\bar\beta(e,eZ).
+ \end{split}
+\]
+Indeed \(B_q\) kills degrees and acts modulo \(q\) as \(I-T_q\)
+on logarithms, so \(d_Z'=\bar\kappa[D_Z]\). One can also use the
+latter expression directly.
+
+\begin{proposition}\label{prop:disc-obstruction}
+Assume Hypothesis~\ref{hyp:disc-inputs} and zero intersection
+correction away from \(q\). If \(z\ne y\) is an assigned rational
+point, one common \(s\in\mathbf F_q\) satisfies
+\[
+                    L_Z+sQ_Z=0
+\]
+for every allowed integral combination. In particular two rows
+with nonzero determinant exclude a second point, as does a row
+with \(Q_Z=0\) and \(L_Z\ne0\).
+\end{proposition}
+
+\begin{proof}
+Let \(P=[z-y]\). By symmetry the divisor paired with \(z-y\)
+is \(D_Z-Z(z-y)\). In the sign convention of
+\cite[Lemma 3.1]{Jaswal}, the local height formula gives
+\[
+ \int_y^z\omega_{D_Z}-\int_y^z\omega_{Z(z-y)}
+       = h_q(P,[D_Z])-h_q(P,ZP).
+\]
+Here is the cancellation used away from \(q\). On the relative
+square of the smooth opens take the symmetric closure of each
+correspondence. Its restriction along a section can acquire
+vertical terms. Their orders are constant along the component
+of the other variable and cancel between the two sections.
+The same argument applies to restriction along the diagonal
+and to the vertical correction of a degree-zero divisor.
+The two self-intersection terms cancel those from the diagonal
+restriction, and the two cross terms agree by symmetry.
+This calculation requires proper generic intersections and the
+indicated restrictions of the closures. At different components
+one must retain the correction.
+
+At \(q\) both supports avoid the centre disc. The two image
+divisors \(Z(z)\) and \(Z(y)\) specialise with the same lengths
+in every geometric disc. Thus the second integrand belongs to
+\(q\mathbf Z_q[[\tau]]\,d\tau\) on the centre disc.
+Write \(\tau(z)=qu\ne0\). Integration of the
+regular basis gives \(\kappa P=u(e_0+O(q))\), where \(e_0\)
+lifts \(e\). Indeed \(v_q(\tau(z)^m/(m+1))\ge1\) for \(m\ge1\).
+Divide the identity in \(\mathbf Q_q\) by the full nonzero
+\(\tau(z)\) and then reduce. The integrals give the first term
+of \(L_Z\) and zero, respectively, while the heights give
+\(\bar\beta(e,d_Z')-\bar u Q_Z\). This proves the assertion
+with \(s=\bar u\), including the case \(s=0\).
+\end{proof}
+
+There are two qualifications about the linear algebra. First, the
+trace condition is integral. Divide the trace row by its content
+before reducing it. The kernel of a primitive integral row maps
+onto its full reduced kernel, since the map to \(\mathbf Z\) splits.
+For a zero trace row there is no restriction. If an additional
+Hecke factor must be killed, require an actual integral self-adjoint
+decomposition and the height and logarithm assertions on the retained
+summand. Let \(B\) be the matrix over \(\mathbf Z_q\) imposing both
+the trace condition and vanishing on the omitted factors. A unit
+maximal minor of full row size lets one lift each reduced kernel
+vector by lifting the free coordinates and solving in the pivot
+columns. The identities for an integral basis of the trace kernel
+can then be combined over \(\mathbf Z_q\) before reduction.
+If \(L,Q\) represent the linear forms on the columns, the equations
+on this full kernel are inconsistent precisely when
+\(L\notin\operatorname{rowspan}(\bar B)+\mathbf F_q Q\).
+Indeed \(L+sQ\) vanishes on the kernel precisely when it lies
+in the row space. This also explains why one can use balanced
+column values determined only up to a multiple of the trace row.
+This argument at \(163,173,179,181\) requires the claimed actions on
+the actual lifted factors. At \(173\) both omitted directions, with
+residual labels \(321\) and \(174\), must be imposed. At \(193\)
+the additional cancellation concerns a common ambiguity in a
+truncated differential.
+
+Second, if the off-\(q\) correction is \(q w_Z\) with \(w_Z\)
+integral, fix the sign by writing the local integral difference
+as the global height difference minus \(q w_Z\). Division by
+\(q\) gives the necessary condition
+\[
+                s(L_Z+sQ_Z)+\bar w_Z=0 .
+\]
+For a nonzero correction vector modulo \(q\) this rules out
+\(s=0\). For an exactly zero correction one uses
+Proposition~\ref{prop:disc-obstruction}. A correction that merely
+vanishes modulo \(q\) cannot be discarded after division by
+\(\tau(z)\). At \(41\) the exceptional \(-7\) disc uses the
+combination of the first equation and twice the second that
+annihilates the vertical term exactly. Its divided equation forces
+\(s=57\bmod83\). The residual pair in the undivided equations
+modulo \(83\) is \((27,28)\) for the correction
+\(36(-1/20,1/40)\) and \((62,52)\) for zero correction.
+At \(61\) the five affected discs
+use both signs of the recorded nonzero vector. These checks are
+conditional on exhaustiveness of the component corrections.
+
+\subsection{Third-kind values and an example at level 167}
+
+Let \(C\) be the reduced sum of the cusps and \(M=K_X+C\) on the
+good fibre. A source differential \(\eta_y\) can be balanced with
+residue divisor \(\bar y-C/\deg C\). One must also fix its regular
+part. In the Cartier method, if \(n=\#J_X(\mathbf F_q)\) is a unit
+and \(\operatorname{div}(f)=n\bar D\) for an integral degree-zero
+divisor, then \(d\log(f)/n\) is Cartier invariant and has the
+prescribed residues. It is unique among such differentials when
+\(I-\mathrm{Cartier}\) is invertible on regular differentials.
+To identify the reduction of the normalised differential, take
+a test disc disjoint from the reduced support of \(D\) and lift
+\(f\) to a unit in the local ring at its reduction. The difference
+between \(nD\) and the principal divisor of the lift specialises
+to zero, so the local divisibility hypothesis applies on this disc.
+Normalisation on principal divisors now gives equality of the
+reduced expansions, which determines the rational differential.
+For the source \(\eta_y\) the test disc must avoid \(\bar y\).
+Rational residue coefficients with denominators prime to \(q\) are treated
+by clearing denominators. Pullback multiplies residues by
+ramification indices, and trace sums them. Both operations must
+respect the chosen normalisation.
+
+Here are details of one test. At \(p=167\) take \(q=2339\),
+\(\nu=5\) and \(\zeta_p\mapsto11\). The good table has
+\(1105+38\cdot85+83=4418\) marked rows including the cusps.
+The bad table uses eleven rational supersingular arms with 167
+parameters each. At the two elliptic ends the coordinates are
+\(j/(256p^3)\) and \((j-1728)/p^2\) modulo \(p\).
+These coordinates concern the regular model at \(p\).
+On the good fibre the inner CM axis is preserved by every
+elliptic automorphism, so the coarse local parameter at either
+elliptic centre is \(j-j(y)\). In general the coarse ramification
+index over the \(j\)-line is
+\(\lvert\operatorname{Aut}(E)\rvert/
+\lvert\operatorname{Aut}(E,A)\rvert\), obtained by taking the
+two stabiliser quotients of a common fine parameter.
+The localisation test with the third division polynomial leaves
+the ten inner CM centres. In particular the first four even
+weights alone leave two further candidates, which the fifth removes.
+
+For \(r\in\{25,29,33,39,45\}\) let \(U_r\) retain all axes
+\(A'\) on the same elliptic curve satisfying
+\(\operatorname{tr}(AA')/(2\nu)=\pm r\). Use both geometric
+orbits if the relation splits. This is symmetric and compatible
+with transport by prime-to-\(p\) isogenies. Each chosen
+correspondence has degree 168 on either side. The fixed-point
+check excludes elliptic fixed branches. At a cusp the translation
+parameter in a suitable basis satisfies \(w^2=2\nu(1\pm r)\).
+There are four nonzero solutions for each of these angles.
+Each gives contact order one since the two parameters differ by
+a nontrivial \(p\)-th root of unity. Hence
+\[
+ \Delta^*U_r=4C,\qquad
+ t_r=(2\cdot168-4\cdot83)/2=2,\qquad U_r C=168 C.
+\]
+For an integral difference \(Z\) the common fixed divisor cancels,
+\(ZC=0\), and \(D_Z=-2Z(y)\). Thus one can compute the third-kind
+term by taking the same difference of \(-2U_r\eta_y\).
+Omitting the fixed divisor in an individual column would give the
+wrong degree.
+
+Here \(g=1093\) and \(\deg M=2267\). The sufficient inequality
+\(\deg M-168\ge2g\) for a general denominator construction fails.
+Instead, use the supplied sections \(\lambda\in H^0(M)\),
+\(A_r\in H^0(2M)\), with \(\lambda(\bar y)=1\) in a chosen
+frame. The discrepancy \(\lambda(-2U_r\eta_y)-A_r\) is a
+section of \(2M+U_r(\bar y)\), of degree 4702. Vanishing of its
+first 83 coefficients at each of the 83 cusps proves the identity,
+since \(6889>4702\). This check requires the stated pole bound
+and the actual residue multiplicities. The logarithmic frames at
+the cusps differ from the Tate frame by the cusp width \(167\).
+
+For the centre of discriminant \(-3\), the first three columns
+of the numerical input, taken modulo 2339, are
+\[
+\begin{array}{c|rrr}
+ r&25&29&33\\ \hline
+ \text{balanced differential value}&286&1120&1531\\
+ \text{linear height value}&1900&2178&2301\\
+ \text{quadratic height value}&666&171&1165
+\end{array}
+\]
+Only differences of the first two rows across correspondences
+are used. Subtracting column 25 from columns 29 and 33 gives
+the two rows \((L_Z,Q_Z)=(556,1844),(844,499)\).
+Their determinant is \(541\bmod2339\), excluding a second point.
+The height input here uses the mixed pairing of the \(-3,-4\)
+centres. Both are supersingular at \(q\), so separation by reduction
+type is unavailable. The marked intersection test requires a positive
+multiple of \(p^2q\) at most \(3n^2\) for a collision of index \(n\).
+For \(n\le1176\) this is impossible since
+\(3\cdot1176^2=4148928<65232371=p^2q\).
+The use of that test, the vertical terms in the mixed height and
+the rational rank bound remain inputs to the computation.
+
+\begin{corollary}\label{cor:low-discs}
+Assume the localisation, rank and height inputs just described,
+including the indicated modifications at the exceptional levels,
+the completeness of the component corrections and the correctness
+of the numerical inputs in \texttt{low/discs.json}. Then none of
+the 35 levels in Table~\ref{tab:low} has a non-CM rational point.
+\end{corollary}
+\begin{proof}
+We give the finite verification in \texttt{low/check.py}. It
+enumerates the primes and recovers the 230 indices \(D\) by the
+Legendre symbol test. For each centre it forms \(L=\nu-H\) and
+\(Q\) on the selected combinations. Here \(\nu\) denotes the
+differential values in the data file. At \(41\) through \(71\)
+and at \(149\) both equations are supplied after combination.
+At \(89,97,101,109,113\) only the differential value is supplied
+after combination. Where coefficient rows are given, the script
+checks the trace constraints, any extra vanishing conditions and
+a unit maximal minor of the constraint matrix. For each of the
+230 systems it enumerates \(0\le s<q\) and finds no simultaneous
+zero of \(L+sQ\). It also rejects the exceptional corrections at
+\(41\) and \(61\) by the undivided equations above. A non-CM
+point would differ from its assigned centre and would supply just
+such a solution by Proposition~\ref{prop:disc-obstruction} or its
+version with correction.
+\end{proof}
+
+\input{low-table.tex}

@@ -1,0 +1,373 @@
+\section{A conditional comparison at the primes from 223 to 283}
+\label{sec:middle}
+
+Fix one of the primes in the table below.  Suppose that a non-CM elliptic
+curve over \(\mathbb Q\) has mod \(p\) image in a nonsplit Cartan
+normalizer.  Choose a trace-zero generator \(J\) of the Cartan algebra
+with \(J^2=\nu I\), for a fixed nonsquare \(\nu\).  Its sign is immaterial.
+Write
+\[
+ \frac{j}{1728}=\frac{V}{L},\quad L>0,\ (V,L)=1,\quad U=L-V,
+ \quad H=\log\max\{L,|V|,|U|\}.
+\]
+Set \(d=H-\log L\) and \(h=h(j)\), so that \(h\le H+\log 1728\).
+At primes \(\ell\ge5\), \(\ell\ne p\), of potentially good reduction
+with nontrivial projective inertia, let \(S_-\) sum \(\log\ell\) where
+some inertia element negates \(J\), and \(S_+\) sum it at the other
+such primes.  Put \(S=S_-+7S_+/5\).
+
+We give a conditional criterion.  The construction uses the diagonal
+correspondences of \cite[\S\S6--11]{Wang}.  Applying their geometric
+and analytic estimates at the primes here, with the weights below,
+is a separate hypothesis.  The numerical range of the final theorem
+of \cite{Wang} does not cover these primes.
+
+\subsection{Two weights from a single relation}
+
+Put \(A=pr,\ B=p/r\).  Let \(b_0,\ldots,b_{20}\) be obtained by dividing
+the entries of this array, in row order, by \(10^{16}\).
+{\small
+\[
+\begin{array}{rrr}
+10000000000000000&-2274173445604068&-817385622785824\\
+31917811682097&725960490461210&-850649019053974\\
+2711630439565206&-6763225592389301&12541842190805264\\
+-19409277479203300&24888810267799597&-28306755080715278\\
+34634985941558969&-49048702596228848&67403939900575196\\
+-75385951450882107&62622314636513172&-36483050437551889\\
+13980828675900969&-3152684549726431&316627747874625
+\end{array}
+\]}
+We call this choice W20.  Define
+\[
+ P(X)=\sum_i b_i X^i/i!,\quad Q(Y)=\sum_j d_j Y^j/j!,\quad
+ d_j=(-1)^j\sum_{i\ge j}\binom{i+1}{j+1}b_i .
+\]
+For integral degree \(k>0\) the anticommuting and commuting planes
+\(XJ=-JX\) and \(XJ=JX\) receive respectively the weights
+\[
+ F(k)=e^{-2\pi k/A}P(2\pi k/A),\qquad
+ G(k)=r^2 e^{-2\pi k/B}Q(2\pi k/B).
+\]
+
+\begin{lemma}\label{lem:middle-weights}
+Suppose the Gaussian zero relation on rational cohomology of
+\cite[(6.1)]{Wang} holds in a neighbourhood of \(A\), with polynomial
+growth of the correspondence operators.  Then \(F,G\) give a zero
+relation which is a coefficientwise limit of positive rational
+relations on finite supports.  For \(k\ge0\),
+\[
+ 0<F(k)\le3e^{-\pi k/A},\qquad
+ 0<G(k)\le2r^2e^{-\pi k/B}.
+\]
+\end{lemma}
+
+\begin{proof}
+Replace \(A\) by \(A/(1-u)\) in the identity and apply
+\(\sum b_i[u^i]\).  The second exponential acquires the factor
+\((1-u)^{-2}\exp(-Yu/(1-u))\), which gives exactly \(d_j\).
+The series converge normally on \(|u|\le1/4\), by exponential decay.
+For reproducibility, the rational positivity test is as follows.
+Test \(P,Q\) and \(C\sum_{i=0}^{40}(X/2)^i/i!-R(X)\) for
+\((C,R)=(3,P),(2,Q)\).  For each test polynomial \(\sum a_iX^i\)
+of degree \(n\), start with \(v_i=a_i/\binom ni\).  Accept a list
+if all its entries are positive.  Otherwise form successive lists
+of adjacent averages down to one entry, then recurse on the first
+entries and the reversed last entries of these lists, including the
+initial list.  The four leaf counts are \(39,27,11,10\).
+This is midpoint subdivision of the Bernstein representation after
+\(X=t/(1-t)\) and multiplication by \((1-t)^n\).
+
+Fix a finite rational basis of the column span.  Exhaust the remaining
+columns by finite sets, approximate their weights by positive rationals
+with relative error tending uniformly to zero and solve for the basis
+coefficients exactly.  Absolute convergence gives convergence on the
+basis, hence eventual positivity there as well.
+\end{proof}
+
+\subsection{The diagonal inequality and local contributions}
+
+Write \(R_s=r^s\sum_i b_i(s)_i/i!\), with the rising factorial convention,
+and set
+\[
+ g=G(0)=R_2,\quad M=1+g,\quad \eta=R_1,\quad
+ x=\sqrt{p/2}\,R_{1/2},\quad G_0=6(x-1).
+\]
+In particular \(G_0\) differs from \(G(0)\).  With \(H_i\) denoting
+the harmonic numbers, put
+\begin{align*}
+ K&=6\left(\log B+g\log A+
+   \sum_{i=1}^{20}b_i\left(-1/i+r^2(i+1)(H_{i+1}-1)\right)\right),\\
+ \sigma&=12pM\log p/(p^2-1),\qquad \alpha=M-6\eta/(\pi p),\\
+ S_C&=g+2\sum_{i=1}^{800}G(i^2)+10^{-24},\qquad
+ m=12(S_C-g)+10^{-24},\\
+ \delta&=\frac{24}{p}\sum_{i=1}^{800}iG(i^2),\qquad
+ \Lambda=2\alpha+m/6-\delta .
+\end{align*}
+Here \(K\) is obtained by applying the coefficient functional to
+\(6(\log B+r^2\log A)\).  The two scalar tails are bounded by
+\[
+ 2\sum_{i>800}G(i^2)\le\frac{4r^2e^{-\pi801^2/B}}{1-e^{-\pi1603/B}},
+ \quad
+ 24\sum_{i\ge1}F(p^2i^2)\le\frac{72e^{-\pi B}}{1-e^{-3\pi B}} .
+\]
+Both bounds are below \(10^{-28}\) at the listed widths.  In the
+normal coefficient along the diagonal, a scalar \(i\) supplies one
+factor of the normal parameter and at least \(i\) powers of the cusp
+parameter of width \(p\).  Thus \(m\) bounds the normalized diagonal
+multiplicity, counting both planes when \(p\mid i\), whereas \(\delta\)
+uses only the commuting plane.  We take no saving from other branches
+at the cusps.
+
+Set \(X_a=p\eta/(2\sqrt a)-S_C\), write \([z]_+=\max(z,0)\), and reserve
+\begin{align*}
+ Z_\ell&=24\sum_{i=1}^{10}F(i^2\ell)+12[x/\sqrt\ell-S_C]_+,\\
+ \mathcal R&=\sum_{5\le\ell<p}
+ \min\{Z_\ell,6[X_\ell]_+,4X_1-7G_0/5\}\log\ell ,
+\end{align*}
+where \(\ell\) runs over primes.  Denote the additional finite
+contribution by \(P_{\rm add}\), after subtracting any overlap with
+\(G_0 S+\mathcal R\).
+
+\begin{hypothesis}[Diagonal comparison]\label{hyp:middle-diagonal}
+Assume the full-level correspondence identity, algebraization,
+integrality, marked Green function estimate and local horizontal
+orders of \cite[\S\S6--11]{Wang} apply to the finite relations of
+Lemma~\ref{lem:middle-weights}, with the indicated limiting constants.
+More precisely, assume the normalized leading coefficients are nonzero
+algebraic numbers whose finite orders, summed with local degree weights,
+have lower limit at least
+\[
+ G_0S+\mathcal R+P_{\rm add}-\Lambda\log\operatorname{den}(j),
+\]
+and whose archimedean logarithms have upper limit at most
+\(\Lambda\log^+|j|+K+\sigma+E\).  The two allowed values of \(E\)
+are \(E_0\) everywhere and \(E_1\) for \(d\ge10\), where
+\begin{align*}
+ E_0&=5.5M+m(\log p+7/6)+18\delta,\\
+ E_1&=M(4\pi v+6(0.577216-\log(4\pi))-12\log V_a+0.1)\\
+ &\quad+m\left(\log\frac p{4\pi a}+\frac{2\pi v+0.001}{6}\right)
+      -\Lambda(2\pi v-0.001),\\
+ &\hspace{18mm} v=2.7,\qquad a=1.7,\qquad
+ V_a=(v+\sqrt{v^2-a^2})/2 .
+\end{align*}
+\end{hypothesis}
+
+In this statement finite orders include the factor \(\log\ell\).
+The same algebraic number must be used at every place at each finite
+stage.  The product formula then gives
+\begin{equation}\label{eq:middle-diagonal}
+ G_0 S+P_{\rm add}\le\Lambda h+B_0+E,\qquad B_0=K+\sigma-\mathcal R .
+\end{equation}
+Coefficient extraction in the preceding lemma applies to identities
+only.  In particular, it does not prove the marked upper estimate in
+Hypothesis~\ref{hyp:middle-diagonal} by differentiation of an inequality.
+
+Here is the finite horizontal sum used in the alternative calculation at 283. Other lower bounds in Table~\ref{tab:middle} may use different truncations.  Suppose a marked reduction at
+\(q\ne p\) contains a commuting order of discriminant \(-D\).
+For each \(y>0\), \(u\equiv Dy\bmod 2\), count
+\(n=(u^2+Dy^2)/4\) if \(2\le n\le2048\) and \((n,pq)=1\).
+The corresponding finite subsum before prior charges is
+\begin{equation}\label{eq:middle-finite}
+ \frac{24}{e}\log q\sum_{u,y} G(n).
+\end{equation}
+Indeed \((u+y\sqrt{-D})/2\) enumerates nonscalar elements of the order
+up to sign, with multiplicity for equal norms.  Their kernels lift by
+finite \'{e}taleness.  The horizontal estimate of
+\cite[\S10.2]{Wang} gives \(24G(n)\) per sign class at unit depth.
+At \(q\ge5\) we use depth \(1/e\), with \(e=3,2,1\) at residual
+\(j=0,1728\), and elsewhere, respectively.  At either special value
+we also deduct \(7G_0\log q/5\).  Several twists giving the same
+bound justify a single contribution.  At \(5\le q<p\) the local
+summand in \(\mathcal R\) must also be deducted if replaced.
+
+\subsection{Spectral comparisons}
+
+We specify which specialization of the spectral height inequality on
+the projective line is required.  Use the comparison and change of field
+in Theorem~10.2 and Lemma~10.3 of the absolute spectral height
+inequalities \cite{Spectral}, as in the first version of \cite{Wang}.
+Write \(t=V/L\).  The two covers are
+\[
+ t=-\frac{4z^3}{(z^3-1)^2},\qquad
+ t=\frac{(9a-1)^3(1-a)}{64a},\quad a=z^N,\quad N=8\cdot3^\beta .
+\]
+The coefficient fields are respectively \(\mathbb Q\) and
+\(\mathbb Q(\zeta_N)^+\).  Use a totally imaginary Galois field
+containing all roots.  Fix a root before making local comparisons.
+For an embedding indexed by \(s\) and a lift \(\gamma\), a row \(P_s\)
+to be evaluated locally corresponds to the line \(\gamma^{-1}P_s\).
+Stability requires that each line carry at most half the total mass.
+Unstable roots require a separate estimate.
+
+For the second cover use rows \((z^sP_i(a),P_i^*(a))\) before changing to flag coordinates. Here \(P_i^*(X)=X^iP_i(1/X)\) and
+\(P_i\) is the primitive integral normalization of
+\[
+ N^i i!\sum_{k=0}^i
+ \binom{i+s/N}{i-k}\binom{i-s/N}{k} X^k .
+\]
+Here \(0<s<N/2,\ (s,N)=1\).  The support is
+\(|y-(2i+1)|<1-2s/N\), with measure \(dy/y^2\).
+Only the row \((s,i)=(1,0)\) has a second layer, on the two intervals
+of half-width \(b\) centred at \(2/3,4/3\).
+The table gives the first truncation \(I=I_1\).
+For example, the \(I=350\) truncations in increasing order of \(s\)
+are \(350,310,290,250,230,190,169,129,109,69,49,9\).
+
+\begin{lemma}\label{lem:middle-factorial}
+Let \(m_3=v_3(a-1)\ge\beta+1\), \(c=m_3-\beta\), \(w=c-1/2\),
+and \(e_i=2i+1\).  The two coordinates have common valuation at least
+\(b_i'=\beta i+v_3(i!)\).  After removing this content the contact
+with the corresponding root-of-unity flag has valuation at least
+\(e_iw\).
+\end{lemma}
+
+\begin{proof}
+Put \(Y=a-1\) and \(z=\omega(1+Y)^{1/N}\) using the convergent
+binomial branch.  The constant term of the displayed polynomial in
+\(X\) is a 3-adic unit.  Vandermonde convolution gives its coefficient
+of \(Y^j\) after translation by 1 as
+\[
+ A_j=N^{i-j}\binom{2i-j}{i}\frac{i!}{j!}
+        \prod_{k=i-j+1}^i(Nk-s).
+\]
+The reverse polynomial replaces \(s\) by \(-s\).  Hence the coordinate
+bound follows from \(cj\ge v_3(j!)\).  The Pad\'e identity cancels
+degrees below \(e_i\) in
+\((1+Y)^{s/N}P_i(1+Y)-P_i^*(1+Y)\).
+For \(n\ge e_i\) each remaining term satisfies
+\begin{align*}
+ v_3\left(A_j\binom{s/N}{n-j}Y^n\right)-e_iw
+ &\ge b_i'+c(n-e_i)+e_i/2-v_3(n!)\\
+ &\ge b_i'+w(n-e_i)+1/2 .
+\end{align*}
+Here \(j!(n-j)!\mid n!\) and \(2v_3(n!)\le n-1\).
+This bounds the convergent tail and proves the assertion.
+\end{proof}
+
+Thus the additional integrated content on this branch may be taken as
+\[
+ E_3=\frac N2\sum_s\sum_{i=1}^{I_s}v_3(i!)
+ \left(\frac1{Ni+s}-\frac1{N(i+1)-s}\right).
+\]
+The second layer contributes zero to this expression.  Only one
+of the four \(a\)-branches receives this gain.
+
+\begin{hypothesis}[Cover estimates]\label{hyp:middle-cover}
+For \(H\ge80\) assume the spectral comparisons, including the
+unstable-root bounds, local transfer and wild-place estimates, give
+\[
+ H\le C+u\{S(U,1)+4S(V,1)/3+2S(V,2)/3\}+fh/p^2,\qquad u>0,
+\]
+where \(S(W,k)=\sum_{\ell\ge5,\ \ell\ne p,\ v_\ell(W)=k}\log\ell\).
+Use the sextic constants for \(d\le10\) and \(d\le t_0\), respectively,
+and the degree \(4N\) constants for \(d\ge t_1\).
+Assume the inertia exclusions of \cite{Wang} at these levels.  Each \(U\)-term occurs in \(S_-+S_+\), both \(V\)-terms occur in
+\(S_+\), the corresponding valuations at \(p\) are excluded, and
+every pole away from \(2,3,p\) has order divisible by \(p\).
+\end{hypothesis}
+
+The braces are at most \(S\) by coprimality.
+On the high range \(p>3N\) exceeds both pole multiplicities \(N,3N\),
+and \(f=0\).  The sextic comparison uses calibration \(p\) through
+269 and 600 thereafter, with \(f=0\) through 269 and
+\(176,165,158,154\) in increasing order thereafter.
+Each sextic intercept includes a further allowance of \(2.4\) for
+the simplified calculation at 3.  Only one intercept is used at a time.
+
+\subsection{Elimination of the additive support}
+
+\begin{proposition}\label{prop:middle}
+Assume Hypotheses~\ref{hyp:middle-diagonal} and
+\ref{hyp:middle-cover}.  Suppose also that the following finite
+inputs hold at the given prime.
+\begin{enumerate}
+\item The selected unit projections determine common global labels.
+The local tables cover every possible marked reduction and cusp,
+and all surviving preimages justify the orders, depths and net
+contributions used in the lower column, so that \(P_{\rm add}>L_*\).
+\item The numerical enclosures for the weight and cover constants in the accompanying data are valid for these comparisons.
+\end{enumerate}
+Then the nonsplit normalizer case is impossible at that prime.
+\end{proposition}
+
+\input{middle-table.tex}
+
+The two cutoffs coincide at the indicated cut except at 271, where
+\(t_0=17,\ t_1=16\).  The lower column uses the original finite
+subsets, which can vary with the surviving label.  In particular,
+251, 257, 263 and 269 use only the main tables.  At 241, 277 and 281
+the finite inputs include selected contributions at the torsion prime
+or at 2 and 3.  Any extra depth must be certified in the marked
+deformation parameter.  Counting labels alone does not certify the lower column.
+
+\begin{proof}
+For \(H<80\), \(h<88\), giving \(B_{\rm short}=B_0+E_0+88\Lambda\)
+as an upper bound by \eqref{eq:middle-diagonal}.
+For \(H\ge80\) use in turn the ranges \(d\le10\),
+\(10\le d\le t_0\) and \(d\ge t_1\), with errors
+\(E^{(i)}=E_0,E_1,E_1\), respectively.
+Substituting \(H\ge h-\log1728\) in the cover bound gives
+\begin{align*}
+ P_{\rm add}&\le B_i-\Delta_i h,\qquad
+ \Delta_i=\frac{G_0}{u_i}(1-f_i/p^2)-\Lambda,\\
+ B_i&=B_0+E^{(i)}+\frac{G_0}{u_i}(C_i+\log1728).
+\end{align*}
+To check the numerical step, write each supplied interval as
+\([a-b,a+b]\). Use the lower endpoint of \(G_0\) and the upper
+endpoints of \(u_i,\Lambda\) for a lower bound on \(\Delta_i\).
+For the intercepts use the opposite endpoints and the lower endpoint
+of \(\mathcal R\). Bound \(\log1728=3(\log(3/2)+3\log 2)\) from above
+using, for \(k=5,3\),
+\[
+ \log\frac{k+1}{k-1} \le
+ 2\sum_{j=0}^{35}\frac{k^{-2j-1}}{2j+1}
+       +\frac{2k^{-73}}{73(1-k^{-2})}.
+\]
+This follows by bounding the tail of the series for
+\(2\operatorname{arctanh}(1/k)\). The rational checks in
+\texttt{middle/compare.py} give \(\Delta_i>0.000055\) in all 42
+cases. All 56 upper bounds are strictly below their corresponding
+\(U_*\). The minimum of \(L_*\) minus the unrounded maximum at the
+same level exceeds \(21.5217\). Since \(h\ge0\) and \(t_1\le t_0\),
+this contradicts the lower bound in every range.
+\end{proof}
+
+For example at 251, \(G_0=24.35331461\ldots\) and
+\(\Lambda=3.53696266\ldots\).  The high row gives
+\(u=6.82303282\ldots\), \(C=910.48786954\ldots\).
+The four upper bounds are \(251.157\), \(1974.275\), \(3012.610\) and \(3140.479\),
+respectively.  The smallest positive slope in the table occurs
+instead at 277, where the high row gives
+\(0.00005505<\Delta_i<0.00005506\).  Rounding \(u\) before
+the comparison could affect the sign.
+
+\begin{remark}[An alternative finite input at 283]
+Replace only the lower-column calculation at 283.  Take \(\nu=-1\)
+and assume the marked tables for the Kummer coordinates
+\((\rho_2,\rho_4,\rho_8)\) are correct.  At 1699 and 6793 the
+intersection, including cusps, consists of six vectors.  The pairs
+of discriminant and residual \(j\) at 1699 are
+\((-4,29)\), \((-7,23)\), \((-11,1212)\), \((-16,365)\),
+\((-28,834)\) and \((-163,1250)\).
+Each rational CM reference curve has a global vector by Lemma~\ref{lem:global} since \(p\)
+is inert in its order.  Its first-table \(j\) identifies that vector
+uniquely.  At these two places and 9623 the preimages are unique
+per twist.  Thus specialization transports the commuting order
+with the marking, including at supersingular reductions.
+
+Only the last branch needs three further places.  Its vector is
+\((271,175,85)\).  Applying Lemma~\ref{lem:extend} at 521, the pair \((\rho_2,\rho_8)=(271,85)\)
+forces the marked model with \(j=232\) and gives \(\rho_{14}=31\).
+At 1087 the eighth unit projection vanishes.  The pair
+\((\rho_2,\rho_{14})=(271,31)\) instead forces \(j=7\).
+At 1459 the original pair forces \(j=365\) with trace \(-72\).
+Here uniqueness refers to the marked preimage in each auxiliary
+table.  Applying \eqref{eq:middle-finite} gives respectively
+\(459,461,461,461,461,459\) sign classes at
+\(1699,6793,9623,521,1087,1459\).  With \(r=0.232\) their total
+exceeds \(1641.7417\).  Each other branch exceeds \(2541\) on
+the first three places after the special-value deduction.
+This alternative needs the stated unit and table data, but no
+local parameter enumeration at 283 and no extra depth.
+\end{remark}

@@ -1,0 +1,283 @@
+\section{The diagonal argument at and above 293}\label{sec:upper-fixed}
+
+There are two different uses of \cite{Wang} in this range. At the upper
+end we need only the descent proposition of Section~12 of version~2.
+Below its endpoint we give a conditional calculation at eleven primes.
+Throughout this section all references to equation numbers in Wang are
+to version~2.
+
+\begin{proposition}\label{prop:upper-twist}
+Assume the descent proposition of \cite[Section~12]{Wang}. If
+\(p\ge367\) and \(E/\mathbb Q\) has no complex multiplication, its
+modulo \(p\) image cannot lie in the normalizer of a nonsplit Cartan.
+\end{proposition}
+
+\begin{proof}
+Write \(T=\mathbb F_{p^2}^{\times}\) in its multiplication representation.
+Under the contrary assumption let \(\chi\) be the character of
+\(N(T)/T\) pulled back to the absolute Galois group. Complex conjugation
+is an involution of determinant \(-1\) by the Weil pairing. Its two
+eigenvalues are distinct and rational over \(\mathbb F_p\), whereas an
+element of \(T\) with a rational eigenvalue is scalar. Thus \(\chi\)
+is nontrivial.
+
+Take \(J\) to be multiplication by any nonzero element of trace zero
+in \(\mathbb F_{p^2}\). Then \({}^{\sigma}J=\chi(\sigma)J\).
+For \(F=E^\chi\) choose a geometric isomorphism
+\(\iota:E\longrightarrow F\) with
+\({}^{\sigma}\iota=\chi(\sigma)\iota\). Consequently
+\(\iota|_{E[p]}\circ J\) is an isomorphism of the full Galois modules.
+The descent proposition permits both square classes of the Weil
+multiplier. The curves are geometrically isomorphic, so the proposition
+gives a rational isogeny. Yet
+\(\operatorname{Hom}_{\overline{\mathbb Q}}(E,F)=\iota\mathbb Z\)
+has zero invariants because \(\chi\ne1\).
+\end{proof}
+
+The endpoint is inclusive. For example, at 367 one may take \(J^2=-1\)
+and \(\det J=1\). The argument uses no estimate for geometrically
+nonisogenous curves. The passage from the normalizer exclusion to
+surjectivity uses the image dichotomy in \cite[Theorem~1.5]{FL}.
+
+\subsection{What has to be transferred below 367}
+
+We specify the inputs to the finite comparisons. In particular no
+conclusion of the descent proposition is applied outside its stated range.
+Write \(j=a/b,\ j/1728=V/N\) in lowest terms with positive denominators,
+and put
+\[
+ \begin{gathered}
+ L=\log b,\quad c=\log1728,\quad d=\log\max(1,|V/N|,|1-V/N|),\\
+ H=\log N+d,\quad
+ h^\dagger=\max(h(j),L+22).\end{gathered}
+\]
+Then \(b\mid N\mid1728b,\ H\ge L+d,\ h(j)\le H+c\). Let
+\(S_-,S_+\) count, with weights \(\log\ell\), the potentially good
+places \(\ell\ge5,\ \ell\ne p\) with nontrivial projective inertia.
+The minus sign means that some inertia element reverses \(J\), the plus
+sign that all fix it. Set \(S=S_-+1.4S_+\), except at 331 where we
+use \(S=S_-+S_+\).
+
+\begin{hypothesis}\label{hyp:upper-transfer}
+For the primes and widths below we assume the following inputs.
+\begin{enumerate}
+\item The local restrictions of \cite[(1.3), (1.5), Section~10.4]{Wang}
+and the rational height bound (2.1) hold in the indicated normalizer
+case.
+\item The positive correspondence identity, algebraization and
+integrality of the normalized leading coefficient, conjugate averaging,
+archimedean bounds and local multiplicities of
+\cite[Sections~6--11]{Wang} apply at the fixed parameters used below.
+At 293 the corresponding input is the two-weight comparison with
+the degree twenty polynomial used in the preceding height argument.
+For the five primes from 337 to 359 we also require Wang's small-prime
+lattice estimates, including the projected lattice and its full inverse
+image in (11.7), the wild inertia analysis and the estimate at \(p\).
+\item For the six primes through 331 we assume the marked reduction
+data specified below. This includes the global unit comparison, the
+coverage of all local models, the bad-place readout wherever used,
+and the identification of commuting orders on the actual marked
+fibres.
+\end{enumerate}
+\end{hypothesis}
+
+Here are details of the numerical specialization. A pole away from
+\(p\) has order divisible by \(p\) at a prime congruent to \(\pm1\)
+modulo \(p\). The costs in Appendix~B vanish from 331 on. Since
+\(2p>331\), only order \(p\) can contribute. Summing over all poles,
+using \(9.649<1.4\cdot7.314\), gives
+\begin{equation}\label{eq:upper-height}
+ H\le C(d)+uS+\tau L,\qquad u=7.314,\qquad \tau=w(p)/p .
+\end{equation}
+At 331 projective inertia of order three is impossible since
+\(3\nmid2(p+1)\), so the smaller coefficient suffices on both signs.
+The bounds on \(C(d)\) we use are \(220.2\) everywhere, \(206\) for
+\(d\le28\), and \(155.531\) for \(d\ge152\).
+
+For the quartic weight put \(A=rp,\ B=p/r,\ J_1=823055/800000\),
+\(\eta=1.03888\), and
+\[
+ \begin{gathered}W(x)=e^{-x}(1+.0948x+.0048x^2-.0182x^3+.00182x^4),\\
+ F(n)=W(2\pi n/A),\quad G(n)=r^2W(2\pi n/B).\end{gathered}
+\]
+For a single fixed width construct the finite positive relations
+before taking limits. At the cusp the scalar matrices with diagonal
+\(b',b'\) and upper right entry \(pm\), \(0\le m<b'\), contribute
+a full factor \(Q_2^{b'}-Q_1^{b'}\) per copy in the commuting plane.
+Their distinct linear factors are monic in \(Q_2\), so division
+preserves integrality degree by degree. On substituting
+\(Q_2=Q_1(1+v)\), each copy saves \(b'\) in the order in \(Q_1\).
+If \(p\mid b'\), remove the full diagonal multiplicity from both
+planes and claim the saving only once. This retains (9.3) without
+any further gain from mixed cusp factors.
+
+With this normalization (9.4)--(9.10) bound the diagonal sum
+\(\mathcal L\) by the expression below.
+\[
+\begin{aligned}
+ \mathcal L&\le E_0+\lambda h^\dagger,\qquad
+ K=6\eta r/\pi,\quad Z=2.001+1.4144J_1\sqrt{r^3p},\quad \lambda=Z-K,\\
+ m&=6J_1\sqrt{2r^3p}+.001,\qquad h_W=-4(.0249)+(28/3)(.00273),\\
+ E_0&=6(\log B+r^2\log A)+1.5(1+r^2)+6h_W-12
+             +m(\log p-3.44)+22K .
+\end{aligned}
+\]
+The numerical cutoff in the preprint \(B\ge3670\) cannot simply be retained.
+For the quartic parameters here \(B>1900\). Writing
+\(z=r^2\sqrt{B/2}\) and \(e_B=4\cdot10^9e^{-\pi B/4}\), the tests are
+\(e_B<10^{-8}\), \(12ze_B+96e^{-3\pi B/2}<.001\),
+\(6r<12\eta/\pi\), \(2+m/6<Z<4\), \(0<\lambda\), and
+\[
+ 4\pi(1-6\eta r/(\pi p))-12p(1+r^2)\log p/(p^2-1)
+       >12+.02(1+r^2).
+\]
+These are scalar checks on the use of the archimedean estimates.
+
+\subsection{Six finite horizontal sums}
+
+For \(293,307,311,313,317,331\), respectively, use widths
+\(.225,.16,.16,.16,.16,.135\). At 293 take the degree twenty
+weights \(F,G\) with the signed binomial dual on the commuting plane.
+Here the estimate is \(\mathcal L\le E_0+\lambda h(j)\), with
+\(E_0<107.383,\ \lambda<3.259170\), from the circular mean at
+imaginary part \(2.7\) and radius \(1.7\), keeping the scalar cusp
+sum through 800. No gain at \(2,3,p\) is included in this group.
+
+Take \(m_*=16\) at 293, \(6\) at 331 and \(8\) otherwise. An inertia
+element reversing \(J\) gives an order four automorphism \(U\).
+The maps \(iU\) have depth at least \(1/2\). Set
+\[
+ g=12\sum_{i=1}^{m_*}F(i^2),\quad
+ \epsilon=12\sum_{\substack{5\le\ell\le m_*\\ \ell\ {\rm prime}}}
+           \log\ell\sum_{i\le m_*,\,\ell\mid i}F(i^2).
+\]
+At 331 round \(g\) down to \(23.17\). For a commuting order of
+discriminant \(-D\) write \(a_D=D\bmod2\). The finite sum at \(\ell\)
+uses one representative of each selected pair modulo sign. Its value is
+\[
+ \frac{24\log\ell}{e}\sum G(n),\qquad
+ n=x^2+a_Dxy+(D+a_D)y^2/4,\quad
+ |x|\le X,\quad 1\le y\le Y,\quad(n,p\ell)=1 .
+\]
+Here \(e=1\) at nonspecial reductions, \(3\) at \(j=0\) and \(2\) at
+\(j=1728\). Distinct maps of equal norm keep their multiplicities.
+For positive inertia the automorphism order gives \(D=3\) or \(4\).
+The boxes \((24,22)\) at \(293,311,313\), \((25,25)\) at \(307,317\),
+and \((14,14)\) at 331 give at least \(1.4g\log\ell\) whenever
+required, or \(g\log\ell\) at 331. It suffices to test primes through
+the maximal norm and the sum without deletions.
+
+Write \(P\) for the additional marked contributions. At a special
+centre subtract \(1.4g\log\ell\) (at 331, \(g\log\ell\)) before
+adding the displayed sum, whether or not inertia was charged.
+Under Hypothesis~\ref{hyp:upper-transfer} we have
+\(P-\epsilon+gS\le\mathcal L\). The main boxes for the three groups
+above are respectively \((68,48),(90,59),(55,45)\). Impose \(n<p^2\)
+in the first group, including its extra places, and \(n<1987\) at 331.
+The following lists specify the places
+used for the lower bounds.
+\begin{itemize}
+\item At 293 use 587 and 1759, adding 3517 and 5861 for \(D=163\).
+At 307 use 1229. At 317 use 8243, adding 9511 for \(D=163\).
+At 331 use 1987 and 7283, omitting 7283 for \(D=4\).
+\item At 311 use 1867. Add 47 for \(D=3\), 47 and 83 for \(D=67\),
+and 47, 83, 89 and 113 for \(D=163\). At 313 use 1879, adding
+83 for \(D=43\) and 83 and 103 for \(D=67\).
+At these extra primes use \((36,12)\) and take the smaller of the CM
+bound and the minimum over ordinary traces with
+\(D'=4\ell-t_\ell^2>0\) and \(-D'\) nonsquare modulo \(p\).
+Indeed ordinary Frobenius then commutes and supplies its generated
+order. The supersingular and special fibres require the marked checks
+in the hypothesis.
+\end{itemize}
+
+Put \(s=g/u-\lambda,\ s'=s-\tau g/u\), both positive. For integral
+\(j\), \(h^\dagger\le160+c+uS\), since \(H>160\) implies
+\(d>152\). Otherwise let \(L_0=p\log\ell_0\) where \(\ell_0\) is
+a lower bound for the first possible pole prime. Substitution of
+\eqref{eq:upper-height} gives the following upper bounds on
+\(P-E_0-\epsilon\) in the three cases.
+\[
+ \lambda(160+c),\qquad
+ 228\lambda+206s-s'L_0,\qquad
+ (220.2+c)\lambda+(220.2-28)s-s'L_0 .
+\]
+The last two expressions apply for \(d\le28\) and \(d>28\),
+respectively. They use \(H\ge L+d\) and \(h^\dagger-H\le22\),
+improved to \(c\) when \(|j|\ge1728(e^d-1)>e^{22}\).
+At 331 one may simply use \((220.2+22)\lambda-s(L_0-220.2)\)
+in both nonintegral cases. At 293 eliminate \(S\) directly using
+\(L\le H\), giving \(\lambda(220.2/(1-\tau)+c)\) for all cases.
+
+\begin{center}\small
+\begin{tabular}{rrrrrr}
+\toprule
+\(p\)&\(w(p)\)&\(\ell_0\)&limiting \(D\)&lower bound for \(P\)&upper bound for \(P\)\\
+\midrule
+293&.4308313&587&3&1045.310&850.963\\
+307&.2654810&613&28&753.501&744.355\\
+311&.2197491&1867&163&703.804&694.299\\
+313&.1971188&1877&67&693.255&676.350\\
+317&.1523146&1901&163&719.428&639.719\\
+331&0&661&163&588.080&571.750\\
+\bottomrule
+\end{tabular}
+\end{center}
+The upper bounds include the loss \(\epsilon\). For example, at
+331 one can round \(E_0,\lambda,\epsilon\) up to \(61,3.047,.51\).
+Each row gives a strict contradiction.
+
+\subsection{Five comparisons without marked tables}
+
+For \(337\le p\le359\) fix the integrality branch first. Use
+\cite[(11.9) and (12.3)]{Wang} at the indicated width with \(s=1\)
+in Wang's notation. Write \(g=6(J_1\sqrt{A/2}-1)\),
+\(\mathcal B=\sum_{\ell<p}b_\ell\log\ell\) with the small-prime
+minimum of Section~11.5, retaining the omission at 5. Thus
+\[
+ \mathcal B+gS\le E_0-11.8\log p+\lambda h^\dagger .
+\]
+Here \(B>2400\), \(256e^{3\pi r/8}/(9\pi^2)<3.40\) and
+\(12(p-3.40)/(p+1)>11.8\).
+With \(D_*=12z(\eta\sqrt{B/2}-J_1-10^{-8})\) the check
+\(D_*/3-b_\ell>1.4(g+6)\) for \(5\le\ell<p\)
+prevents double counting the positive inertia contribution.
+
+At 337 the norm one Cartan modulo sign has order \(169\).
+The part of projective inertia at 2 or 3 inside this group is trivial,
+since it also has order dividing 12 or 6. Thus projective inertia
+injects into the quotient of order two. In the nontrivial case an
+inertia element \(U\) reverses the mark, so one of Frobenius and
+\(U\) times Frobenius commutes, of degree \(\ell\) and depth at least
+\(1/2\). The trivial case uses the usual Frobenius comparison.
+This removes the \(D_*/6\) alternative in the minimum at 2 and 3
+only for 337.
+
+Set \(X=\mathcal B-E_0+11.8\log p,\ \Delta=g/u-\lambda>0\)
+and \(L_0=p\log(2p-1)\). Here \(\tau=0\). For integral \(j\)
+one can replace 160 by \(155.531\), since for \(d<152\)
+one has \(h^\dagger\le152+c\) directly. The three contradiction
+margins, in the same order as above, are
+\[
+ X-\lambda(155.531+c),\quad X-228\lambda+\Delta(L_0-206),\quad
+ X-(220.2+c)\lambda+\Delta(L_0+28-220.2).
+\]
+\begin{center}\small
+\begin{tabular}{rrrrrr}
+\toprule
+\(p\)&\(r_{\rm int}\)&\(r_{\rm nonint}\)&integral&\(d\le28\)&\(d>28\)\\
+\midrule
+337&.102&.138&11.985&.794&3.972\\
+347&.100&.120&3.979&42.812&45.755\\
+349&.100&.120&5.363&62.343&65.395\\
+353&.100&.120&8.133&101.985&105.255\\
+359&.100&.120&12.287&162.887&166.481\\
+\bottomrule
+\end{tabular}
+\end{center}
+These are lower bounds from separate finite evaluations. In particular
+the integral and nonintegral widths never contribute to the same
+inequality. The interval checks certify these comparisons conditional
+on Hypothesis~\ref{hyp:upper-transfer}. They do not independently
+verify the geometric specialization, all torsion products, or Wang's
+general spectral and intersection arguments.
