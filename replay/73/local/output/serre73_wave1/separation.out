@@ -1,0 +1,11 @@
+9 9 deg [12, 14] gcd 1
+9 56 deg [21, 27] gcd 1
+56 56 deg [12, 14] gcd 1
+triple or tuple (2, 6, 8) unresolved []
+9 9 deg [8, 12] gcd 1
+9 56 deg [15, 21] gcd 1
+56 56 deg [8, 12] gcd 1
+triple or tuple (2, 4, 6) unresolved []
+triple or tuple (2, 4, 6, 8) unresolved []
+triple or tuple (2, 8, 10) unresolved []
+triple or tuple (2, 4, 8) unresolved []

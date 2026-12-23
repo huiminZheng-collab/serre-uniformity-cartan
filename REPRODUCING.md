@@ -1,5 +1,57 @@
 # How to check the snapshot
 
+## Levels 73 and 79
+
+[Read the two proof drafts and the evidence map](papers/73-79.md). The current computations are under `replay/73` and `replay/79`. The original `level73` and `level79` directories remain available as historical inputs. The two sets of paths are distinct.
+
+### Short arithmetic checks
+
+From the repository root, use Python 3.12, with assertions enabled. These commands use the standard library and the supplied tables. The first script reads paths relative to its own directory.
+
+~~~sh
+python -B tools/check_files.py
+(cd replay/73/proof73 && python -B -X utf8 scripts/short_check.py)
+python -B -X utf8 replay/79/output/serre79_unconditional_review/verify79.py
+~~~
+
+The 73 script checks five pairs of reductions and five affine systems. At 79 the script checks 11 admissible triples over seven discs. Both use saved quantities. A successful run does not validate every step that produced them.
+
+### Replaying the inputs
+
+Use Python 3.12, NumPy 2.2.0 and python-flint 0.9.0 for these checks. Use a writable copy in a short path. The 79 driver writes and checks its angle table. The longer option also recomputes the cusp expansions, cyclic transports and CM orbit data.
+
+~~~sh
+python -B -X utf8 replay/73/local/output/serre73_unconditional_review/verify.py
+python -B -X utf8 replay/79/output/serre79_unconditional_review/bundle.py --local
+# Optional longer replay, including the preceding 79 checks
+python -B -X utf8 replay/79/output/serre79_unconditional_review/bundle.py --local --extended
+~~~
+
+The local 73 check has seven stages. Inputs from 83 and 107 in its directory test the separation method only. At 79 see the [replay notes](replay/79/output/serre79_unconditional_review/bundle.md). The original combined O16 test sometimes crashed at shutdown on both Windows and Linux. Use `bundle.py --o16` for a separate run with the FQ backend and the same defining polynomials. The driver uses this path for the extended run. Preserve the supplied directory layout. Historical alternatives may refer to caches beyond the main replay. Regenerating the original matrices and signed horizontal sums can also require PARI/GP and PowerShell 7.
+
+### Level 73 height calculation
+
+The [second proof](replay/73/height73/THEOREM.md) comes with 326 historical source inputs and a Linux driver. In a disposable copy, with Bash, Python 3, NumPy, a C++17 compiler, GMP development files and GNU coreutils, run the following from the repository root.
+
+~~~sh
+(cd replay/73/height73 && bash run.sh --quick)
+# Optional full reconstruction
+(cd replay/73/height73 && bash run.sh)
+~~~
+
+The quick driver checks hashes and recomputes selected controls and the final equations. The full run builds programs and replaces intermediate files. The cited papers are available through the [bibliography](replay/73/height73/README.md). Extracted third-party texts used when preparing the notes are omitted.
+
+### Level 73 collected proof
+
+The complementary [source export](replay/73/proof73/) preserves the English draft, program sources and selected evidence. The historical [evidence index](replay/73/proof73/Evidence.md) describes the original machine, including logs and manifests that were not all exported. The full driver expects a Git checkout of commit `e713c3ff48163c4f59357b260868720b4204297b` in `evidence/source`. The following prepares a new working copy from a full Git clone, without fetching a second copy from GitHub.
+
+~~~sh
+python -B tools/prepare_proof73.py ../proof73-run
+(cd ../proof73-run && bash replay.sh 73)
+~~~
+
+The preparation step copies the source export and restores the pinned checkout. It omits only references to five third-party PDFs from the working copy's checksum commands. It leaves the archival files, mathematical calculations and numerical checksum requirements intact. Use a 64-bit little-endian Linux system with the dependencies in the evidence index. This extended rebuild was not repeated for this publication. The short arithmetic checks above need neither this setup nor the original Git history.
+
 ## Sixty-prime working paper
 
 See [the six standard-library checks and the optional 283 example](replay/sixty/README.md). These calculations are separate from the older interval extract. To compile the new paper, run pdfLaTeX three times on `main.tex` in `papers/tex/sixty`, keeping the nine TeX files together.

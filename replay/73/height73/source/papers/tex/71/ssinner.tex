@@ -1,0 +1,135 @@
+\subsection{Direct torsion calculation at the supersingular inner points}
+\label{sec:ssinner71}
+We give an independent computation using the elliptic curves
+themselves. Put \(p=71,\ q=569\), and \(\iota^2=3\) in the
+unramified quadratic extension. The following table lists one
+representative of each closed point, the CM lift \(u\bmod q^2\)
+of its invariant, and the degree \(n\) and absolute trace \(t\)
+of a generator of the order.
+\[
+\begin{array}{r|r|r|c}
+ D&\bar j&u&(n,t)\\ \hline
+ -3&0&0&(1,1)\\
+ -12&514&54000&(3,0)\\
+ -19&59&86547&(5,1)\\
+ -27&124&14918&(7,1)\\
+ -15&333&6592&(4,1)\\
+ -15&395&126144&(4,1)\\
+ -24&213&286420&(6,0)\\
+ -24&507&15870&(6,0)\\
+ -48&244+59\iota&155581+165069\iota&(13,2)
+\end{array}
+\]
+In \path{codex71_inner/cm71.py} complex balls for the product
+over reduced primitive forms determine each integral class
+polynomial uniquely. The reductions are separable, and simple
+root lifting gives \(u\). Since \(q\) is inert in each CM field
+the reductions are supersingular.
+
+\paragraph{Identifying the structure.}
+Use \(y^2=x^3-3kx-2k\), \(k=\bar j/(\bar j-1728)\),
+or \(y^2=x^3+1\) at zero. We work over
+\(\mathbf F_q[z]/(z^4+z+2)\). At zero take the automorphism
+\((x,y)\mapsto(\zeta_3x,y)\). Otherwise enumerate all isogeny
+chains of degrees the prime factors of \(n\) in increasing
+order and close them by isomorphisms to the original model.
+For each step \path{geometry71.py} factors the division
+polynomial and checks all \(\ell+1\) distinct cyclic kernels.
+For odd \(\ell=3,5,7,13\) the doubling orbit of an
+\(x\)-coordinate gives the kernel modulo sign. For each
+V\'elu map \(x\mapsto R(x),\ y\mapsto R'(x)y\), we check
+the degree and the Weierstrass identity as rational functions.
+On returning to the same nonexceptional invariant the two
+isomorphisms differ by sign.
+
+Keep the actions of absolute trace \(t\) on \(E[p]\), which is
+unambiguous since \(4\sqrt n<p\). Specialization of the CM
+generator occurs in this enumeration, as \(q\nmid n\) and
+\(t^2-4n=D\). Its centralizer on \(E[p]\) is a nonsplit Cartan
+algebra since \(D\) is nonsquare modulo \(p\). The computation
+finds a unique trace-zero matrix \(J_0\) up to sign with
+\(J_0^2=7I\) commuting with all retained actions. In particular
+this determines the specialization of the inner structure,
+even when the action itself is ambiguous. We adapt the
+basis \((U,V)\) so that \(J_0\) becomes
+\(\left(\begin{smallmatrix}0&1\\7&0\end{smallmatrix}\right)\)
+and check the Weil pairing \(e_p(U,V)=5\). The resulting
+normalized projective rows in \path{ss71.json} have degree
+one except for the last row, which has degree two.
+
+\paragraph{Target discs and differential coefficients.}
+Write \(\sigma\) for arithmetic \(q\)-Frobenius. Every subgroup
+of order \(q\) specializes to the unique subgroup of that
+order on the supersingular fibre, with quotient Frobenius.
+The induced structure is its Frobenius translate. Hence all
+\(q+1\) images from the source with lift \(\sigma^{-1}u\)
+belong to the target disc at \(u\). The polynomial of their
+displacements, with multiplicities, is
+\(\Phi_q(\sigma^{-1}u,u+Y)\). For \(1\le r\le q+1\) put
+\[
+ w_r=q^{-1}[Y^{q+1-r}]\Phi_q(\sigma^{-1}u,u+Y)\pmod q.
+\]
+The Kronecker congruence makes division exact. Taking the
+formal logarithm of the reversed monic polynomial gives the
+contribution to the row of \(q^{-1}\log_J((q+1-T_q)Y_D)\)
+as
+\[
+ \operatorname{Tr}_{\kappa/\mathbf F_q}
+ \sum_{r=1}^{q+1}w_r [Y^{r-1}](\omega/dj),\qquad Y=j-u,
+\]
+where \(\kappa\) is the residue field of this closed point.
+In the last row \(\sigma^{-1}\iota=-\iota\), and the trace
+doubles the constant component. In particular the source
+lift is conjugated \emph{before} taking the final trace.
+The \(r=q+1\) term is retained.
+
+For a nonzero invariant the differential coefficient for
+weight-two value \(H\) is \(H/(12j)\).
+At zero the order-three automorphism preserves the Cartan,
+so \(j\) is a parameter on the coarse curve. In the chart
+\(y^2=x^3+hx+1\), the map \((x,y)\mapsto(\zeta_3^2x,y)\) sends \(h\) to
+\(\zeta_3 h\) and \(H\) to \(\zeta_3^2 H\). Thus
+\[
+ H=\sum_{s\ge1} H_{3s-1}h^{3s-1},\qquad
+ \frac{\omega}{dj}=\frac{hH}{18j}
+ =\frac1{18j}\sum_{s\ge1}H_{3s-1}
+       \left(\frac{27j}{6912-4j}\right)^s .
+\]
+The tangent uses \(H_2/4608\). At this point \(w_{190}=507\)
+and \(w_r=0\) for \(r>190\) by direct evaluation, so the
+logarithm uses powers through \(h^{569}\). We compute through
+\(h^{1706}\) for the Cartier check.
+
+\paragraph{Direct evaluation.}
+Lift \(U,V\) separately by Newton iteration on
+\(x([36]P)-x([35]P)\), with derivative
+\((36y([36]P)-35y([35]P))/y(P)\). Verify
+\([36]P=-[35]P\) at full precision. The weight-one values
+are obtained by adding the chord slopes, with the tangent
+at a doubling, and using oddness for the last relation.
+The script \path{compressed.py} checks coefficientwise that
+\(x\), \(y/y_U(0)\) and the weight-one values divided by
+\(y_U(0)\) lie in the quadratic subfield on both sets of
+basis multiples. It constructs all \(2520\) nonzero labels
+modulo sign by chords, restores \(y_U(0)^2\) in the products
+and contracts the \(215\) coordinates with the basis matrix.
+Signed integer accumulation is exact, since even the sums
+before reduction in the shell calculation are bounded by
+\(8\cdot2520\cdot1707\cdot568^2<2^{63}\).
+For the tangent row \(a\) and the coefficient row \(b\) at
+\(Y^{568}\), we verify \(aT_{569}=\sigma^{-1}b\) at each
+of the nine representatives before taking traces.
+
+As additional checks, let \(v_D\) denote the row for the
+full inner CM divisor, summed over the closed points above.
+The script verifies entrywise
+\[
+ v_{-3}T_2=3v_{-12},\qquad
+ v_{-12}T_2=v_{-3}+v_{-48},\qquad
+ v_{-3}(T_3-I)=3v_{-27}.
+\]
+Their \(T_{13}\)-cyclic ranks are all \(181\) except for
+\(v_{-48}\), of rank \(177\). Indeed
+\(3v_{-48}=v_{-3}(T_2^2-3I)\), and the polynomial for
+\(T_2^2-3I\) has greatest common divisor
+\(X^4+541X^2+4\) with \(P\) modulo \(q\).

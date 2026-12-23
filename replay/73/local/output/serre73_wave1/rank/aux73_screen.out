@@ -1,0 +1,16 @@
+ell 7 q 293 Fricke+ 234 rank 193
+293 trace 115 det T 71 det I-T 195 disc defect 40
+2 trace 277 det T 76 det I-T 0 disc defect 40
+3 trace 272 det T 0 det I-T 198 disc defect 40
+5 trace 260 det T 260 det I-T 88 disc defect 0
+7 trace 263 det T 120 det I-T 0 disc defect 2
+11 trace 224 det T 205 det I-T 80 disc defect 0
+13 trace 266 det T 185 det I-T 248 disc defect 0
+ell 7 q 439 Fricke+ 234 rank 193
+439 trace 95 det T 0 det I-T 1 disc defect 40
+2 trace 423 det T 338 det I-T 0 disc defect 40
+3 trace 418 det T 0 det I-T 255 disc defect 40
+5 trace 406 det T 11 det I-T 74 disc defect 0
+7 trace 409 det T 327 det I-T 0 disc defect 2
+11 trace 370 det T 80 det I-T 304 disc defect 0
+13 trace 412 det T 109 det I-T 55 disc defect 0

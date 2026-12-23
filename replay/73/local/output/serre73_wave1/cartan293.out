@@ -1,0 +1,6 @@
+m=3 Tate orders vanish modulo p exactly at [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34]
+q 293 zeta 16 theta [41, 42, 50, 53, 10, 39, 11, 18, 2, 59, 67, 67, 52, 66, 67, 29, 34]
+exceptional j 0 fixed-count sum 72 twists 2 distinct 36
+exceptional j 263 fixed-count sum 0 twists 4 distinct 0
+fiber size statistics [(0, 172), (1, 112), (36, 9)] points incl. cusps 472 torsion degrees [4, 37, 74]
+END

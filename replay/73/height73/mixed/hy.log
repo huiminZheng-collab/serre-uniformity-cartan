@@ -1,0 +1,2444 @@
+                                                                   Singular Moduli Refined
+arXiv:1202.6410v1 [math.NT] 28 Feb 2012
+
+
+
+
+                                                              Benjamin Howard ∗                     Tonghai Yang†
+
+
+                                                                                     Abstract
+
+
+                                                 In this paper, we give a refinement of the work of Gross and Zagier on singu-
+                                                 lar moduli. Let K1 and K2 be two imaginary quadratic√          fields with relatively
+                                                 prime discriminants d1 and d2 , and let F = Q( d1 d2 ). Hecke constructed a
+                                                 Hilbert modular Eisenstein series over F of weight 1 whose functional equation
+                                                 forces it to vanish at s = 0. For CM elliptic curves E1 and E2 with complex
+                                                 multiplication by OK1 and OK2 , we define an OF -module structure and OF -
+                                                 quadratic form degCM on Hom(E1 , E2 ), which is totally positive definite and
+                                                 satisfies TrF /Q degCM = deg. For each totally positive α ∈ F we consider the
+                                                 moduli stack Xα of triples (E1 , E2 , j) with Ei as above and j ∈ Hom(E1 , E2 )
+                                                 with degCM (j) = α. We prove that Xα has dimension 0, and that its arithmetic
+                                                 degree is equal to the α-th Fourier coefficient of the central derivative of Hecke’s
+                                                 Eisenstein series.
+                                                 2000 Mathematics Subject Classification: 11G15, 11F41, 14K22
+                                                 Keywords and Phrases: Singular moduli, arithmetic intersection, Eisen-
+                                                 stein series
+
+
+
+                                          1      Introduction
+                                          Let K1 and K2 be non-isomorphic quadratic imaginary fields with discriminants
+                                          d1 and d2 , respectively, and set K = K1 ⊗Q K2 . Let F be the real quadratic
+                                          subfield of K, set D = disc(F ), and let D ⊂ OF be the different of F/Q. Let
+                                                                                                      ×
+                                          x 7→ x denote complex conjugation on K and set wi = |OK       i
+                                                                                                          |. Let χ be the
+                                          quadratic Hecke character of F associated to K, and let σ1 and σ2 be the two
+                                          real embeddings of F . We assume throughout this paper that gcd(d1 , d2 ) = 1
+                                          so that K/F is unramified at all finite places, and OK1 ⊗Z OK2 is the maximal
+                                          order in K.
+                                              Almost one hundred years ago, Hecke constructed his famous Eisenstein
+                                              ∗ Supported in part by NSF grant DMS-0901753.
+                                              † Supported in part by grants DMS-0555503, NSFC-10628103.
+series (see [4, (7.2)]) of parallel weight 1 for SL2 (OF )
+                                                2 X
+          ∗                 s+1
+                                   − s+2    s+2
+         E (τ1 , τ2 , s) = D 2 π 2 Γ                                       χ(a) N(a)1+s
+                                              2
+                                                              [a]∈CL(F )
+                      X                       (v1 v2 )
+                                                          s
+                                                          2
+           ×                                                        .
+                                ×
+                                  (m(τ ,
+                                      1 2τ ) + n)|m(τ1 , τ2 ) + n|s
+               (0,0)6=(m,n)∈a2 /OF
+
+Here CL(F ) is the ideal class group of F , [a] denotes the class of the fractional
+ideal a, and
+               m(τ1 , τ2 ) + n = (σ1 (m)τ1 + σ1 (n))(σ2 (m)τ2 + σ2 (n)).
+Hecke showed that this sum, convergent for Re(s) ≫ 0, has meromorphic con-
+tinuation to all s and defines a non-holomorphic Hilbert modular form of weight
+1 for SL2 (OF ) which is holomorphic (in the variable s) in a neighborhood of
+s = 0. The value E ∗ (τ1 , τ2 , 0) at s = 0 is a holomorphic Hilbert modular form
+of weight 1 (Hecke’s trick). He further computed the Fourier expansion of this
+holomorphic modular form. Unfortunately, he missed a sign in the calculation,
+and it turns out that E ∗ (τ1 , τ2 , 0) = 0 identically. In the early 1980’s, Gross and
+Zagier took advantage of this fact to compute the central derivative at s = 0,
+and found that the Fourier coefficients of the diagonal restriction to the upper
+half plane are very closely related to the factorization of singular moduli (see
+[4]). Their result can be rephrased (see [22, Section 3] or Corollary D below for
+more details) in terms of arithmetic intersections as follows: if E is the mod-
+uli stack of elliptic curves over Z-schemes then the m-th Fourier coefficient of
+E ∗,′ (τ, τ, 0) is the arithmetic intersection on E × E of the m-th Hecke correspon-
+dence with the codimension two cycle of points representing pairs (E1 , E2 ) of
+elliptic curves with complex multiplication by OK1 and OK2 , respectively. One
+naturally asks, for α ∈ F × what is the arithmetic meaning of the α-th Fourier
+coefficient of the central derivative E ∗,′ (τ1 , τ2 , 0) itself, before one restricts to
+the diagonal τ1 = τ2 ? In another word, is there an arithmetic Siegel-Weil for-
+mula (in the sense of [10] or [12]) for this Hecke Eisenstein series? The purpose
+of this paper is to answer this question positively.
+    Let X be the algebraic stack over Z representing the functor that assigns to
+every scheme S the category X (S) of pairs (E1 , E2 ) in which each Ei = (Ei , κi )
+consists of an elliptic curve Ei over S and an action κi : OKi −        → End(Ei ). For
+an object (E1 , E2 ) of X (S) let
+                               L(E1 , E2 ) = Hom(E1 , E2 )
+be the Z-module of homomorphisms from E1 to E2 , equipped with the quadratic
+form deg. Let [ , ] be the bilinear form associated to deg. The maximal order
+                                     OK = OK1 ⊗Z OK2
+acts on L(E1 , E2 ) by
+                           (t1 ⊗ t2 ) • j = κ2 (t2 ) ◦ j ◦ κ1 (t̄1 )
+
+                                              2
+(ti ∈ OKi ) making L(E1 , E2 ) into an OK -module. The action satisfies
+
+                                [t • j1 , j2 ] = [j1 , t̄ • j2 ]
+
+for all t ∈ OK , and it follows that if we view L(E1 , E2 ) as an OF -module then
+there is a unique OF -bilinear form
+
+                                                         → D−1
+                     [ , ]CM : L(E1 , E2 ) × L(E1 , E2 ) −
+
+satisfying [j1 , j2 ] = TrF/Q [j1 , j2 ]CM . If degCM is the totally positive definite
+F -quadratic form on L(E1 , E2 ) ⊗Z Q corresponding to [ , ]CM then
+
+                            deg(j) = TrF/Q degCM (j).
+
+For any α ∈ F × let Xα be the algebraic stack representing the functor that
+assigns to a scheme S the category Xα (S) of triples (E1 , E2 , j) in which (E1 , E2 )
+is an object of X (S) and j ∈ L(E1 , E2 ) with degCM (j) = α. It is clear that Xα
+is empty unless α is totally positive.
+    For α ∈ F × totally positive define the Arakelov degree
+                          X              X
+               deg(Xα ) =     log(p)            e−1              sh
+                                                 x · length(OXα ,x )           (1.1)
+                            p            x∈[Xα (Falg
+                                                 p )]
+
+
+
+where [Xα (S)] is the set of isomorphism classes of objects in the category Xα (S),
+  sh
+OX  α ,x
+         is the strictly Henselian local ring of Xα at x, and ex is the order of the
+automorphism group of the triple (E1 , E2 , j) corresponding to x. Define Diff(α)
+to be the set of finite primes p of F satisfying
+
+                                  χp (αD) = −1.
+                             Q         √                                 √
+Using the product formula w χw (α D) = 1 and the fact that D = DOF ,
+we see that Diff(α) has odd cardinality, and in particular is nonempty. If b is a
+fractional OF -ideal we define ρ(b) to be the number of ideals B ⊂ OK satisfying
+NK/F (B) = b. If ℓ is a rational prime we define ρℓ (b) to be the number of ideals
+B ⊂ OK,ℓ satisfying NKℓ /Fℓ (B) = bℓ . Thus
+                                              Y
+                                   ρ(b) =           ρℓ (b).                     (1.2)
+                                                ℓ
+
+   For the proof of the following theorem see Section 2.7.
+Theorem A. Suppose α ∈ F is totally positive. If α ∈ D−1 and Diff(α) = {p}
+then Xα has dimension zero, is supported in characteristic p (the rational prime
+below p), and satisfies
+                                  1
+                    deg(Xα ) =      ordp (αpD)ρ(αDp−1 ) · log(p).
+                                  2
+     / D−1 or if |Diff(α)| > 1, then Xα = ∅.
+If α ∈
+
+                                               3
+   The functional equation forces E ∗ (τ1 , τ2 , 0) = 0, and the central derivative
+has a Fourier expansion
+                                           X
+                     E ∗,′ (τ1 , τ2 , 0) =     aα (v1 , v2 ) · q α
+                                            α∈D−1
+
+where vi = Im(τi ), e(x) = e2πix , and q α = e(σ1 (α)τ1 + σ2 (α)τ2 ).
+Theorem B. Suppose α ∈ F is totally positive. If α ∈ D−1 and Diff(α) = {p},
+then aα = aα (v1 , v2 ) is independent of v1 , v2 , and
+
+                        aα = 2ordp (αpD)ρ(αDp−1 ) · log(p).
+
+                                           / D−1 or if |Diff(α)| > 1, then
+Here p is the rational prime below p. If α ∈
+aα = 0.
+   Theorem B is stated in a different form in [4], but without proof. We will
+give a sketch of the proof in Section 3.2. Combining the above theorems we
+obtain the following.
+Theorem C. Assume α ∈ F is totally positive. Then Xα is a stack of dimen-
+sion zero and
+                         4 · deg(Xα ) = aα
+where aα is the α-th Fourier coefficient of E ∗,′ (τ1 , τ2 , 0).
+   In Section 3.3 we give a slightly different and more conceptual proof of
+Theorem C, based on the Siegel-Weil formula, which we now outline. Fix a
+totally positive α ∈ F . Assume that α ∈ D−1 and Diff(α) = {p} (otherwise
+both sides of the equality of Theorem C are equal to zero). Let p be the rational
+prime lying below p, so that Xα is supported in characteristic p. It is proved in
+Theorem 2.26 that
+                                      sh
+                              length(OX α ,x
+                                             ) = νp (α)
+for some explicit number νp (α) independent of x, and so
+                                               X
+                    deg(Xα ) = νp (α) log(p)          e−1
+                                                       x .
+                                                    x∈[Xα (Falg
+                                                            p )]
+
+
+Next, applying the Siegel-Weil formula, one can prove that the summation on
+the right is, up to a factor of 1/4, the α-th Fourier coefficient of the value at
+s = 0 of a coherent (in the sense of Kudla [8]) Eisenstein series Eα∗ (τ, s, φ(p) );
+see Proposition 3.9 and the argument at the end of the paper. Therefore
+                                       1
+                   deg(Xα ) · q α =      νp (α) log(p) · Eα∗ (τ, 0, φ(p) ).
+                                       4
+On the other hand, Diff(α) = {p} implies
+                                         ∗,′
+                                        Wα,p (1, 0)
+                     Eα∗,′ (τ, 0) =                (p)
+                                                         Eα∗ (τ, 0, φ(p) ),
+                                       ∗ (1, 0, φ
+                                      Wα,p       p )
+
+
+                                              4
+          ∗
+where Wα,p   (1, s) is the local Whittaker function of E ∗ (τ, s) at p, and similarly
+      ∗
+for Wα,p (1, s, φ(p) ). Finally, explicit calculation shows (see Proposition 3.10 and
+the argument at the end of the paper)
+                                ∗,′
+                               Wα,p (1, 0)
+                                          (p)
+                                                    = νp (α) log(p).
+                              ∗ (1, 0, φ
+                             Wα,p       p )
+
+Therefore
+
+             Eα∗,′ (τ, 0) = νp (α) log p · Eα∗ (τ, 0, φ(p) ) = 4 deg(Xα ) · q α .
+
+This gives a proof of Theorem C without explicitly counting the number of
+points in [Xα (Falg
+                p )], and without explicitly computing the Fourier coefficient
+aα .
+     By Theorem C, one sees that the generating function
+                                   X
+                          φ(τ ) =       deg(Xα ) · q α
+                                        α∈D−1
+                                         α≫0
+
+is the holomorphic part of a non-holomorphic Hilbert modular form of weight
+1 for SL2 (OF ), namely E ∗,′ (τ1 , τ2 , 0). One can also view the theorem as an
+arithmetic Siegel-Weil formula in the sense of [10] and [12]—giving an arith-
+metic interpretation of the central derivative of the incoherent Eisenstein series
+E ∗ (τ1 , τ2 , s).
+     We now explain in what sense Theorem A is a refinement of the earlier
+work of Gross and Zagier on singular moduli. For a positive integer m let
+Tm be the algebraic stack representing the functor that assigns to a scheme S
+the category of all triples (E1 , E2 , j) where (E1 , E2 ) is an object of X (S) and
+j ∈ Hom(E1 , E2 ) satisfies deg(j) = m. Directly from the moduli problems we
+have                                         G
+                               Tm =               Xα .
+                                            α∈F
+                                         TrF/Q (α)=m
+
+Combining this decomposition with the formula for deg(Xα ) of Theorem A one
+finds (see Corollary 2.29) a formula for deg(Tm ). This formula is precisely the
+main result of [4].
+Corollary D (Gross-Zagier). For any positive integer m we have
+                         1      X        X              X
+            deg(Tm ) =                          log p         ordp (αDp)ρ(αDp−1 )
+                         2               p
+                               α∈D −1                   p|p
+                             TrF/Q (α)=m
+                                a≫0
+
+where the middle summation is over those rational primes p that are nonsplit
+in both K1 and K2 .
+
+
+
+                                                5
+    This work grew out of the authors’ attempts to understand Gross and
+Zagier’s work on singular moduli from the perspective of Kudla’s program
+[8, 10, 12] to relate arithmetic intersection multiplicities on Shimura varieties of
+orthogonal and unitary type to the Fourier coefficients of derivatives of Eisen-
+stein series. On the occasion of his sixtieth birthday the authors wish to express
+to Steve Kudla both their deepest appreciation for his beautiful mathematics,
+and their gratitude for his influence on their own lives and work.
+
+
+2     Moduli spaces of CM elliptic curves
+In this section we study the moduli stack Xα and prove Theorem A.
+
+2.1     CM pairs
+Let S be a scheme and R an order in a quadratic imaginary field. An elliptic
+curve over S with complex multiplication by R is a pair E = (E, κ) in which
+E−→ S is an elliptic curve and κ : R −
+                                     → End(E) is an action of R on E.
+Definition 2.1. A CM pair over a scheme S is a pair (E1 , E2 ) in which E1
+and E2 are elliptic curves over S with complex multiplication by OK1 and OK2 ,
+respectively. An isomorphism between CM pairs (E′1 , E′2 ) −→ (E1 , E2 ) is a pair
+(f1 , f2 ) in which each fi : Ei′ −
+                                  → Ei is an OKi -linear isomorphism of elliptic
+curves.
+    For every CM pair (E1 , E2 ) over a scheme S we abbreviate
+
+                              L(E1 , E2 ) = Hom(E1 , E2 ),
+
+where Hom means homomorphisms between elliptic curves over S in the usual
+sense, and set
+                    V (E1 , E2 ) = L(E1 , E2 ) ⊗Z Q.
+Assuming that S is connected, the finite rank Z-module L(E1 , E2 ) is equipped
+with the positive definite quadratic form deg(j). Denote by
+
+                     [j1 , j2 ] = deg(j1 + j2 ) − deg(j1 ) − deg(j2 )
+                             = j1∨ ◦ j2 + j2∨ ◦ j1
+
+the associated bilinear form. The maximal order OK = OK1 ⊗Z OK2 acts on
+the Z-module L(E1 , E2 ) by
+
+                         (x1 ⊗ x2 ) • j = κ2 (x2 ) ◦ j ◦ κ1 (x1 ).               (2.1)
+
+    By a K-Hermitian form on V (E1 , E2 ) we mean a function
+
+                         h·, ·i : V (E1 , E2 ) × V (E1 , E2 ) −
+                                                              →K
+
+which is K-linear in the first variable and satisfies hj1 , j2 i = hj2 , j1 i.
+
+                                            6
+Proposition 2.2.
+  1. There is a unique F -bilinear form [j1 , j2 ]CM on V (E1 , E2 ) satisfying
+
+                                    [j1 , j2 ] = TrF/Q [j1 , j2 ]CM .
+
+  2. The F -quadratic form
+                                                     1
+                                     degCM (j) =       · [j, j]CM
+                                                     2
+     is the unique F -quadratic form on V (E1 , E2 ) satisfying
+
+                                    deg(j) = TrF/Q degCM (j).
+
+  3. There is a unique K-Hermitian form hj1 , j2 iCM on V (E1 , E2 ) satisfying
+
+                                 [j1 , j2 ]CM = TrK/F hj1 , j2 iCM .
+
+Proof. Suppose j1 , j2 ∈ V (E1 , E2 ). If x = x1 ⊗ x2 ∈ K is nonzero then as
+elements of End(E1 ) we have
+
+      [x • j1 , j2 ]   = κ1 (x1 )−1 ◦ [x • j1 , j2 ] ◦ κ1 (x1 )
+                       = j1∨ ◦ κ2 (x2 ) ◦ j2 ◦ κ1 (x1 ) + κ1 (x1 ) ◦ j2∨ ◦ κ2 (x2 ) ◦ j1
+                       = [j1 , x • j2 ].
+
+Thus for all x ∈ K we have [x • j1 , j2 ] = [j1 , x • j2 ]. All of the claims now
+follow from this property and some elementary linear algebra; in particular
+from the fact that if M/L is a finite separable extension of fields, then for any
+finite dimensional M -vector space V the trace TrM/L induces an isomorphism
+HomM (V, M ) − → HomL (V, L).
+   Thus the complex multiplication of E1 and E2 endows the set V (E1 , E2 ) not
+only with a K-action, but with an F -quadratic form degCM which refines the
+usual notion of degree.
+   To understand the moduli space of CM pairs over schemes we use the lan-
+guage of stacks and groupoids as in [18]. Given a CM pair (E1 , E2 ) over a
+scheme S and a morphism of schemes T −  → S there is an evident notion of the
+pullback CM pair (E1 , E2 )/T .
+Definition 2.3. Define X to be the category whose objects are CM pairs over
+schemes. In the category X an arrow (E′1 , E′2 ) −  → (E1 , E2 ) between CM pairs
+defined over schemes T and S, respectively, is a morphism of schemes T −    →S
+together with an isomorphism (in the sense of Definition 2.1) of CM pairs over
+T
+                           (E′1 , E′2 ) ∼
+                                        = (E1 , E2 )/T .
+
+
+
+                                                7
+    Thus X is a category fibered in groupoids over the category of schemes. For
+a scheme S the fiber X (S) is the category of CM pairs over S, and arrows in
+this category are isomorphisms in the sense of Definition 2.1.
+Definition 2.4. For every m ∈ Q define Tm to be the category, fibered in
+groupoids over schemes, of triples (E1 , E2 , j) in which (E1 , E2 ) is a CM pair
+over a scheme S and j ∈ L(E1 , E2 ) satisfies deg(j) = m on every connected
+component of S.
+Definition 2.5. For every α ∈ F define Xα to be the category of triples
+(E1 , E2 , j) in which (E1 , E2 ) is a CM pair over a scheme and j ∈ L(E1 , E2 )
+satisfies degCM (j) = α on every connected component of S.
+    The categories X , Tm , and Xα are algebraic stacks in the sense of [18] (also
+known as Deligne-Mumford stacks) of finite type over Spec(Z). Briefly, one
+knows that the category E of elliptic curves over schemes is an algebraic stack
+of finite type over Spec(Z), and the relative representability of each of X , Tm ,
+and Xα over E ×Z E is proved using the methods and results of [5, Chapter 6].
+For every m ∈ Q there is an evident decomposition
+                                        G
+                              Tm =             Xα .                          (2.2)
+                                         α∈F
+                                      TrF/Q (α)=m
+
+
+    If S is a scheme and C is any one of X , Tm , or Xα then [C(S)] denotes the
+set of isomorphism classes of objects in the category C(S).
+
+2.2    The support of Xα
+Given α ∈ F × define a nondegenerate Q-quadratic form Qα on K by
+
+                              Qα (x) = TrF/Q (αxx).
+
+For each place ℓ ≤ ∞ of Q let hasseℓ (·) be the Hasse invariant on Qℓ -quadratic
+spaces (the invariant ǫ of [15, Chapter IV.2]) and let (·, ·)ℓ be the usual Hilbert
+symbol Q×       ×
+          ℓ × Qℓ −→ {±1}. Define the local invariant invℓ (α) = ±1 by
+
+                      invℓ (α) = hasseℓ (Kℓ , Qα ) · (−1, −1)ℓ .
+
+Define the modified local invariant of α by
+                                  
+                                      invℓ (α)      if ℓ < ∞
+                      inv∗ℓ (α) =
+                                    −invℓ (α)       if ℓ = ∞.
+
+Define the support of α to be the finite set of rational primes
+
+                     Sppt(α) = {ℓ ≤ ∞ : inv∗ℓ (α) = −1},
+                                  Q
+and note that the product formula ℓ≤∞ invℓ (α) = 1 implies that Sppt(α) has
+odd cardinality.
+
+                                          8
+    A CM pair (E1 , E2 ) over an algebraically closed field k of nonzero character-
+istic is supersingular if the underlying elliptic curves E1 and E2 are supersingular
+in the usual sense. If this is the case then E1 and E2 are isogenous, and there
+is an isomorphism of Q-vector spaces V (E1 , E2 ) ∼   = End(E) ⊗Z Q for any super-
+singular elliptic curve E over k. In particular V (E1 , E2 ) has dimension four as
+a Q-vector space, and so has dimension one over K. Hermitian K-modules of
+dimension one are easy to classify, and we find that for some β ∈ F × there is
+an isomorphism of F -quadratic spaces
+
+                     (V (E1 , E2 ), degCM ) ∼
+                                            = (K, β · NmK/F ).                (2.3)
+
+The element β is determined up to multiplication by a norm from K × , and as
+the Q-quadratic form deg is positive definite, β is totally positive. In the next
+subsection we will compute the image of β in Fb × /NmK/F (K b × ), which is enough
+to determine the isomorphism class of the quadratic space (2.3); see Theorem
+2.12 below.
+Proposition 2.6. Suppose k is an algebraically closed field of characteristic
+p ≥ 0 and α ∈ F × . If (E1 , E2 , j) ∈ Xα (k) then
+  1. p > 0 and the CM pair (E1 , E2 ) is supersingular;
+  2. p is nonsplit in both K1 and K2 ;
+  3. there are isomorphisms of quadratic spaces over Q
+
+                                 = (V (E1 , E2 ), deg) ∼
+                        (K, Qα ) ∼                     = (H, Nm)
+      where H is the rational quaternion algebra over Q of discriminant p and
+      Nm is the reduced norm on H;
+  4. Sppt(α) = {p} and α is totally positive.
+Proof. Suppose that p = 0. As j : E1 −
+                                     → E2 is a nonzero isogeny, κ1 , κ2 , and j
+determine isomorphisms
+
+                  K1 ∼
+                     = End(E1 ) ⊗Z Q ∼
+                                     = End(E2 ) ⊗Z Q ∼
+                                                     = K2 ,                   (2.4)
+
+contrary to our hypotheses on K1 and K2 . Thus k has characteristic p > 0. The
+existence of the isogeny j implies that the elliptic curves E1 and E2 are either
+both supersingular or both ordinary. If they are both ordinary then again (2.4)
+gives a contradiction. Thus (E1 , E2 ) is supersingular. In particular
+
+                      End(E1 ) ⊗Z Q ∼
+                                    =H∼
+                                      = End(E2 ) ⊗Z Q
+
+as Q-algebras, and as K1 and K2 both embed into H we see that p is nonsplit in
+both K1 and K2 . By hypothesis the quadratic space (2.3) represents α, and so
+there is a u ∈ K × such that α = β · NmK/F (u). Thus we have an isomorphism
+of F -quadratic spaces
+
+                     (V (E1 , E2 ), degCM ) ∼
+                                            = (K, α · NmK/F )
+
+                                         9
+and so also an isomorphism of Q-quadratic spaces
+
+                           (V (E1 , E2 ), deg) ∼
+                                               = (K, Qα ).
+
+Fix an isomorphism of Q-algebras H ∼
+                                   = End(E1 ) ⊗Z Q. The function f 7→ f ∨ ◦ j
+defines an isomorphism of Q-quadratic spaces
+
+                        (V (E1 , E2 ), deg) ∼
+                                            = (H, b−1 · Nm)
+
+where b = deg(j), and as b lies in the image of the reduced norm H × −
+                                                                     → Q×
+                                                     −1      ∼
+there is an isomorphism of Q-quadratic spaces (H, b · Nm) = (H, Nm). It
+only remains to prove that Sppt(α) = {p}. Using the isomorphism (K, Qα ) ∼
+                                                                         =
+(H, Nm) already proved we find
+
+                      invℓ (α) = hasseℓ (Hℓ , Nm) · (−1, −1)ℓ.
+
+By direct calculation of the Hasse invariant of (Hℓ , Nm) it follows that
+                                    (
+                                      −1 if ℓ ∈ {p, ∞}
+                         invℓ (α) =
+                                      1   otherwise.
+
+In particular inv∗ℓ (α) = −1 if and only if ℓ = p.
+Corollary 2.7. Suppose α ∈ F × . If Xα 6= ∅ then α is totally positive and
+Sppt(α) = {p} for a finite prime p. Furthermore all geometric points of Xα lie
+in characteristic p and are supersingular.
+Proof. This is immediate from Proposition 2.6.
+
+2.3    Local quadratic spaces
+Fix a prime p that is nonsplit in both K1 and K2 , and a supersingular CM pair
+(E1 , E2 ) over Falg
+                 p . For i ∈ {1, 2} the action
+
+                      κLie
+                       i   : OKi −
+                                 → EndFalg
+                                       p
+                                           (Lie(Ei )) ∼
+                                                      = Falg
+                                                         p
+
+
+induces a homomorphism OK ∼            → Falg
+                          = OK1 ⊗Z OK2 −  p defined by
+
+                           t1 ⊗ t2 7→ κLie        Lie
+                                       1 (t1 ) · κ2 (t2 ).                    (2.5)
+
+The kernel of this map is denoted q.
+Definition 2.8. The prime p of F below q is the reflex prime of (E1 , E2 ).
+Remark 2.9. If p is inert in both K1 and K2 then p is split in F , and each prime
+of F above p is inert in K; in particular there are two possibilities for the reflex
+prime of a supersingular CM pair (E1 , E2 ). If instead p is ramified in one of K1
+or K2 then p is ramified in F , and the unique prime of F above p is inert in K;
+in particular there is only one possibility for the reflex prime of (E1 , E2 ).
+
+                                         10
+   For every prime ℓ abbreviate
+
+                        Lℓ (E1 , E2 ) =    L(E1 , E2 ) ⊗Z Zℓ
+                        Vℓ (E1 , E2 ) =    V (E1 , E2 ) ⊗Q Qℓ .
+
+Lemma 2.10. Suppose ℓ is a prime different from p. For some β ∈ Fℓ× satis-
+fying βOF,ℓ = D−1
+               ℓ  there is a Kℓ -linear isomorphism of Fℓ -quadratic spaces
+
+                     (Vℓ (E1 , E2 ), degCM ) ∼
+                                             = (Kℓ , β · NmKℓ /Fℓ )
+
+taking Lℓ (E1 , E2 ) isomorphically to OK,ℓ .
+Proof. The existence of the desired isomorphism for some choice of β ∈ Fℓ× is
+clear from (2.3). We must determine the fractional OF,ℓ -ideal βOF,ℓ . Any choice
+of Zℓ -bases for the Tate modules Taℓ (E1 ) and Taℓ (E2 ) determines isomorphisms
+of Zℓ -modules
+
+               Lℓ (E1 , E2 ) ∼
+                             = HomZℓ (Taℓ (E1 ), Taℓ (E2 )) ∼
+                                                            = M2 (Zℓ ),
+
+which identify the quadratic form deg with the quadratic form u · det for some
+u ∈ Z×
+     ℓ . It follows that the Zℓ -lattice Lℓ (E1 , E2 ) is self dual relative to deg, and
+hence that the OF,ℓ -bilinear form of Proposition 2.2
+
+                                                              → D−1
+                     [·, ·]CM : Lℓ (E1 , E2 ) × Lℓ (E1 , E2 ) −  ℓ
+
+is a perfect pairing. This implies that the OF,ℓ -bilinear form
+
+                                            → Dℓ−1
+                                OK,ℓ × OK,ℓ −
+
+defined by β · TrKℓ /Fℓ (xy) is a perfect pairing. As K/F is unramified, it follows
+that β generates D−1 ℓ .
+
+Lemma 2.11. For some β ∈ Fp× satisfying βOF,p = pDp−1 there is a Kp -linear
+isomorphism of Fp -quadratic spaces
+
+                     (Vp (E1 , E2 ), degCM ) ∼
+                                             = (Kp , β · NmKp /Fp )
+
+taking Lp (E1 , E2 ) isomorphically to OK,p . Here p is the reflex prime of (E1 , E2 ).
+Proof. The existence of the desired isomorphism for some choice of β ∈ Fp× is
+clear from (2.3). We must determine the fractional OF,p -ideal βOF,p . The proof
+is similar to the proof of Lemma 2.10, but with ℓ-adic Tate modules replaced
+by (covariant) Dieudonné modules. Fix any supersingular elliptic curve E over
+Falg
+  p . By choosing prime to p-isogenies Ei −  → E we may reduce to the case where
+the CM elliptic curves E1 and E2 have the same underlying elliptic curve E.
+Let D be the Dieudonné module of E and set ∆ = End(D), the maximal order
+in a quaternion division algebra over Qp . In this way we obtain an isomorphism
+of Zp -quadratic spaces
+                                             
+                           Lp (E1 , E2 ), deg ∼= (∆, Nm)
+
+                                          11
+where Nm is the reduced norm on ∆. Denoting by m∆ the unique maximal
+                                                            −1
+ideal of ∆, the dual lattice of ∆ relative to Nm is m∆         . The dual lattice of
+Lp (E1 , E2 ) with respect to deg is
+                      
+     Lp (E1 , E2 )∨ = j ∈ Vp (E1 , E2 ) : [j, j ′ ]CM ∈ D−1
+                                                         p  ∀j ′ ∈ Lp (E1 , E2 ) ,
+and we have OK,p -linear isomorphisms
+           β −1 D−1 OK,p /OK,p ∼
+                               = Lp (E1 , E2 )∨ /Lp (E1 , E2 ) ∼
+                                                               = m−1
+                                                                  ∆ /∆.           (2.6)
+As a group ∆/m∆ ∼  = Fp2 , and so [OK,p : βDOK,p ] = p2 .
+   Suppose first that p is ramified in one of K1 or K2 , so that pOF = p2 . Using
+Remark 2.9 and the equality [OK,p : βDOK,p ] = p2 we immediately deduce that
+βDp = pOF,p , and we are done.
+   Now suppose that p is unramified in K1 and K2 , and recall that OK acts on
+∆ by
+                       (t1 ⊗ t2 ) • j = κ2 (t2 ) ◦ j ◦ κ1 (t1 ).
+If we fix a uniformizing parameter Π ∈ ∆ in such a way that κ1 (t1 )Π = Πκ1 (t1 )
+for every t1 ∈ OK1 , then for any u ∈ κ1 (OK1 ) ⊂ ∆ we have
+          (t1 ⊗ t2 ) • uΠ−1 = κ2 (t2 )uΠ−1 κ1 (t1 ) = κ2 (t2 )κ1 (t1 ) · uΠ−1 .
+      −1
+As m∆    /∆ is generated by such elements uΠ−1 , OK acts on m−1
+                                                             ∆ /∆ through
+left multiplication by the composition
+                                 OK −
+                                    →∆−
+                                      → ∆/m∆
+where the first arrow is t1 ⊗ t2 7→ κ2 (t2 )κ1 (t1 ). On the other hand, the action
+                            ∆−
+                             → EndFalg
+                                   p
+                                       (Lie(E)) ∼
+                                                = Falg
+                                                   p
+
+determines an isomorphism ∆/m∆ ∼ = Fp2 which allows us to identify κLie
+                                                                    i   with
+the composition
+                             κi
+                        OKi −→  ∆−→ ∆/m∆ − → Fp2 .
+The conclusion of all of this is that the action of OK on m−1
+                                                           ∆ /∆ factors through
+the kernel q of the map (2.5). Returning to (2.6) we find that
+                           β −1 D−1 OK,p /OK,p ∼
+                                               = OK,p /q
+as OK -modules, and the relation βOF,p = pD−1
+                                           p follows easily.
+
+Theorem 2.12. For any finite idele β ∈ Fb× satisfying β ObF = pD−1 O
+                                                                   bF there
+     b
+is a K-linear isomorphism of Fb-quadratic spaces
+                                                       
+                    Vb (E1 , E2 ), degCM ∼  b β · NmK/F
+                                          = K,
+       b 1 , E2 ) isomorphically to O
+taking L(E                          bK .
+
+Proof. Combining Lemma 2.10 with Lemma 2.11 shows that the claim is true
+for some β ∈ Fb × satisfying β O
+                               bF = pD−1 O
+                                         bF . The surjectivity of the norm map
+ b ×
+OK −   b ×
+     → OF implies that the claim is true for all such β.
+
+
+                                           12
+2.4    Group actions
+For any sets Y ⊂ X the characteristic function of Y is denoted 1Y . For i ∈ {1, 2}
+define an algebraic group over Q by
+
+                                Ti (A) = (Ki ⊗Q A)×
+
+for any Q-algebra A. Let νi : Ti −
+                                 → Gm be the norm νi (ti ) = ti ti and define
+
+              T (A) = {(t1 , t2 ) ∈ T1 (A) × T2 (A) : ν1 (t1 ) = ν2 (t2 )}.
+
+Define an algebraic group S over Q by
+
+                   S(A) = {z ∈ (K ⊗Q A)× : NmK/F (z) = 1}.
+
+There is an evident character ν : T −
+                                    → Gm defined by the relations
+
+                               ν1 (t1 ) = ν(t) = ν2 (t2 )
+
+for t = (t1 , t2 ) ∈ T (R), and a homomorphism η : T −
+                                                     → S defined by
+
+                              η(t) = ν(t)−1 · (t1 ⊗ t2 ).                     (2.7)
+
+Let U ⊂ T (Af ) be the compact open subgroup
+
+                            U = T (Af ) ∩ (O    b× )
+                                           b× × O
+                                            K1   K2
+
+and let V ⊂ S(Af ) be theQimage of U under
+                                        Q η : T (Af ) −
+                                                      → S(Af ). The groups
+U and V factor as U = ℓ Uℓ and V = ℓ Vℓ for compact open subgroups
+Uℓ ⊂ T (Qℓ ) and Vℓ ⊂ S(Qℓ ).
+Proposition 2.13. If k is a field of characteristic 0, the ring of adeles A, or
+the ring of finite adeles Af then the sequence
+                                                η
+                            → k× −
+                           1−    → T (k) −
+                                         → S(k) −
+                                                →1
+
+is exact, where k × −
+                    → T (k) is the diagonal inclusion.
+Proof. If k is an algebraically closed of characteristic 0 then the claim is proved
+by explicit calculation after choosing diagonalizations T (k) ∼= (k × )3 and S(k) ∼
+                                                                                  =
+  × 2
+(k ) , and we leave this as an exercise for the reader. The exactness for an
+arbitrary field of characteristic 0 is immediate from the algebraically closed case
+and Hilbert’s Theorem 90. The proof for k = A is proved the same way, using
+the adelic form of Hilbert’s Theorem 90 [13, Corollary 8.1.3], and the exactness
+for k = A implies the exactness for k = Af .
+   Using Proposition 2.13 and the inclusion A×
+                                             f ⊂ T (Q)U , it follows that the
+homomorphism (2.7) induces an isomorphism
+
+                        T (Q)\T (Af )/U ∼
+                                        = S(Q)\S(Af )/V.                      (2.8)
+
+                                           13
+For i ∈ {1, 2} let Pic(OKi ) be the ideal class group of Ki and set
+
+                             Γ = Pic(OK1 ) × Pic(OK2 ).
+
+Define a homomorphism
+                                 T (Q)\T (Af )/U −
+                                                 →Γ                              (2.9)
+by sending (t1 , t2 ) ∈ T (Af ) to the pair of ideal classes (a1 , a2 ) ∈ Γ determined
+by ai O        bKi .
+      bKi = ti O
+
+Proposition 2.14. The homomorphism (2.9) is an isomorphism.
+
+Proof. If we identify Pic(OKi ) ∼      b × /O
+                                = Ki× \K i
+                                            bKi in the usual way then the map
+(2.9) is identified with the map
+                                                             
+             T (Q)\T (Af )/U −      b × /O
+                             → K1× \K               b × /O
+                                         bK1 × K × \K    b K2
+                                      1         2     2
+
+defined by (t1 , t1 ) 7→ (t1 , t2 ), and the injectivity follows easily.
+    The surjectivity of (2.9) is less obvious. For i ∈ {1, 2} fix a fractional OKi -
+ideal ai , set ai = NmKi /Q (ai ), and define a quadratic form on the Q-vector
+space Ki
+                                   Qi (x) = ai · NmKi /Q (x).
+Let W be the Q-vector space K1 ⊕ K2 endowed with the quadratic form
+
+                           Q(x1 , x2 ) = Q1 (x1 ) − Q2 (x2 ).
+
+The claim is that (W, Q) represents 0, and by the Hasse-Minkowski theorem
+it suffices to prove this everywhere locally. As W ⊗Q R has signature (2, 2)
+it clearly represents 0. Fix a prime ℓ < ∞. The quadratic space Wℓ has
+discriminant d1 d2 ∈ Q×     × 2
+                       ℓ /(Qℓ ) and Hasse invariant
+
+                    (a1 , d1 )ℓ · (a2 , d2 )ℓ · (d1 , −d2 )ℓ · (−1, −1)ℓ .
+
+If d1 d2 is not a square in Q×     ℓ then Wℓ represents 0 by [15, Chapter IV.2.2].
+Thus we may assume that d1 = d2 up to a square in Q×            ℓ . As ai is the norm
+of a fractional ideal in Ki,ℓ we may factor ai = ui · bi with bi equal to the
+norm of some element in Kℓ× and ui ∈ Z×       ℓ . As we assume that gcd(d1 , d2 ) = 1,
+at least one of K1 and K2 is unramified at ℓ. Thus u1 is either a norm from
+   ×                          ×
+K1,ℓ   or a norm from K2,ℓ      , and so either (u1 , d1 )ℓ = 1 or (u1 , d2 )ℓ = 1. But
+(u1 , d1 )ℓ = (u1 , d2 )ℓ as d1 = d2 up to a square. Thus we have
+
+                               (a1 , d1 )ℓ = (u1 , d1 )ℓ = 1.
+
+The same argument shows that (a2 , d2 )ℓ = 1, and as (d1 , −d2 )ℓ = 1 is obvious we
+find that the Hasse invariant of Wℓ is (−1, −1)ℓ . Again by [15, Chapter IV.2.2]
+the quadratic space Wℓ represents 0. Having proved that the quadratic space
+(W, Q) represents 0, we deduce that there is an m ∈ Q× that is represented
+
+
+
+                                             14
+both by Q1 and by Q2 . Choosing ri ∈ Ki× such that Q1 (r1 ) = m = Q2 (r2 ) we
+see that the fractional ideal bi = ai ri lies in the same ideal class as ai , and that
+
+                           NmK1 /Q (b1 ) = NmK2 /Q (b2 ).                      (2.10)
+
+Thus we have proved that every element of Γ has the form (b1 , b2 ) with b1 and
+                                      b × satisfying
+b2 satisfying (2.10). Now choose ti ∈ K i
+
+                                  ti O        b× .
+                                     b × = bi O
+                                      K,i      K,i
+
+                                                b × such that
+The relation (2.10) implies that there is a u ∈ Z
+
+                          NmK1 /Q (t1 ) = u · NmK2 /Q (t2 ).
+
+The hypothesis gcd(d1 , d2 ) = 1 implies that
+
+                      b × = NmK /Q (O
+                      Z                            b× ).
+                                    b× ) · NmK /Q (O
+                               1     K1       2     K2
+
+
+Factoring u as the product of the norm of some v1−1 ∈ O    b× and the norm of
+                                                            K1
+some v2 ∈ O b× we may then replace ti by ti vi so that (t1 , t2 ) ∈ T (Af ). This
+             K2
+proves the surjectivity of (2.9), and completes the proof.
+   For any scheme S the group Γ acts on the set [X (S)] on the right by Serre’s
+tensor construction [1, Section 7]
+
+                     (E1 , E2 ) ⊗ (a1 , a2 ) = (E1 ⊗ a1 , E2 ⊗ a2 )
+
+(the tensor products on the right are over OK1 and OK2 , respectively).
+Remark 2.15. The classical theory of complex multiplication implies that the
+action of Γ on [X (C)] breaks [X (C)] into a disjoint union of four simply transitive
+orbits. The orbits are indexed by the set of pairs
+
+                        {(π1 , π2 ) : πi ∈ HomQ−alg (Ki , C)},
+
+and the isomorphism class of a CM pair (E1 , E2 ) ∈ X (C) lies in the orbit indexed
+by (π1 , π2 ) if and only if the action of Ki on the 1-dimensional C-vector space
+Lie(Ei ) is through πi for each i ∈ {1, 2}.
+    Suppose (E1 , E2 ) is a supersingular CM pair over an algebraically closed
+field of nonzero characteristic. If follows from (2.3) and [6, Corollary V.6.1.3]
+that the restriction of the action (2.1) to the subgroup S(Q) ⊂ K × identifies
+
+                       S∼
+                        = ResF/Q SO(V (E1 , E2 ), degCM ).
+
+The group T (Q) then acts on V (E1 , E2 ) through orthogonal transformations by
+composing with the homomorphism η : T −      → S, and this action is given by the
+simple formula
+                         t • j = κ2 (t2 ) ◦ j ◦ κ1 (t1 )−1
+
+                                          15
+for t = (t1 , t2 ) ∈ T (Q). To understand the relation between the action of T on
+V (E1 , E2 ) and the action of Γ on the set of all supersingular CM pairs, fix a
+t = (t1 , t2 ) ∈ T (Af ) and let (a1 , a2 ) be the image of t under (2.9). For i ∈ {1, 2}
+there is an OK -linear quasi-isogeny
+
+                             fi ∈ Hom(Ei , Ei ⊗ ai ) ⊗Z Q
+
+                                   b
+defined by fi (x) = x ⊗ 1, and the K-linear isomorphism of Fb-quadratic spaces
+
+                          V (E1 , E2 ) ∼
+                                       = V (E1 ⊗ a1 , E2 ⊗ a2 )
+
+                                         b 1 ⊗ a1 , E2 ⊗ a2 ) with the O
+defined by j 7→ f2 ◦ j ◦ f1−1 identifies L(E                           bK -submodule
+
+                  b 1 , E2 ) = {κ2 (t2 ) ◦ j ◦ κ1 (t1 )−1 : j ∈ L(E
+              t • L(E                                           b 1 , E2 )}
+
+of Vb (E1 , E2 ).
+    As above, let (E1 , E2 ) be a supersingular CM pair over an algebraically
+closed field of nonzero characteristic. Given a prime ℓ and an α ∈ Fℓ× , the
+orbital integral at ℓ is defined by
+                                     X
+                  Oℓ (α, E1 , E2 ) =          1Lℓ (E1 ,E2 ) (t−1 • j) (2.11)
+                                    t∈Q×
+                                       ℓ \T (Qℓ )/Uℓ
+
+
+if there exists a j ∈ Vℓ (E1 , E2 ) satisfying degCM (j) = α. If no such j exists then
+set Oℓ (α, E1 , E2 ) = 0. As T (Qℓ ) acts transitively on the set of all j ∈ Vℓ (E1 , E2 )
+for which degCM (j) = α, the orbital integral does not depend on the choice of j
+used in its definition. If t ∈ T (Af ) has image (a1 , a2 ) ∈ Γ under the isomorphism
+(2.9) then
+                                             X
+       Oℓ (α, E1 ⊗ a1 , E ⊗ a2 ) =                    1Lℓ (E1 ⊗a1 ,E2 ⊗a2 ) (s−1 • j)
+                                       s∈Q×
+                                          ℓ \T (Qℓ )/Uℓ
+                                             X
+                                  =                       1t•Lℓ (E1 ,E2 ) (s−1 • j)
+                                       s∈Q×
+                                          ℓ \T (Qℓ )/Uℓ
+
+                                  = Oℓ (α, E1 , E2 ),
+
+and so the orbital integral is constant on Γ-orbits.
+                                                                     ×
+Lemma 2.16. Let k be an algebraically closed field and recall wi = |OK i
+                                                                         |.
+Every x ∈ [X (k)] has trivial stabilizer in Γ and satisfies
+
+                                 AutX (k) (x) = w1 w2 .
+
+Proof. Suppose we have a (a1 , a2 ) ∈ Γ and a CM pair (E1 , E2 ) defined over k
+with the property that
+
+                           (E1 , E2 ) ∼
+                                      = (E1 ⊗ a1 , E2 ⊗ a2 ).
+
+
+                                           16
+In particular there is an isomorphism of OKi -modules
+
+                   HomOKi (Ei , Ei ) ∼
+                                     = HomOKi (Ei , Ei ⊗ ai )
+and hence, by [1, Lemma 7.14],
+
+                        EndOKi (Ei ) ∼
+                                     = EndOKi (Ei ) ⊗ ai .
+Both as a ring and as an OKi -module EndOKi (Ei ) ∼ = OKi , and so ai ∼ = OKi as
+an OKi -module. Thus ai is a principal ideal. The equality |AutX (k) (x)| = w1 w2
+is clear from AutOKi (Ei ) ∼  ×
+                           = OK i
+                                  .
+Lemma 2.17. We have the equalities
+                                                                 w1 w2
+                  |S(Q) ∩ V | = |(T (Q) ∩ U )/{±1}| =                  .
+                                                                   2
+                                 ×      ×
+Proof. The relation T (Q) ∩ U = OK 1
+                                     × OK 2
+                                            implies the second equality in the
+statement of the lemma. By Proposition 2.13 the kernel of
+                                             η
+                               T (Q) ∩ U −
+                                         → S(Q) ∩ V
+
+is Q× ∩ U = {±1}, and so |S(Q) ∩ V | ≥ w1 w2 /2. On the other hand,
+                                            b × = µK
+                          S(Q) ∩ V ⊂ S(Q) ∩ OK
+
+(the group of roots of unity in K), and so
+                                                      w1 w2
+                           |S(Q) ∩ V | ≤ |µK | =            .
+                                                       2
+
+
+Proposition 2.18. Suppose we are given a totally positive α ∈ F × , a prime p
+nonsplit in both K1 and K2 , and a supersingular CM pair (E1 , E2 ) over Falgp .
+Then
+  X                                                     w1 w2 Y
+          {j ∈ L(E1 ⊗ a1 , E2 ⊗ a2 ) : degCM (j) = α} =         Oℓ (α, E1 , E2 ).
+                                                         2
+(a1 ,a2 )∈Γ                                                             ℓ<∞
+
+Proof. Using the isomorphisms (2.8) and (2.9), the left hand side of the desired
+equality is equal to
+                    X         X
+                                         1L(E1 ⊗a1 ,E2 ⊗a2 ) (j)          (2.12)
+                (a1 ,a2 )∈Γ j∈V (E1 ⊗a1 ,E2 ⊗a2 )
+                               degCM (j)=α
+                               X                 X
+                   =                                         b 1 ,E2 ) (j)
+                                                          1t•L(E
+                        t∈T (Q)\T (Af )/U j∈V (E1 ,E2 )
+                                          degCM (j)=α
+                               X                 X
+                   =                                         b 1 ,E2 ) (j).
+                                                          1s•L(E
+                        s∈S(Q)\S(Af )/V j∈V (E1 ,E2 )
+                                        degCM (j)=α
+
+
+                                            17
+Let us assume there is some j0 ∈ V (E1 , E2 ) for which degCM (j0 ) = α. As the
+group S(Q) acts simply transitively on the set of all such j0 , the final expression
+in (2.12) may be rewritten as
+                     X            X
+                                              b 1 ,E2 ) (j)
+                                          1s•L(E
+                 s∈S(Q)\S(Af )/V j∈V (E1 ,E2 )
+                                 degCM (j)=α
+                              X            X
+                                                                  −1
+                    =                                b 1 ,E2 ) (γ
+                                                  1s•L(E             j0 )
+                        s∈S(Q)\S(Af )/V γ∈S(Q)
+                                         X
+                    = |S(Q) ∩ V |                    b 1 ,E2 ) (j0 )
+                                                  1s•L(E
+                                     s∈S(Af )/V
+                         w1 w2 Y
+                    =            Oℓ (α, E1 , E2 ).                             (2.13)
+                           2
+                                 ℓ
+
+In the final equality we have used Proposition 2.13 and Lemma 2.17. If no
+such j0 exists then (by the Hasse-Minkowski Theorem) both the first and last
+expression in (2.13) vanish.
+
+2.5    Calculation of orbital integrals
+Fix a prime p that is nonsplit in both K1 and K2 , and a supersingular CM pair
+(E1 , E2 ) over Falg
+                 p . In this subsection we will evaluate the local orbital integral
+of (2.11) for every prime ℓ, and so obtain an explicit formula for the left hand
+side of the equality of Proposition 2.18.
+    Let p ⊂ OF be the reflex prime of (E1 , E2 ) in the sense of Definition 2.8.
+Fix a finite idele β ∈ Fb × such that β O
+                                        bF = pD−1 O  bF . As in the introduction,
+for any prime ℓ and any fractional OF,ℓ -ideal b we define ρℓ (b) to be the number
+of ideals B ⊂ OK,ℓ for which NmK/F (B) = b.
+Lemma 2.19. If α ∈ Fℓ× and ℓ 6= p then
+
+                             Oℓ (α, E1 , E2 ) = ρℓ (αDℓ ).
+
+Proof. Fix an isomorphism
+
+                    (Vℓ (E1 , E2 ), degCM ) ∼
+                                            = (Kℓ , βℓ · NmKℓ /Fℓ )
+as in Lemma 2.10. Proposition 2.13 implies that (t1 , t2 ) 7→ ν(t)−1 (t1 ⊗t2 ) defines
+an isomorphism
+                        Q× ℓ \T (Qℓ )/Uℓ −
+                                         → S(Qℓ )/Vℓ                            (2.14)
+which allows us to rewrite the orbital integral (2.11) as
+                                         X
+                    Oℓ (α, E1 , E2 ) =          1OK,ℓ (s−1 φ)                  (2.15)
+                                        s∈S(Qℓ )/Vℓ
+
+where φ ∈ Kℓ satisfies NmKℓ /Fℓ (φ) = αβℓ−1 . If no such φ exists then of course
+the orbital integral vanishes.
+
+                                          18
+    Suppose first that ℓ is inert in both K1 and K2 , so that
+
+                       OK,ℓ ∼
+                            = Zℓ2 × Zℓ2             OF,ℓ ∼
+                                                         = Zℓ × Zℓ .
+
+In this case Q×  ℓ \T (Qℓ )/Uℓ = {1} and (2.15) shows that Oℓ (α, E1 , E2 ) = 1 if
+there is a φ ∈ Kℓ satisfying NmKℓ /Fℓ (φ) = αβℓ−1 . Otherwise Oℓ (α, E1 , E2 ) =
+0. It follows that Oℓ (α, E1 , E2 ) = ρℓ (αDℓ ) as both sides are equal to 1 if
+ordw (αβℓ−1 ) is even and nonnegative for both places w of F above ℓ, and oth-
+erwise both sides are zero.
+   Suppose next that ℓ is inert in K1 and is ramified in K2 . Then Fℓ /Qℓ is a
+ramified field extension and Kℓ /Fℓ is an unramified field extension. Again one
+has Q×ℓ \T (Qℓ )/Uℓ = {1} and (2.15) shows that Oℓ (α, E1 , E2 ) = 1 if there is a
+φ ∈ Kℓ satisfying NmKℓ /Fℓ (φ) = αβℓ−1 . Otherwise Oℓ (α, E1 , E2 ) = 0. It follows
+that Oℓ (α, E1 , E2 ) = ρℓ (αDℓ ), as both sides are equal to 1 if ordw (αβℓ−1 ) is even
+and nonnegative for the unique place w of F above ℓ, and otherwise both sides
+are zero. The case of ℓ ramified in K1 and inert in K2 is identical.
+   Suppose next that ℓ is split in K1 and nonsplit in K2 . Fix an isomorphism
+OK1 ,ℓ ∼
+       = Zℓ × Zℓ and a uniformizer ̟ ∈ OK2,ℓ . Let σ be the nontrivial Galois
+automorphism of K2,ℓ and define
+                                           ×                            ×
+               t1 = (1, NmK2,ℓ /Qℓ (̟)) ∈ K1,ℓ               t2 = ̟σ ∈ K2,ℓ .
+
+Then Q×  ℓ \T (Qℓ )/Uℓ is the infinite cyclic group generated by t = (t1 , t2 ). If we
+identify
+                         Kℓ ∼= K1,ℓ ⊗Qℓ K2,ℓ ∼ = K2,ℓ × K2,ℓ
+using (x1 , x2 ) ⊗ y 7→ (x1 y, x2 y σ ) then
+
+                          Fℓ ∼
+                             = {(a, b) ∈ K2,ℓ × K2,ℓ : a = b}                     (2.16)
+
+and
+                       S(Qℓ ) ∼            ×
+                              = {(a, b) ∈ K2,ℓ    ×
+                                               × K2,ℓ : ab = 1}.
+Using the isomorphism (2.14) and the above generator t ∈ Q×    ℓ \T (Qℓ )/Uℓ we
+find that S(Qℓ )/Vℓ is the infinite cyclic group generated by (̟, ̟−1 ). It now
+follows from (2.15) that
+                                    ∞
+                                    X
+               Oℓ (α, E1 , E2 ) =          1OK2 ,ℓ (̟i φ1 ) · 1OK2 ,ℓ (̟−i φ2 )
+                                    i=−∞
+
+                    ×      ×
+where (φ1 , φ2 ) ∈ K2,ℓ × K2,ℓ is any element that satisfies
+
+                                  (φ1 φ2 , φ1 φ2 ) = αβℓ−1
+
+under the identification (2.16). If we let w be the unique place of F above ℓ then
+Oℓ (α, E1 , E2 ) = ρℓ (αDℓ ) as both sides are 1 + ordw (αDℓ ) if ordw (αDℓ ) ≥ 0,
+and otherwise both sides are zero. The case of ℓ nonsplit in K1 and split in K2
+is identical.
+
+                                               19
+    Finally suppose that ℓ is split in both K1 and K2 and fix isomorphisms
+
+                            K1 ∼
+                               = Qℓ × Qℓ              K2 ∼
+                                                         = Qℓ × Qℓ .
+
+Define
+                                  ρi,j = (ℓi , ℓj ) ∈ Q×    ×
+                                                       ℓ × Qℓ .
+
+The group Q×
+           ℓ \T (Qℓ )/Uℓ is then isomorphic to the quotient of
+
+                                           ×      ×
+                        {(ρa,b , ρc,d ) ∈ K1,ℓ × K2,ℓ : a + b = c + d}
+                                   ×      ×
+by the subgroup {(ρa,b , ρc,d ) ∈ K1,ℓ × K2,ℓ : a = b = c = d}. If we identify
+
+                            = OK1 ,ℓ ⊗ OK2 ,ℓ ∼
+                       OK,ℓ ∼                 = Zℓ × Zℓ × Zℓ × Zℓ                      (2.17)
+
+via (x1 , x2 ) ⊗ (y1 , y2 ) 7→ (x1 y1 , x2 y2 , x1 y2 , x2 y1 ) then
+
+           OF,ℓ = {(z1 , z2 , z3 , z4 ) ∈ Zℓ × Zℓ × Zℓ × Zℓ : z1 = z2 , z3 = z4 }
+
+and
+
+         S(Qℓ ) ∼
+                = {(z1 , z2 , z3 , z4 ) ∈ Zℓ × Zℓ × Zℓ × Zℓ : z1 z2 = 1, z3 z4 = 1}.
+
+The isomorphism (2.14) takes (ρa,b , ρc,d ) to the quadruple (ℓi , ℓ−i , ℓj , ℓ−j ) ∈
+S(Qℓ ) where i = c − b = a − d and j = d − b = a − c, and a complete set of coset
+representatives for S(Qℓ )/Vℓ is given by the set {(ℓi , ℓ−i , ℓj , ℓ−j ) : i, j ∈ Z}. It
+now follows from (2.15) that
+                        X
+   Oℓ (α, E1 , E2 ) =          1Zℓ (ℓi φ1 ) · 1Zℓ (ℓ−i φ2 ) · 1Zℓ (ℓj φ3 ) · 1Zℓ (ℓ−j φ4 )
+                         −∞<i,j<∞
+
+where (φ1 , φ2 , φ3 , φ4 ) ∈ Zℓ × Zℓ × Zℓ × Zℓ ∼
+                                               = OF,ℓ satisfies
+
+                              (φ1 φ2 , φ1 φ2 , φ3 φ4 , φ3 φ4 ) = αβℓ−1
+
+under (2.17). If we let w1 , w2 be the two places of F above ℓ then Oℓ (α, E1 , E2 ) =
+ρℓ (αDℓ ) as both sides are
+
+                            (1 + ordw1 (αDℓ ))(1 + ordw2 (αDℓ ))
+
+if ordw1 (αDℓ ) ≥ 0 and ordw2 (αDℓ ) ≥ 0, and otherwise both sides are zero.
+Lemma 2.20. For any α ∈ Fp×
+
+                                Op (α, E1 , E2 ) = ρp (αp−1 Dp ).
+
+Proof. As p is unramified in at least one of K1 or K2 , it is easy to see that
+
+                                     Q×
+                                      p \T (Qp )/Up = {1}.
+
+
+
+
+                                                 20
+Thus the orbital integral Op (α, E1 , E2 ) is 1 if there is a j ∈ Lp (E1 , E2 ) satisfying
+degCM (j) = α and is 0 otherwise. Using the model of Lemma 2.11 we see that
+Op (α, E1 , E2 ) = 1 if and only if there is a j ∈ OK,p satisfying
+
+                                NmKp /Fp (j) = αβp−1 .
+
+As each prime of F above p is inert in K, such a j exists if and only if ordw (αβp−1 )
+is even and nonnegative for each place w of F above p. Using
+
+                            ordw (αβp−1 ) = ordw (αp−1 Dp )
+
+we find that both sides of the desired equality are 1 if ordw (αp−1 Dp ) is even
+and nonnegative for both places w of F above p, and otherwise both sides of
+the equality are 0.
+    Recall from the introduction that for any fractional OF -ideal b, ρ(b) is de-
+fined to be the number of ideals B ⊂ OK for which NmK/F (B) = b.
+Theorem 2.21. For any α ∈ F × we have
+                    Y
+                       Oℓ (α, E1 , E2 ) = ρ(αDp−1 ).
+                            ℓ
+
+Proof. This is clear from Lemmas 2.19 and 2.20, and the product formula (1.2).
+
+
+2.6     Deformation theory
+Let p be a prime that is nonsplit in both K1 and K2 . This implies that all CM
+pairs over Falg                                   alg
+             p are supersingular. Let W = W (Fp ) be the ring of Witt vectors
+of Falg
+    p , and let Zp2 ⊂ W be the ring of Witt vectors of Fp2 . Denote by CLN be
+the category of complete local Noetherian W -algebras with residue field Falgp .
+Let g be the unique (up to isomorphism) connected p-divisible group of height
+2 and dimension 1 over Falgp , and set ∆ = End(g). Thus g is isomorphic to
+the p-divisible group of any supersingular elliptic curve over Falg
+                                                                p , and ∆ is the
+maximal order in a quaternion division algebra over Qp . Let x 7→ xι denote the
+main involution on ∆, let m∆ ⊂ ∆ be the maximal ideal, and let ord∆ be the
+valuation on ∆ defined by
+
+                         ord∆ (j) = k ⇐⇒ j ∈ mk∆ r mk+1
+                                                    ∆ .
+
+    For any Zp -subalgebra O ⊂ ∆ denote by Def(g, O) the functor from CLN to
+the category of sets that assigns to an object R of CLN the set of isomorphism
+classes of deformations of g, with its O-action, to R. Suppose that O = OL is
+the maximal order in a quadratic field extension of Qp and let πL ∈ OL be a
+uniformizer. Let WL be the completion of the ring of integers of the maximal
+unramified extension of L, and choose a continuous ring homomorphism W −     →
+
+
+
+                                           21
+WL . By Lubin-Tate theory (see for example [17, Theorem 3.8]) the deformation
+functor Def(g, OL ) is represented by WL , so that
+
+                       Def(g, OL )(R) ∼
+                                      = HomCLN (WL , R).
+
+Let G be the universal deformation of g, with its OL -action, to WL , and let Gk
+                                k
+be the reduction of G to WL /πL   WL . It is a result of Gross (see [3, Proposition
+3.3] or [20, Theorem 1.4]) that the reduction map End(Gk ) −   → End(g) identifies
+
+                            End(Gk ) ∼       k−1
+                                     = OL + πL   ∆.                          (2.18)
+
+Given any j ∈ ∆ r OL , it follows from [14, Proposition 2.9] that the functor
+                                        k
+Def(g, OL [j]) is represented by WL /πL   WL where k is the largest integer such
+that j lifts (necessarily uniquely) to an endomorphism of Gk .
+    Given a CM pair (E1 , E2 ) over Falg p  let Def(E1 , E2 ) be the functor that
+assigns to every object R of CLN the set of isomorphism classes of deformations
+of the pair (E1 , E2 ) to R. Fix isomorphisms of p-divisible groups
+
+                              E1 [p∞ ] ∼
+                                       =g∼
+                                         = E2 [p∞ ].
+
+Let OLi ⊂ ∆ be the image of κi : OKi ,p − → ∆ and let Li ∼
+                                                         = Ki,p be the fraction
+field of OLi . It follows from the Serre-Tate theorem and the comments of the
+preceding paragraph that the functor
+
+                   Def(E1 , E2 ) ∼
+                                 = Def(g, OL1 ) × Def(g, OL2 ),
+                      b W WL 2 .
+is represented by WL1 ⊗
+Proposition 2.22. Let p be a prime of F above p. There are 2·|Γ| isomorphism
+classes of CM pairs over Falg
+                          p having reflex prime p.
+
+Proof. Let (E1 , E2 ) be a CM pair over Falg
+                                          p . Suppose first that p is unramified
+                                                              bW W ∼
+in both K1 and K2 , so that Def(E1 , E2 ) is represented by W ⊗       = W . If R
+is any object of CLN then
+
+                       Def(E1 , E2 )(R) ∼
+                                        = HomCLN (W, R)
+
+consists of a single point. From this it follows easily that the pair (E1 , E2 )
+admits a unique lift to characteristic 0, and that the reduction map
+
+                                         → [X (Falg
+                               [X (Cp )] −      p )]
+
+is a bijection. As explained in Remark 2.15 there are 4 · |Γ| isomorphism classes
+of CM pairs over Cp , and hence also 4 · |Γ| isomorphism classes of CM pairs
+                                                                                 ′
+over Falg
+       p . If (E1 , E2 ) has reflex prime p then we may consider the pair (E1 , E2 )
+                                                      ′         ′          ′
+obtained by replacing E2 = (E2 , κ2 ) by the pair E2 = (E2 , κ2 ), where κ2 (x) =
+κ2 (x). It is easy to check that the CM pair (E1 , E′2 ) has reflex prime p′ 6= p,
+and hence half of the 4 · |Γ| isomorphism classes of supersingular CM pairs have
+reflex prime p, and half have reflex prime p′ .
+
+                                        22
+     Now suppose that p is ramified in one of K1 or K2 , and for simplicity suppose
+it is K1 . Then Def(E1 , E2 ) represented by WL1 ⊗b W WL 2 ∼= WL1 , and so for any
+object R of CLN
+                     Def(E1 , E2 )(R) ∼
+                                      = HomCLN (WL1 , R).
+Assuming that R is large enough to contain a subring isomorphic to WL1 , the
+set on the right consists of two points (which are interchanged by pre-composing
+with the nontrivial element of Aut(WL1 /W )). It follows from this that (E1 , E2 )
+admits precisely two nonisomorphic deformations to characteristic 0, and that
+the reduction map
+                                          → [X (Falg
+                                [X (Cp )] −      p )]
+
+is two-to-one. As in the preceding paragraph, there are 4 · |Γ| isomorphism
+classes of CM pairs over Cp , and therefore there are half as many over Falg
+                                                                           p . As
+p is ramified in F (pOF = p2 ), we find that there are 2 · |Γ| isomorphism classes
+of CM pairs over Falg
+                    p , all having reflex prime p.
+
+   Fix a CM pair (E1 , E2 ) over Falgp and let p be the reflex prime of (E1 , E2 ).
+Given any nonzero j ∈ L(E1 , E2 ) let Def(E1 , E2 , j) be the functor that assigns
+to every object R of CLN the set of isomorphism classes of deformations of
+(E1 , E2 , j) to R. As above choose an isomorphism of p-divisible groups Ei [p∞ ] ∼
+                                                                                  =
+g. Such choices determine an isomorphism
+                                 Lp (E1 , E2 ) ∼
+                                               =∆
+of Zp -modules, and allow us to view deg as a Zp -quadratic form on ∆. The
+quadratic form deg on ∆ is a Z×p -multiple of the reduced norm.
+
+Lemma 2.23. If p is inert in both K1 and K2 then the deformation functor
+Def(E1 , E2 , j) is represented by a local Artinian W -algebra of length
+                             ordp (degCM (j)) + 1
+                                                  .                      (2.19)
+                                      2
+Proof. The isomorphisms Ei [p∞ ] ∼
+                                 = g may be chosen so that κ1 : OK1 ,p −
+                                                                       → ∆ and
+            → ∆ have the same image OL ∼
+κ2 : OK2 ,p −                            = Zp2 , and we may fix a uniformizing
+parameter Π ∈ ∆ with the property uΠ = Πuι for every u ∈ OL . There is then
+a decomposition of left OL -modules
+                                 ∆ = ∆+ ⊕ ∆−
+where ∆+ = OL and ∆− = OL Π, and this decomposition is orthogonal with
+respect to the quadratic form deg on ∆. Now define f± : OK,p −
+                                                             → OL by
+                          f+ (x1 ⊗ x2 ) = κ2 (x2 )κ1 (x1 )
+                          f− (x1 ⊗ x2 ) = κ2 (x2 )κ1 (x1 )
+and denote by Ψ the isomorphism
+                        Ψ = f+ × f− : OK,p −
+                                           → OL × OL .
+
+                                        23
+Let p− = p be the reflex prime of the pair (E1 , E2 ), and let p+ be the other
+prime of F above p. The map f± factors through the completion of OK,p at the
+prime p± . The action (2.1) of OK on ∆ is by (for j = j+ + j− )
+
+                           x • j = f+ (x)j+ + f− (x)j−
+
+and the OF,p -quadratic form degCM on ∆ takes the explicit form
+
+                       Ψ(degCM (j)) = (deg(j+ ), deg(j− )).
+
+It follows that
+
+                       ordp+ (degCM (j)) = ordp (deg(j+ ))
+                       ordp− (degCM (j)) = ordp (deg(j− )).
+
+In particular for any positive k ∈ Z we have
+
+                  j ∈ OL + pk−1 ∆ ⇐⇒ j− ∈ pk−1 OL Π
+                                  ⇐⇒ ordp (deg(j− )) ≥ 2k − 1
+                                        ordp (degCM (j)) + 1
+                                  ⇐⇒                         ≥ k.
+                                                 2
+   The deformation functor Def(g, OL ) is represented by W , and hence
+
+                     Def(E1 , E2 ) ∼
+                                   = Def(g, OL ) × Def(g, OL )
+
+is represented by W ⊗   bWW ∼  = W . If we let G be the universal deformation of
+g with its OL -action then the p-divisible group of the universal deformation
+of (E1 , E2 ) is identified with (G, G), and the deformation functor of the triple
+(E1 , E2 , j) is represented by W/pk W where k is the largest integer for which j
+lifts to an endomorphism of the reduction G⊗W W/pk W . Combining (2.18) with
+the calculation of preceding paragraph, this k is given by the formula (2.19).
+Lemma 2.24. If p is ramified in one of K1 or K2 then the deformation functor
+Def(E1 , E2 , j) is represented by a local Artinian W -algebra of length
+
+                         ordp (degCM (j)) + ordp (D) + 1
+                                                         .
+                                        2
+Proof. The prime p is ramified in one of K1 or K2 and is inert in the other.
+For simplicity let us assume that p is ramified in K2 and inert in K1 . Let
+OLi be the image of κi : OKi ,p −   → ∆. If we choose a uniformizing parameter
+̟ ∈ OK2 ,p then π = 1 ⊗ ̟ is a uniformizing parameter of OK,p and Π = κ2 (̟)
+is a uniformizing parameter of both OL2 and ∆. The action (2.1) of π ∈ OK,p
+on Lp (E1 , E2 ) ∼
+                 = ∆ is simply left multiplication by Π. Let β ∈ OF,p be as in
+Lemma 2.11, and choose an OK,p -linear isomorphism
+                                                       
+                         OK,p , β · NmK/F ∼= ∆, degCM .
+
+
+                                        24
+As this isomorphism carries π k OK,p isomorphically to Πk ∆, if we view j as both
+an element of ∆ and an element of OK,p we have
+
+                 ord∆ (j) = ordp (j)
+                             ordp (NmK/F (j))
+                           =
+                                      2
+                             ordp (β · NmK/F (j)) + ordp (D) − 1
+                           =
+                                              2
+                             ordp (degCM (j)) + ordp (D) − 1
+                           =                                 .
+                                            2
+    The functor Def(g, OLi ) is represented by WLi . In particular Def(g, OL1 ) is
+represented by W , and so g, with its OL1 -action, admits a unique deformation
+to WL2 corresponding to the unique element of HomCLN (W, WL2 ). Call this de-
+                                                                                   (i)
+formation G(1) , let G(2) be the universal deformation of g to WL2 , and let Gm
+be the reduction of G(i) to WL2 /(π m ). The deformation functor Def(E1 , E2 ) is
+then represented by W ⊗  b W WL 2 ∼ = WL2 , the p-divisible group of the universal
+deformation of the pair (E1 , E2 ) is (G(1) , G(2) ), and the functor Def(E1 , E2 , j)
+is represented by WL2 /(π k ) where k is the largest integer such that the homo-
+                                                     (1)     (2)
+morphism j : g −→ g lifts to a homomorphism Gk −         → Gk .
+                   m                  ×
+    Factor j = Π · u with u ∈ ∆ and m = ord∆ (j). Suppose u lifts to a
+                   (1)      (2)
+homomorphism Gk −      → Gk . This lift is necessarily an isomorphism, and as
+Π ∈ OL2 lifts to an endomorphism of G(2) we find that u−1 ◦ Π ◦ u also lifts
+                                (1)
+to an an endomorphism of Gk . But OL1 and u−1 ◦ Π ◦ u generate all of ∆
+as a Zp -algebra (as do any subalgebra isomorphic to Zp2 and uniformizer of
+                                                                 (1)
+∆). Thus every element of ∆ lifts to an endomorphism of Gk . It follows from
+(2.18) that the functor Def(g, ∆) is represented by Falg    p , and we deduce that
+                                               (1)       (2)               (1)     (2)
+k = 1. Thus u lifts to an endomorphism G1 −       → G1 but not to G2 −   → G2 .
+It now follows immediately from [20, Proposition 5.2] that j = Πm · u lifts to an
+                    (1)       (2)               (1)    (2)
+endomorphism Gm+1 −      → Gm+1 but not to Gm+2 −   → Gm+2 , and so the functor
+                                           m+1
+Def(E1 , E2 , j) is represented by WL2 /(π     ) where
+
+                                       ordp (degCM (j)) + ordp (D) + 1
+            m + 1 = ord∆ (j) + 1 =                                     .
+                                                      2
+
+
+   Let C be any algebraic stack over Spec(Z) and suppose x ∈ C(Falg p ) is a
+geometric point. An étale neighborhood of x is a commutative diagram in the
+category of algebraic stacks
+
+                                                  :U                             (2.20)
+                                               ✉✉✉
+                                          x̃ ✉✉
+                                          ✉✉
+                                       ✉✉            
+                                Spec(Falg
+                                      p ) x
+                                                   /C
+
+
+                                         25
+in which U is a scheme and the vertical arrow is an étale morphism. The strictly
+Henselian local ring of C at x is the direct limit
+                                  sh
+                                 OC,x = lim OU,x̃
+                                        −→
+                                         (U,x̃)
+
+over all étale neighborhoods of x, where OU,x̃ is the usual local ring of the scheme
+                                                     sh
+U at (the image of) x̃. As the name suggests, OC,x      is a strictly Henselian local
+                             alg
+ring, and has residue field Fp . If T ⊂ W is a subring that is étale as a Z-algebra
+then U = C ×Spec(Z) Spec(T ) is naturally an étale neighborhood of x, and so
+  sh
+OC,x  is a T -algebra. As the union of all such T is dense in W , the completed
+strictly Henselian local ring Obsh is naturally a W -algebra.
+                                 C,x
+
+Proposition 2.25. Suppose α ∈ F × satisfies Sppt(α) = {p}. For any x ∈
+Xα (Falg
+     p ) the strictly Henselian local ring of Xα at x is Artinian of length
+
+                                   ordp (αD) + 1
+                              νp (α) =
+                                          2
+where p is the reflex prime of the pair (E1 , E2 ) underlying the triple x =
+(E1 , E2 , j).
+Proof. Suppose R is any local Artinian W -algebra with residue field Falg
+                                                                      p , and
+z ∈ Def(E1 , E2 , j)(R). Then z determines a point z ∈ Xα (R) whose image
+under the reduction map Xα (R) −
+                               → Xα (Fp ) is x, and so we have a commutative
+diagram
+                             Spec(R)
+                                 O ■■
+                                       ■■ z
+                                         ■■
+                                           ■■
+                                             ■■
+                                                $
+                                   alg         / Xα .
+                            Spec(Fp )         x
+
+Given an étale neighborhood (2.20) of x there is a unique z̃ : Spec(R) −
+                                                                        → U
+making the diagram
+                                         z̃      /U
+                             Spec(R)
+                                 O ■■        ✉:
+                                      ■■ ✉✉✉
+                                        ■✉■✉
+                                       ✉✉ ■■■■
+                                     ✉✉       $ 
+                            Spec(Falg
+                                   p  )  x
+                                               / Xα
+
+commute (the morphism U −     → Xα is formally étale). The morphism of schemes
+z̃ induces a ring homomorphism z̃ : OU,x̃ − → R, and by varying the étale neigh-
+                                  sh
+borhood we obtain a map z̃ : OX     α ,x −
+                                         → R that induces the identity on residue
+fields. In particular z̃ extends uniquely to z̃ ∈ HomCLN (O  bsh , R). It is now
+                                                              Xα ,x
+easy to check that the construction z 7→ z̃ establishes a bijection
+                    Def(E1 , E2 , j)(R) −         bX
+                                        → HomCLN (O sh
+                                                           , R)
+                                                      α ,x
+
+for every Artinian R in CLN , and that the functor Def(E1 , E2 , j) is represented
+                                               bsh . The claim is now imme-
+by the completed strictly Henselian local ring O Xα ,x
+diate from Lemmas 2.23 and 2.24.
+
+                                         26
+2.7    Final formula
+Recall our notation: χ is the quadratic Hecke character associated to the ex-
+tension K/F ; if α ∈ F × is totally positive then Diff(α) is the set of all finite
+primes p of F such that χp (αD) = −1; for a fractional OF -ideal b we denote by
+ρ(b) the number of ideals B ⊂ OE satisfying NmK/F (B) = b.
+Theorem 2.26. Suppose α ∈ F × . If |Diff(α)| > 1 then Xα = ∅. If Diff(α) =
+{p} and pZ = p ∩ Z then Xα is supported in characteristic p, the strictly
+Henselian local ring of every geometric point x ∈ Xα (Falg
+                                                       p ) is Artinian of length
+
+                                          1
+                               νp (α) =     · ordp (αpD),
+                                          2
+and the CM pair (E1 , E2 ) underlying the triple x = (E1 , E2 , j) has reflex prime
+p.
+Proof. Suppose Xα 6= ∅, and recall from Corollary 2.7 that Xα is supported in
+a single nonzero characteristic p. Fix a triple (E1 , E2 , j) ∈ Xα (Falg
+                                                                     p ) and let p
+be the reflex prime of (E1 , E2 ). As p is nonsplit in both K1 and K2 it follows
+that p is inert in K, and so for every finite place l of F
+                                     (
+                                       −1 if l = p
+                            χl (p) =
+                                       1    otherwise.
+
+On the other hand Theorem 2.12 implies that (K,    b βxx) represents α for any
+      b                 b        −1 b
+β ∈ F satisfying β OF = pD OF . This implies that χl (α) = χl (pD−1 ) for
+        ×
+
+every finite place l of F , and we deduce that Diff(α) = {p}. We have now
+shown that if Xα 6= ∅ and is supported in characteristic p then Diff(α) contains
+a single prime p. This prime p lies above p and is equal to the reflex prime of
+every triple (E1 , E2 , j) ∈ Xα (Falg
+                                  p ). The stated formula for the length of the
+strictly Henselian local ring of a geometric point is now just a restatement of
+Proposition 2.25.
+Theorem 2.27. Suppose α ∈ F × is totally positive. If Diff(α) = {p} then
+                               1
+                  deg(Xα ) =     · log(p) · ordp (αpD) · ρ(αDp−1 )
+                               2
+where pZ = p ∩ Z, and the left hand side is the Arakelov degree of (1.1).
+Proof. Let [X (Falg                              alg
+                 p )]p denote the subset of [X (Fp )] consisting of isomorphism
+classes of supersingular CM pairs with reflex prime p. Combining Theorem 2.26
+
+
+
+
+                                           27
+with Lemma 2.16 results in
+                                  X
+          deg(Xα ) = log(p)                   e−1          sh
+                                               x · length(OXα ,x )
+                              x∈[Xα (Falg
+                                      p )]
+                                                   X                     1
+                   = log(p) · νp (α)
+                                                                   |Aut(E1 , E2 , j)|
+                                          (E1 ,E2 ,j)∈[Xα (Falg
+                                                            p )]
+                                                   X                 X          1
+                   = log(p) · νp (α)                                                .
+                                                                              w1 w2
+                                          (E1 ,E2 )∈[X (Falg
+                                                         p )]p
+                                                               j∈L(E1 ,E2 )
+                                                               degCM (j)=α
+
+Now applying Proposition 2.18 and Theorem 2.21 to the final expression we find
+
+                                νp (α)             X             Y
+          deg(Xα ) = log(p) ·                                         Oℓ (α, E1 , E2 )
+                                2 · |Γ|
+                                          (E1 ,E2 )∈[X (Falg
+                                                         p )]p
+                                                               ℓ<∞
+
+                                νp (α)             X
+                   = log(p) ·                                    ρ(αDp−1 ),
+                                2 · |Γ|
+                                          (E1 ,E2 )∈[X (Falg
+                                                         p )]p
+
+
+and applying Proposition 2.22 to this equality results in
+
+                      deg(Xα ) = log(p) · νp (α) · ρ(αDp−1 )
+
+as desired.
+   If b is any fractional OF -ideal and p is a prime that is nonsplit in both K1
+and K2 we set                      X
+                          fp (b) =    ordp (bp) · ρ(bp−1 )
+                                      p
+
+where the sum is over the primes p of F above p. If p is a prime that splits in
+either K1 or K2 we set fp (b) = 0. It is clear from the definition that fp (b) = 0
+unless b ⊂ OF .
+Theorem 2.28. For any totally positive α ∈ F × the stack Xα has Arakelov
+degree
+                              1 X
+                   deg(Xα ) = ·       fp (αD) log(p).             (2.21)
+                               2 p
+
+Proof. Suppose q ∈ Diff(α). Then q is inert in K and ordq (αD) is odd. If p is
+any prime of F that satisfies ρ(αDp−1 ) 6= 0, then ordq (αDp−1 ) is even and so
+p = q. Thus
+              1 X                 1
+               ·  fp (αD) log(p) = · ordq (αD)ρ(αDq−1 ) log(q)
+              2 p                 2
+
+where qZ = q ∩ Z. In particular, if Diff(α) = {q} then the desired equality
+follows from Theorem 2.27.
+
+                                              28
+    Now suppose |Diff(α)| > 1. The claim is that both sides of (2.21) are equal
+to 0. The vanishing of the left hand side is precisely the final claim of Theorem
+2.26. To see that the right hand side vanishes, suppose r, q ∈ Diff(α) with
+r 6= q. The hypothesis r ∈ Diff(α) implies that ordr (αD) is odd. Therefore
+ordr (αDq−1 ) is also odd and so ρ(αDq−1 ) = 0. The calculation of the previous
+paragraph now shows that the right hand side of (2.21) is equal to 0.
+Corollary 2.29 (Gross-Zagier). For every m ∈ Q×
+                                 1      X          X
+                    deg(Tm ) =                         fp (αD) log(p).
+                                 2         −1      p
+                                       α∈D
+                                     TrF/Q (α)=m
+                                        α≫0
+
+Proof. This is immediate from Theorem 2.28 and the decomposition (2.2).
+
+
+3     Eisenstein Series
+            Q
+Let ψQ = p ψQp be the unique unramified additive character Q\A −     → C×
+                             2πix
+satisfying ψR (x) = e(x) = e      , and let ψF = ψQ ◦ TrF/Q . Denote by σ1
+and σ2 the two real embeddings√of F , let χ be the quadratic Hecke character
+of F associated to K, and let D ∈ F be a fixed square root of D, so that
+√
+  DOF = D.
+
+3.1    Incoherent quadratic spaces and Hecke’s Eisenstein
+       series
+Let W = K viewed as an F -quadratic space with the quadratic form Q(x) =
+√1 xx̄. Define a collection {Cv } of Fv -quadratic spaces, one for each place v of F ,
+  D
+by taking Cp = Wp for every finite prime p of F , and taking Cσi to beQof signature
+(2, 0) for the two infinite primes σ1 and σ2 of F . The product C = v Cv is then
+an incoherent quadratic space over AF in the sense of [8, Definition 2.1]. For
+each place v of F let S(Cv ) be the space of Schwartz functions on Cv , and let
+S(C) = ⊗v S(Cv ) be the space of Schwartz functions on C. By means of the Weil
+representation ω = ωC,ψF (see for example [7]), one has an SL2 (AF )-equivariant
+map
+                     λ : S(C) → I(0, χ), λ(φ)(g) = ω(g)φ(0).
+                   SL (A )
+                    2  F
+Here I(s, χ) = IndB(A F)
+                         (χ) is the induced representation of SL2 (AF ) consisting
+of smooth functions Φ(g, s) on SL2 (AF ) satisfying
+
+             Φ(n(b)m(a)g, s) = χ(a)|a|s+1
+                                      A Φ(g, s),               b ∈ AF , a ∈ A×
+                                                                             F,
+
+and                                                        
+            B = N M = {n(b)m(a) = ( 10 1b )        a 0
+                                                   0 a−1
+                                                               : b ∈ F, a ∈ F × }
+viewed as an algebraic group over F . We say Φ ∈ I(s, χ) is standard if Φ(g, s) is
+independent of s for g in the maximal compact subgroup SL2 (O   bF ) × SO2 (F∞ ).
+
+
+                                           29
+We say Φ is factorizable if Φ = ⊗Φv is the product of local sections. For a
+factorizable standard section Φ ∈ I(s, χ) the Eisenstein series
+                                        X
+                      E(g, s, Φ) =               Φ(γg, s)
+                                      γ∈B(F )\SL2 (F )
+
+
+is absolutely convergent when Re(s) is sufficiently large, and has meromorphic
+continuation with a functional equation in s 7→ −s. Moreover, it is holomorphic
+along the unitary axis Re(s) = 0.
+Remark 3.1. Following [8, Definition 5.1, (5.4)], we denote by Diff(C, α) the set
+of places v of F at which Cv does not represent α. Then Diff(C, α) = Diff(α) for
+every totally positive α ∈ F , where Diff(α) is the set defined in the introduction.
+Remark 3.2. The incoherent quadratic space C is closely related to the quadratic
+spaces studied in Section 2. Let p be a prime that is nonsplit in K1 and K2 , let
+(E1 , E2 ) be a supersingular CM pair over Falg p , and let p be the reflex prime of
+(E1 , E2 ) in the sense of Definition 2.8. By Theorem 2.12, for every place v of F
+                                               
+                     V (E1 , E2 ) ⊗F Fv , degCM ∼= Cv ⇐⇒ v 6= p
+
+(see also Lemma 3.8 below).
+   For φ ∈ S(C) let Φφ ∈ I(s, χ) be the standard section associated to λ(φ),
+characterized by Φφ (g, 0) = λ(φ), and abbreviate
+
+                              E(g, s, φ) = E(g, s, Φφ ).
+
+   We now choose a particular φ+   v ∈ S(Cv ) for every place v of F : for a finite
+prime p set φ+
+             p  = 1 OK,p , and for l ∈ {1, 2} set φ+
+                                                   σl = e
+                                                          −2πQσl (x)
+                                                                     , where Qσl is
+                                        C         +
+the quadratic form on Cσl . We define φ = ⊗v φv ∈ S(C) and let
+
+                               ΦC = ⊗ v Φ+
+                                         v ∈ I(s, χ)
+
+be the associated standard section, where Φ+
+                                           v is the standard section associated
+to φ+
+    v . The following is well-known.
+Lemma 3.3.
+
+  1. For all s and l ∈ {1, 2}, Φ+    σl (g, s) is the normalized eigenfunction of
+     SO2 (Fσl ) of weight 1, i.e. Φ+
+                                   σi (1, s) = 1 and
+                                                                             
+                   Φ+               +            iθ
+                    σi (gkθ , s) = Φσi (g, s) · e ,   kθ =    cos θ sin θ
+                                                             − sin θ cos θ       .
+
+  2. For all s and all finite primes p, Φ+
+                                         p (g, s) is the spherical section in
+     I(s, χp ), i.e. Φ+
+                      p (1, s) = 1 and
+
+                         Φ+            +
+                          p (gk, s) = Φp (g, s),      k ∈ SL2 (OFp ).
+
+
+
+                                          30
+Proof. Claim (1) follows from [16, Lemma 1.2]. For (2), let ψp′ (x) = ψp ( √1D x)
+so that ψp′ is unramified. Let Vp′ = Kp with Q′ (x) = xx̄ for x ∈ Kp . Then
+
+                                    ωVp ,ψp = ωVp′ ,ψp′ .
+
+Now (2) follows from [21, Proposition 2.1].
+    Let H be the complex upper half-plane. For τ = (τ1 , τ2 ) ∈ H2 write τl =
+ul + ivl , set
+                                       √
+                      gτl = n(ul ) · m( vl ) ∈ SL2 (R),
+and view gτ = (gτ1 , gτ2 ) as an element of
+
+                         SL2 (Fσ1 ) × SL2 (Fσ2 ) ⊂ SL2 (AF ).
+
+Let
+                                                                    1
+  E ∗ (τ, s, φC ) = Λ(s + 1, χ)E(τ, s, φC ) = Λ(s + 1, χ)(v1 v2 )− 2 E(gτ , s, ΦC ) (3.1)
+
+be the normalized Eisenstein series of weight 1, where
+                             s
+               Λ(s, χ) = D 2 ΓR (s + 1)2 L(s, χ) = Λ(s, χ1 )Λ(s, χ2 ).
+
+Here χi is the quadratic Dirichlet character associated to Ki ,
+                                           s
+                                               s
+                              ΓR (s) = π − 2 Γ     ,
+                                                2
+and
+                                            s
+                          Λ(s, χi ) = |di | 2 ΓR (s + 1)L(s, χi )
+is the completed Dirichlet L-function of χi . This Eisenstein series is, up to
+scalar normalization, Hecke’s famous Eisenstein series.
+Proposition 3.4. For τ = (τ1 , τ2 ) ∈ H2 ,
+
+                                 E ∗ (τ, s, φC ) = E ∗ (τ, s)
+
+where E ∗ (τ, s) = E ∗ (τ1 , τ2 , s) is the normalized Hecke Eisenstein series defined
+in the introduction.
+Proof. Let I(F ) be the group of fractional ideals of F , and for any nonzero
+vector (c, d) ∈ F 2 define I(c, d) = OF c + OF d ∈ I(F ). Given γ ∈ SL2 (F ) write
+                                             
+                                          ∗ ∗
+                                    γ=                                       (3.2)
+                                          c d
+
+and define f (γ) = I(c, d). Then [2, Section 1.3] implies that f : SL2 (F ) −
+                                                                            → I(F )
+induces a bijection
+
+                        B(F )\SL2 (F )/SL2 (OF ) → CL(F ).                         (3.3)
+
+                                                31
+For each ideal a ∈ I(F ) fix a ga ∈ SL2 (F ) satisfying f (ga ) = a. The bijectivity
+of (3.3) implies that the function
+
+                                   → {(c, d) ∈ a2 : I(c, d) = a}
+                      ga SL2 (OF ) −
+
+defined by γ 7→ (c, d) induces a bijection
+
+            B(F )\B(F )ga SL2 (OF ) → {(c, d) ∈ a2 : I(c, d) = a}/OF× .
+
+   Now we are ready to prove the proposition using the usual unfolding tech-
+nique. Recall from (3.1)
+                                         1
+                                           X
+                E(τ, s, φC ) = (v1 v2 )− 2       ΦC (γgτ , s).
+                                                 γ∈B(F )\SL2 (F )
+
+
+                                       γ denote the image of γ in SL2 (Fb ), and let
+For γ ∈ SL2 (F ) written as (3.2), let b
+γl = σl (γ) be the image of γ in SL2 (Fσl ) = SL2 (R). If we factor
+
+                                        b = n(b)m(a)k
+                                        γ
+
+with b ∈ Fb , a ∈ Fb× , and k ∈ SL2 (O  bF ) then f (γ) is the ideal of F associated to
+a−1 , and
+                    b C (b
+                    Φ    γ , s) = χ(a)|a|s+1 = χ(f (γ)) N(f (γ))s+1
+by Lemma 3.3. Next, given τl = ul + ivl ∈ H there is a τl′ = u′l + ivl′ ∈ H such
+that                                                      
+                  γl gτl = gτl′ kθl , kθl = −cos θl sin θl
+                                              sin θl cos θl .
+
+Writing cl = σl (c) and dl = σl (d) we have
+
+                                       vl                      |cl τl + dl |
+                       vl′ =                          eiθl =                 ,
+                                |cl τl + dl |2                  cl τl + dl
+so Lemma 3.3 implies
+                                                                     s+1
+
+                                     ′ s+1                        vl 2
+                Φ+
+                 σl (γl gτl , s) = (vl )
+                                         2 eiθl =                                   .
+                                                        (cl τl + dl )|cl τl + dl |s
+It now follows that
+                   X                      X                            1
+   E(τ, s, φC ) =                                          (v1 v2 )− 2 ΦC (γgτ , s)
+                  [a]∈CL(F ) γ∈B(F )\B(F )ga SL2 (OF )
+                     X                                      X                               s
+                                                                                     (v1 v2 ) 2
+              =                χ(a) N(a)s+1
+                                                                                 (cτ + d)|cτ + d|s
+                  [a]∈CL(F )                     γ∈B(F )\B(F )ga SL2 (OF )
+                     X                                X              (v1 v2 ) 2
+                                                                                 s
+
+              =                χ(a) N(a)s+1                                        .
+                                                                 (cτ + d)|cτ + d|s
+                  [a]∈CL(F )                     (c,d)∈a2 /OF  ×
+
+                                                   I(c,d)=a
+
+
+
+                                                 32
+On the other hand, for any 0 6= (c, d) ∈ a2 , one has 0 6= I(c, d) ⊂ a and so
+       X                              X               (v1 v2 ) 2
+                                                                   s
+
+                χ(a) N(a)s+1
+                                                  (cτ + d)|cτ + d|s
+   [a]∈CL(F )                  06=(c,d)∈a2 /OF  ×
+
+
+          X         X                           X             (v1 v2 ) 2
+                                                                        s
+
+   =                     χ(a) N(a)s+1
+                                                          (cτ + d)|cτ + d|s
+       [a]∈CL(F ) b⊂a                   (c,d)∈b2 /OF    ×
+                  b6=0
+                                          I(c,d)=b
+          X                             X              (v1 v2 ) 2
+                                                                   s
+                                                                        X
+   =                χ(b) N(b)s+1                                      s
+                                                                          χ(c) N(c)−s−1 .
+                                                   (cτ + d)|cτ   + d|
+       [b]∈CL(F )                   (c,d)∈b2 /OF ×                          c⊂OF
+                                      I(c,d)=b
+
+Therefore
+       X                              X               (v1 v2 ) 2
+                                                                   s
+
+                χ(a) N(a)s+1                                        = L(s, χ)E(τ, s, φC )
+                                                  (cτ + d)|cτ + d|s
+   [a]∈CL(F )                  06=(c,d)∈a2 /OF  ×
+
+
+
+and the proposition is clear.
+   We need some more notation. One has the Fourier expansion:
+                                       X
+                     E ∗ (τ, s, φC ) =   Eα∗ (τ, s, φC ),
+                                                   α∈F
+
+where for α 6= 0
+
+                                    Y                        2
+                                                             Y
+                Eα∗ (τ, s, φC ) =          ∗
+                                          Wα,p (1, s, φ+
+                                                       p)
+                                                                    ∗
+                                                                   Wα,σl
+                                                                         (τl , s, φ+
+                                                                                   σl ),
+                                    p<∞                      l=1
+
+and
+                                                    Y                       2
+                                                                            Y
+                                            s
+  E0∗ (τ, s, φC ) = Λ(s + 1, χ)(v1 v2 ) 2 +                ∗
+                                                          W0,p (1, s, φ+
+                                                                       p)
+                                                                                   ∗
+                                                                                  W0,σl
+                                                                                        (τl , s, φ+
+                                                                                                  σl ).
+                                                   p<∞                      l=1
+
+Here (for all α ∈ F )
+
+        ∗                                         − s+1
+       Wα,p (1, s, φ+
+                    p ) = L(s + 1, χp )|D|p       Wα,p (1, s, φ+
+                                                     2
+                                                               p)
+                                              s+1
+                                                  Z
+                                            −
+                          = L(s + 1, χp )|D|p 2      Φ+ p (wn(b), s)ψp (−αp b) db,
+                                                           Fp
+
+                                                                                                  0 −1
+                                                                                                          
+where db is the Haar measure on Fp self-dual with respect to ψp , w =                             1 0      ,
+and
+                 ∗                     − 12
+               Wα,σl
+                     (τl , s, φ+                                    +
+                               σl ) = vl ΓR (s + 2)Wα,σl (gτl , s, φσl )
+
+with                                       Z
+                 Wα,σl (gτl , s, φ+
+                                  σl ) =        Φ+
+                                                 σl (wn(b)gτl , s)ψσl (−αl b) db.
+                                            R
+
+
+
+                                                   33
+3.2    Explicit Calculations
+We now record the results of [21, Proposition 2.1] and [21, Proposition 2.2] for
+the convenience of the reader.
+Proposition 3.5. Let p be a finite prime of F .
+  1. For all α ∈ F
+                        ∗                           −s
+                       Wα,p (1, s, φ+
+                                    p ) = |D|p 1D−1
+                                              2
+                                                 p
+                                                    (α)ρp (αD, s).
+
+      Here Dp = D ⊗OF OF,p , and
+                                          ordp (a)
+                                              X
+                           ρp (a, s) =               (χp (p) N(p)−s )r .
+                                              r=0
+
+      In particular, ρp (a) = ρp (a, 0) and
+                             ∗                           −s
+                            W0,p (1, s, φ+
+                                         p ) = |D|p L(s, χp ).
+                                                   2
+
+
+
+
+  2. For all α ∈ D−1
+                  p
+                                 ∗
+                                Wα,p (1, 0, φ+
+                                             p ) = ρp (αD).
+      It is zero if and only if χp (αD) = −1, i.e. if and only if K/F is inert at
+      p and ordp (αD) is odd. When this is the case
+                        ∗,′                1
+                       Wα,p (1, 0, φ+
+                                    p ) = − ordp (αpD) log N(p).
+                                           2
+
+Proof. (sketch) Let ψp′ (x) = ψp ( √1D x). Then ψp′ is an unramified additive char-
+acter of Fp , so
+                                  Z
+         Wα,p (g, s, φ+
+                      p , ψFp ) =    Φ+p (wn(b)g, s)ψFp (−αb) dψFp b
+                                 Fp
+                                          Z                        √
+                                      1
+                                                              ′
+                             = |D|p2           Φ+
+                                                p (wn(b)g, s)ψp (−α Db) dψp
+                                                                          ′ b
+                                          Fp
+                                      1
+                                                        ′
+                             = |D|p Wα√D,p (g, s, φ+
+                                      2
+                                                   p , ψp ).
+
+Here we include the additive character in the notation to indicate the depen-
+dence of the Whittaker function on the additive character, and dψ b is the Haar
+measure with respect to ψ. Now the proposition follows from [21, Proposition
+2.1].
+Proposition 3.6. Suppose τ = (τ1 , τ2 ) ∈ H2 and write τl = ul + ivl .
+  1. One has
+                                       
+                                       
+                                       −2ie(σl (α)τl )           if σl (α) > 0,
+                    ∗            +
+                   Wα,σl (τ, 0, φσl ) = −i                        if α = 0,
+                                       
+                                       
+                                        0                         if σl (α) < 0.
+
+
+                                              34
+  2. When σl (α) < 0, one has
+                      ∗,′
+                     Wα,σ l
+                            (τ, 0, φ+
+                                    σl ) = −ie(σl (α)τl )β1 (4π|σl (α)|vl ),
+
+      where                                  Z ∞
+                                                          du
+                                  β1 (x) =         e−ux      ,     x>0
+                                             1             u
+      is a partial Gamma function.
+  3. One has
+                                   ∗                        −s
+                                  W0,σl
+                                        (τl , s, φ+
+                                                  σl ) = vl ΓR (s).
+                                                            2
+
+
+
+Proof. See [11, Proposition 15.1].
+    Simple calculation using the above propositions gives the following theorem
+(see also [4, Page 215]).
+Theorem 3.7. One has E ∗ (τ, 0, φC ) = 0, and
+                                      X
+                  E ∗,′ (τ, 0, φC ) =       aα (v1 , v2 )q α
+                                              α∈D−1
+
+where vl is the imaginary part of τl , q α = e(σ1 (α)τ1 + σ2 (α)τ2 ), and aα (v1 , v2 )
+is as follows.
+  1. Assume α is totally positive, and recall that Diff(α) has odd cardinality. If
+     |Diff(α)| > 1, then aα (v1 , v2 ) = 0. If Diff(α) = {p}, then aα = aα (v1 , v2 )
+     is independent of v1 , v2 and is equal to
+
+                           aα = 2ordp (αpD)ρ(αDp−1 ) log N(p).
+
+  2. When σk (α) > 0 > σl (α) with {k, l} = {1, 2}, one has
+
+                           aα (v1 , v2 ) = 2ρ(αD)β1 (4π|σl (α)|vl ).
+
+  3. The constant term is
+                                                                   
+                                              Λ′ (0, χ) 1
+                   a0 (v1 , v2 ) = 2Λ(0, χ) −          + log(v1 v2 ) .
+                                              Λ(0, χ)   2
+
+  4. When α is totally negative, aα (v1 , v2 ) = 0.
+Proof. (sketch) Recall that for α ∈ F ×
+
+                                  Y                        2
+                                                           Y
+              Eα∗ (τ, s, φC ) =          ∗
+                                        Wα,p (1, s, φ+
+                                                     p)
+                                                                  ∗
+                                                                 Wα,σl
+                                                                       (τl , s, φ+
+                                                                                 σl ),
+                                  p<∞                      l=1
+
+which is zero unless α ∈ D−1 by Proposition 3.5. Assume α ∈ D−1 is totally
+                                   ∗
+positive. Proposition 3.5 implies Wα,p (1, 0, φ+
+                                               p ) = 0 if p ∈ Diff(α), and so
+
+
+
+                                                 35
+Eα∗,′ (τ, 0, φC ) = 0 when |Diff(α)| > 1. Still assuming that α is totally positive,
+when Diff(α) = {p} one has, by Propositions 3.5 and 3.6,
+
+                                            Y                        2
+                                                                     Y
+                           ∗,′
+      Eα∗,′ (τ, 0, φC ) = Wα,p (1, 0, φ+
+                                       p)
+                                                    ∗
+                                                   Wα,q (1, 0, φ+
+                                                                q)
+                                                                            ∗
+                                                                           Wα,σl
+                                                                                 (τl , 0, φ+
+                                                                                           σl )
+                                            q6=p                     l=1
+                                                              −1
+                     = 2ordp (αpD) log N(p) · ρ(αDp                ) · qα
+
+as claimed. Here we have used the fact ρp (αDp−1 ) = 1 when Diff(α) = {p},
+and                                 Y
+                       ρ(αDp−1 ) =      ρq (αDp−1 ).
+                                              q<∞
+
+The other cases are similar and left to the reader.
+Proof of Theorems B and C. Fix a totally positive α ∈ F × . Assuming that
+α ∈ D−1 and Diff(α) = {p}, Theorem B is just a restatement of the first claim
+of Theorem 3.7. Note we have used the fact that Diff(α) = {p} implies that
+p is inert in K. This can only happen if the prime p of Q below p is nonsplit
+in both K1 and K2 , which implies N(p) = p by Remark 2.9. If Diff(α) = {p}
+but α 6∈ D−1 then ρ(αDp−1 ) = 0, and so aα (v1 , v2 ) = 0 by the first claim of
+Theorem 3.7. If |Diff(α)| > 1 then, again by the first claim of Theorem 3.7,
+aα (v1 , v2 ) = 0. This completes the proof of Theorem B. Theorem C follows
+immediately from Theorems A and B.
+
+3.3    A conceptual proof of Theorem C
+In this subsection we give a more conceptual proof of Theorem C which is based
+on the Siegel-Weil formula (as opposed to the explicit calculation of both sides
+of the stated equality).
+    For a finite prime p of F inert in K, let Wp± be the binary quadratic space
+Kp over Fp with quadratic form
+
+                                 1                           πp
+                       Q+
+                        p (x) = √ xx̄,              Q−
+                                                     p (x) = √ xx̄,
+                                 D                            D
+
+where πp is a uniformizer of Fp . Notice that Cp ∼    = Wp+ . Let (W (p) , Q(p) )
+be the global (totally positive definite) F -quadratic space obtained from C by
+changing Cp = Wp+ to Wp− and leaving the other local quadratic spaces Cv = Wv+
+unchanged.
+Lemma 3.8.
+  1. Let (E1 , E2 ) ∈ [X (Falg
+                           p )] be a supersingular CM pair, and let p be the reflex
+     prime of (E1 , E2 ). Then there is an isomorphism of AF -quadratic spaces
+
+                   (V (E1 , E2 ) ⊗F AF , degCM ) ∼
+                                                 = (W (p) ⊗F AF , Q(p) )
+
+
+
+                                              36
+                  b 1 , E2 ) onto O
+       that maps L(E                bK . In particular, there is an isomorphism of
+       F -quadratic spaces
+                                                              
+                           V (E1 , E2 ), degCM ∼= (W (p) , Q(p) .
+
+  2. If (E1 , E2 , j) ∈ [Xα (Falg
+                              p )] then Diff(α) = {p}, where p is the reflex prime
+     of (E1 , E2 ). In particular, if |Diff(α)| > 1, then Xα is empty.
+Proof. Part (1) follows from Theorem 2.12, together with the Hasse-Minkowski
+Theorem. Next, (E1 , E2 , j) ∈ [Xα (Falg
+                                     p )] implies that there is a j ∈ L(E1 , E2 )
+with degCM (j) = α. By (1) there is z ∈ Kb such that Q(p) (z) = α. This implies
+that Diff(α) = {p}.
+Proposition 3.9. Let p be the reflex prime of a supersingular CM pair (E1 , E2 ) ∈
+X (Falg
+    p ), and let
+
+
+                    φ(p) = 1ObK ⊗ φ+     +
+                                   σ1 ⊗ φσ2 ∈ S(W
+                                                  (p)
+                                                      ⊗F AF ).
+
+Then for every totally positive α ∈ F one has
+                                         8           X               X
+              Eα∗ (τ, 0, φ(p) )q −α =                                                1.
+                                        w1 w2
+                                                  (a1 ,a2 )∈Γ j∈L(E1 ⊗a1 ,E2 ⊗a2 )
+                                                                 degCM (j)=α
+
+Here
+                       E ∗ (τ, s, φ(p) ) = Λ(s + 1, χ)E(τ, s, φ(p) )
+is a (non-holomorphic) Hilbert modular form of weight 1 defined as in (3.1).
+   We remark that the left hand side in the formula depends only on p, and
+not on the pair (E1 , E2 ).
+Proof. As W (p) is a K-vector space the algebraic group S defined in Section 2.4
+acts on W (p) , and this action identifies S ∼
+                                             = ResF/Q SO(W (p) ). Let
+                                         X
+                    θ(g, h, φ(p) ) =              ωW (p) ,ψF (g)φ(p) (h−1 j)
+                                        j∈W (p)
+
+be the theta kernel; here g ∈ SL2 (AF ) and h ∈ S(A). Let
+                                     Z
+                               (p)
+                         θ(g, φ ) =      θ(g, h, φ(p) ) dh
+                                              [S]
+
+be the associated theta integral, where [S] = S(Q)\S(A), and dh is an S(A)-
+invariant measure on [S]. Then
+                                                       1
+                           θ(τ, φ(p) ) = (v1 v2 )− 2 θ(gτ , φ(p) )
+
+
+
+                                              37
+is a holomorphic Hilbert modular form of weight 1. Moreover, the Siegel-Weil
+formula ([19], [9]) asserts
+
+                            E(τ, 0, φ(p) ) = C1 θ(τ, φ(p) )
+for some constant C1 depending on the measure dh (in fact C1 = 2 · Vol([S])−1 ,
+but we won’t need this). Next, by Lemma 3.8, there is an isomorphism Vb (E1 , E2 ) ∼
+                                                                                   =
+c (p) that maps L(E
+W               b 1 , E2 ) onto O  bK . It follows that
+        Z     X                         Z       X
+                     φ(p) (h−1 j) dh =                   b 1 ,E2 ) (h
+                                                        1L(E          −1
+                                                                         j) dh
+         [S]                                  [S] j∈V (E ,E )
+                j∈W (p)                                  1   2
+               Q(p) (j)=α                         degCM (j)=α
+
+
+is the α-th Fourier coefficient of θ(τ, φ(p) ).
+    Recall from Section 2.4 that Γ acts on [X (Falgp )]. Using the map (2.9) we
+                           b        alg
+obtain an action of T (Q) on [X (Fp )], and this action factors through the map
+       b −
+η : T (Q) → S(Q)  b of (2.7). It is easy to see that 1 b
+                                                      L(E1 ,E2 ) is invariant under
+V = η(U ), so there is a constant C, independent of α, such that
+                                      X            X
+        Eα (τ, 0, φ(p) )q −α = C                            b 1 ,E2 ) (h
+                                                          1L(E           −1
+                                                                            j)
+                                           b
+                                  h∈S(Q)\S(Q)/η(U) j∈V (E1 ,E2 )
+                                                   degCM (j)=α
+                                        X                X
+                            =C                                       b 1 ,E2 ) (j)
+                                                                  1t•L(E
+                                             b
+                                  t∈T (Q)\T (Q)/U j∈V (E1 ,E2 )
+                                                  degCM (j)=α
+                                     X               X
+                            =C                                       1.
+                                  (a1 ,a2 )∈Γ j∈L(E1 ⊗a1 ,E2 ⊗a2 )
+                                                 degCM (j)=α
+
+The last identity follows from Proposition 2.14 and the discussion following
+Remark 2.15. Notice that the Eisenstein series has constant term E0 (τ, 0, φ(p) ) =
+2 (see for example [21, Theorem 1.2]). Taking α = 0 on both sides, one sees
+that
+                                     2       2
+                               C=       =
+                                    |Γ|    h1 h2
+where hi is the class number of Ki . Now the proposition follows from the class
+number formula
+                                                     4h1 h2
+                      Λ(1, χ) = Λ(1, χ1 )Λ(1, χ2 ) =        ,
+                                                     w1 w2
+in which χi is the quadratic Dirichlet character associated to Ki /Q. Alterna-
+tively, one can find C by tracking the Haar measures involved.
+Proposition 3.10. Assume p ∈ Diff(α).
+                            (p)
+              ∗
+  1. One has Wα,p (1, s, φp ) = 0 unless α ∈ D−1
+                                              p . In such a case, one has
+
+                                      ∗            (p)
+                                     Wα,p (1, 0, φp ) = −1.
+
+
+                                             38
+  2. One has
+                       ∗,′                                           (p)
+                      Wα,p (1, 0, φCp ) = νp (α)Wα,p
+                                                 ∗
+                                                     (1, 0, φp ) log N(p).
+      Here
+                                                      1
+                                      νp (α) =          ordp (αpD)
+                                                      2
+      as in Proposition 2.25.
+Proof. The first equality of (1) follows from [21, Proposition 2.2] (and the ar-
+gument in the proof of Proposition 3.5). The rest follows from Proposition 3.5.
+                                                                   / D−1
+Notice that both sides of the stated equality of (2) are zero if α ∈  p .
+
+Proof of Theorem C. Assume first that α ∈ F × is totally positive and Diff(α) =
+{p}. Let p be the rational prime below p. As p is inert in K, p is nonsplit
+in both K1 and K2 . Given a (necessarily supersingular) CM pair (E1 , E2 )
+over Falg
+       p , write p(E1 , E2 ) for its reflex prime. Recall from Theorem 2.26 that
+for any geometric point x ∈ Xα (Falg  p ) representing a triple (E1 , E2 , j) we have
+p(E1 , E2 ) = p and
+
+                               sh                           1
+                       length(OX α ,x
+                                      ) = νp (α) =            ordp (αpD).
+                                                            2
+Therefore
+                                                X                     1
+        deg(Xα ) = νp (α) log(p)
+                                                                |Aut(E1 , E2 , j)|
+                                     (E1 ,E2 ,j)∈[Xα (Falg
+                                                       p )]
+                                              X                  X                  1
+                  = νp (α) log(p)                                                              .
+                                                                               |Aut(E1 , E2 )|
+                                     (E1 ,E2 )∈[X (Falg
+                                                    p )]
+                                                         j∈L(E1 ,E2 )
+                                                         degCM (j)=α
+
+Lemma 2.16 then implies
+
+                             νp (α)                       X                X
+               deg(Xα ) =           log(p)                                             1.
+                             w1 w2
+                                                (E1 ,E2 )∈[X (Falg
+                                                               p )]
+                                                                    j∈L(E1 ,E2 )
+                                                   p(E1 ,E2 )=p     degCM j=α
+
+
+By Propositions 2.22 and Lemma 2.16, Γ acts on the set of (E1 , E2 ) ∈ [X (Falg
+                                                                            p )]
+with reflex prime p freely with two orbits, so Proposition 3.9 implies
+                                   1
+                     deg(Xα ) =      νp (α) log(p)Eα∗ (τ, 0, φ(p) )q −α .
+                                   4
+Next, Proposition 3.10 implies
+
+                                              Y                          2
+                                                                         Y
+                           ∗,′
+      Eα∗,′ (τ, 0, φC ) = Wα,p (1, 0, φCp )           ∗
+                                                     Wα,q (1, 0, φCq )          ∗
+                                                                               Wα,σl
+                                                                                     (τl , 0, φCσl )
+                                              q6=p                       l=1
+
+                      = νp (α) log N(p) · Eα∗ (τ, 0, φ(p) ).
+
+
+                                                39
+Notice that N(p) = p by Remark 2.9, so we have
+
+                   4 deg(Xα ) · q α = Eα∗,′ (τ, 0, φC ) = Eα∗,′ (τ, 0)
+
+by Proposition 3.4, as claimed in Theorem C.
+   Next, if |Diff(α)| > 1 then ords=0 Eα∗ (τ, s, φC ) > 1 by Proposition 3.5, while
+Xα is empty by Theorem 2.26. Thus both sides of the desired equality are
+zero.
+    One advantage of the conceptual proof is that Theorem C can be proved for
+Diff(α) = {p} by only doing local calculations at p. For example one does not
+need to compute (as in Section 2.3) the local structure of (V (E1 , E2 ), degCM )
+at primes other than p, nor any of the orbital integrals of Section 2.5, nor does
+one need to compute local Whittaker functions at primes other than p. The
+obvious disadvantage is that one does not obtain the explicit values for deg(Xα )
+and aα of Theorems A and B.
+
+
+References
+ [1] B. Conrad. Gross-Zagier revisited. In Heegner points and Rankin L-series,
+     volume 49 of Math. Sci. Res. Inst. Publ., pages 67–163. Cambridge Univ.
+     Press, Cambridge, 2004. With an appendix by W. R. Mann.
+ [2] P. Garrett.   Holomorphic Hilbert Modular Forms.                    Wadsworth &
+     Brooks/Cole, Pacific Grove, California, 1990.
+ [3] B. Gross. On canonical and quasicanonical liftings.                 Invent. Math.,
+     84(2):321–326, 1986.
+ [4] B. Gross and D. Zagier. On singular moduli. J. Reine Angew. Math.,
+     355:191–220, 1985.
+ [5] H. Hida. p-adic automorphic forms on Shimura varieties. Springer Mono-
+     graphs in Mathematics. Springer-Verlag, New York, 2004.
+ [6] M. Knus. Quadratic and Hermitian forms over rings, volume 294 of
+     Grundlehren der Mathematischen Wissenschaften [Fundamental Principles
+     of Mathematical Sciences]. Springer-Verlag, Berlin, 1991. With a foreword
+     by I. Bertuccioni.
+ [7] S. Kudla. Splitting metaplectic covers of dual reductive pairs, Israel J.
+     Math. 87 (1994), 361–401
+ [8] S. Kudla. Central derivatives of Eisenstein series and height pairings. Ann.
+     of Math. (2) 146 (1997), 545–646.
+ [9] S. Kudla. Integrals of Borcherds forms, Compositio Math. 137 (2003), 293–
+     349.
+
+
+                                           40
+[10] S. Kudla. Special cycles and derivatives of Eisenstein series, in Heegner
+     points and Rankin L-series, 243-270, Math. Sci. Res. Inst. Publ., 49, Cam-
+     bridge Univ. Press, Cambridge, 2004.
+[11] S. Kudla, M. Rapoport, and T.H. Yang. Derivatives of Eisenstein series
+     and Faltings heights, Compositio Math., 140(2004), 887-951.
+[12] S. Kudla, M. Rapoport, and T.H. Yang. Modular forms and special cycles
+     on Shimura curves, Annals of Mathematics Studies Series 161, Princeton
+     University Press, 2006.
+[13] J. Neukirch, A. Schmidt, and K. Wingberg. Cohomology of number fields,
+     volume 323 of Grundlehren der Mathematischen Wissenschaften [Funda-
+     mental Principles of Mathematical Sciences]. Springer-Verlag, Berlin, 2000.
+[14] M. Rapoport and Th. Zink. Period spaces for p-divisible groups, volume 141
+     of Annals of Mathematics Studies. Princeton University Press, Princeton,
+     NJ, 1996.
+[15] J.-P. Serre. A Course in Arithmetic. Springer-Verlag, New York, 1973.
+     Translated from the French, Graduate Texts in Mathematics, No. 7.
+[16] T. Shintani. On construction of holomorphic cusp forms of half integral
+     weight, Nagoya Math. J. 58(1975), 83-126.
+[17] E. Viehmann and K. Ziegler.       Formal moduli of formal OK -modules.
+     Astérisque, (312):57–66, 2007.
+[18] A. Vistoli. Intersection theory on algebraic stacks and on their moduli
+     spaces. Invent. Math., 97(3):613–670, 1989.
+[19] A. Weil. Sur la formule de Siegel dans la théorie des groupes classiques
+     Acta. Math., (113): 1–87, 1965.
+[20] S. Wewers. Canonical and quasi-canonical liftings. Astérisque, (312):67–86,
+     2007.
+[21] T. H. Yang. CM number fields and modular forms, Quarterly Jour. Pure
+     Appl. Math. Special issue in memory of A. Borel 1(2005), 305-340
+[22] T. H. Yang. An arithmetic intersection formula on Hilbert modular surface.
+     To appear in Amer. J. Math., pp32.
+
+
+
+
+                                       41
+

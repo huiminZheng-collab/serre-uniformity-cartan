@@ -1,0 +1,30 @@
+43 31 representatives 3625592
+43 83 representatives 5932509
+31 83 representatives 5037148
+43 31 representatives 14552230
+43 83 representatives 23811548
+31 83 representatives 20217822
+nonsquares 211 all horizontal 1899 candidates 58581600
+full unmarked candidates {0: 49651, 1: 14545598, 2: 4261862342} total 4276457591
+(43, 31) b=3/5 kernel counts (325139, 34)
+(43, 83) b=3/5 kernel counts (325874, 80)
+(31, 83) b=3/5 kernel counts (981468, 177)
+computed 633 mixed values before reading any repository arrays
+descending pivot complement [22, 21, 20, 19, 18, 17, 15, 14, 13, 12, 11, 10, 8, 7, 6, 5, 3, 2]
+(43, 31) det(X),det(Vb),det(beta) 196 6 263
+nonzero slopes 18 forced [124]
+(43, 83) det(X),det(Vb),det(beta) 196 180 263
+nonzero slopes 18 forced [124]
+(31, 83) det(X),det(Vb),det(beta) 55 180 263
+nonzero slopes 18 forced [124]
+all 1899 unmarked counts agree with Brandt multiplicities on six geometric points
+PASS 1899 horizontal values, 633 mixed values and three identical beta reconstructions.
+mixed.log: OK
+unmarked.log: OK
+direct31_83.log: OK
+direct43_31.log: OK
+direct43_83.log: OK
+rebuilt.log: OK
+rebuilt_beta.log: OK
+verify.log: OK
+minimal.log: OK

@@ -1,0 +1,387 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,left=25mm,right=25mm,top=26mm,bottom=27mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array}
+\usepackage[expansion=false]{microtype}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=MidnightBlue,citecolor=OliveGreen,urlcolor=MidnightBlue,
+pdfauthor={Gemini Research Audit},
+pdftitle={General geometric and local-height lemmas for non-split Cartan residue-disc exclusions (41 <= p <= 211)}}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\OO}{\mathcal{O}}
+\newcommand{\XX}{\mathcal{X}}
+\newcommand{\UU}{\mathcal{U}}
+\DeclareMathOperator{\Aut}{Aut}
+\DeclareMathOperator{\End}{End}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\Jac}{Jac}
+\DeclareMathOperator{\Pic}{Pic}
+\DeclareMathOperator{\Spec}{Spec}
+\DeclareMathOperator{\Supp}{Supp}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\Nm}{Nm}
+\DeclareMathOperator{\ord}{ord}
+\DeclareMathOperator{\divv}{div}
+\DeclareMathOperator{\GL}{GL}
+\DeclareMathOperator{\SL}{SL}
+\DeclareMathOperator{\PGL}{PGL}
+\DeclareMathOperator{\PSL}{PSL}
+
+\title{\Large\bfseries General Geometric and Local-Height Lemmas for Non-Split Cartan Residue-Disc Exclusions ($41\le p\le 211$)}
+\author{Local Verification Manuscript (\texttt{lemma1\_discs})}
+\date{23 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We supply complete proofs of four cross-level general theorems that discharge the abstract geometric, intersection-theoretic, and $q$-adic formal components of \texttt{Hypothesis~3.1} (\texttt{hyp:disc-inputs}) in \texttt{discs.tex} across the thirty-five prime levels $41\le p\le 211$ ($230$ inner CM centres):
+(1)~the bidegree, $\Q$-rationality, geometric splitting criterion, exact fixed divisor (including cusp and inert elliptic contributions, as well as the parity dichotomy $p\equiv 1\text{ vs.\ }3\pmod 4$ and the orthogonal half-degree correspondence $U_0$ for $p\equiv 1\pmod 8$), holomorphic differential trace, operator linear independence, and \emph{unconditional off-$q$ local height cancellation} $i_v(z-y,F_U-U(y)-U(z))=0$ at all places $v\ne q$ (including the bad prime $v=p$, without requiring finite flatness or component preservation of $U_r$ at $v=p$);
+(2)~the Kummer unit descent to multiplicity-one smooth leaves of the regular model $\XX^{\mathrm{reg}}_{\Z_p}$ of $X_{\mathrm{ns}}^+(p)$, incorporating a correction to the printed horizontal multiplicity formula in \cite[Proposition~5.2.9]{HLLMP};
+(3)~$q$-adic integrality and $q$-divisibility of normalised third-kind differentials for divisors with ramified support, Cartier identification under $\det(I-T_q)\not\equiv 0\pmod q$, and \'etaleness of the coarse map $X_{\mathrm{ns}}^+(p)_{\Z_q}\to\PP^1_{j,\Z_q}$ at all $230$ inner CM centres; and
+(4)~exact $\Z_q$-idempotent orthogonal projection for rank-deficient CM logarithm spans ($p\in\{163,173,179,181\}$) and non-ordinary auxiliary primes ($p\in\{109,173\}$).
+We conclude by isolating the exact finite level-specific arithmetic transcripts required to close each level unconditionally.
+\end{abstract}
+
+\section{Angular re-marking correspondences and bad-prime cancellation}\label{sec:angles}
+
+Let $p>37$ be a prime, let $\chi(\cdot)=\big(\frac{\cdot}{p}\big)$ denote the Legendre symbol with $\chi(0)=0$, and fix a nonsquare $\nu\in\F_p^\times$.
+Write $c=(p-1)/2$ and $X=X_{\mathrm{ns}}^+(p)$ over $\Q$, with generic coarse morphism $j:X\to\PP^1_\Q$ of degree $p(p-1)/2$ and reduced cusp divisor $C$ of degree $c$ (every cusp of $X$ is defined over $\Q(\zeta_p)^+$, of width $p$ over $\PP^1_j$).
+
+\subsection{Moduli definition, bidegree, and geometric components}
+
+Let $Y(p)\subset X(p)$ be the fine modular curve over $\Q$ classifying elliptic curves $E$ equipped with a full level-$p$ basis $\iota:\F_p^2\xrightarrow{\sim} E[p]$ (with the Weil pairing $e_p$ varying over $\mu_p^\times$, so $X(p)$ is geometrically disconnected with $p-1$ geometric components over $\Q(\zeta_p)$).
+Let $\mathcal{A}_p$ denote the set of unordered non-split Cartan axes
+\[
+  \mathcal{A}_p \;=\; \bigl\{\pm A\in\mathfrak{sl}_2(\F_p)/\{\pm 1\} \;:\; A^2=\nu I\bigr\}.
+\]
+Identifying $\F_p^2\simeq\F_{p^2}=\F_p[\sqrt{\nu}]$ so that a reference axis $A_0$ acts as multiplication by $\sqrt{\nu}$, every trace-zero endomorphism $M\in\mathfrak{sl}_2(\F_p)$ has a unique representation
+\begin{equation}\label{eq:frob-decomp}
+  M \;=\; \beta\sqrt{\nu} + b\sigma,\qquad \beta\in\F_p,\quad b\in\F_{p^2},
+\end{equation}
+where $\sigma(z)=z^p$ is the Galois involution of $\F_{p^2}/\F_p$. Since $\sigma\sqrt{\nu}=-\sqrt{\nu}\sigma$, we have
+\[
+  M^2 \;=\; \bigl(\nu\beta^2 + \Nm_{\F_{p^2}/\F_p}(b)\bigr)I,\qquad
+  \frac{\tr(A_0 M)}{2\nu} \;=\; \beta.
+\]
+Hence $M^2=\nu I$ holds if and only if $\Nm(b)=\nu(1-\beta^2)$. Summing over $\beta\in\F_p$ gives $1 + (p+1) + (p-1)(p+1) = p(p-1)$ ordered solutions $M$, hence $\#\mathcal{A}_p = p(p-1)/2$. The group $\GL_2(\F_p)$ acts transitively by conjugation on $\mathcal{A}_p$, and the stabilizer of $\pm A_0$ is the non-split Cartan normalizer $N(T)=T\rtimes\langle\sigma\rangle$ of order $2(p^2-1)$, where $T=\F_{p^2}^\times$. Thus $X=X(p)/N(T)$.
+
+\begin{definition}[Angular correspondence $U_r$]\label{def:Ur}
+For an unsigned angle parameter $r\in\{0,2,3,\dots,(p-1)/2\}$ (represented modulo $\{\pm 1\}$ in $\F_p$), define the subgroup $H_r = N(T)\cap N(T') \subset \GL_2(\F_p)$ stabilizing an ordered pair of axes $(\pm A,\pm A')\in\mathcal{A}_p^2$ satisfying
+\[
+  \frac{\tr(AA')}{2\nu} \;=\; \pm r.
+\]
+Let $\widetilde{U}_r$ be the modular curve $X(p)/H_r$ over $\Q$ (or the disjoint union over $\GL_2(\F_p)$-orbits of such pairs; see Proposition~\ref{prop:Ur-basic} below, which shows there is a single $\GL_2(\F_p)$-orbit), equipped with its two forgetful projections $\pi_1,\pi_2:\widetilde{U}_r\to X$, and define the correspondence $1$-cycle
+\[
+  U_r \;:=\; (\pi_1,\pi_2)_*[\widetilde{U}_r] \;\in\; Z^1(X\times_\Q X).
+\]
+\end{definition}
+
+\begin{proposition}[Rationality, bidegree, splitting, and Hecke compatibility]\label{prop:Ur-basic}
+Let $p>3$ be prime and $r\in\{0,2,3,\dots,(p-1)/2\}$.
+\begin{enumerate}
+\item[\textup{(i)}] For $r\in\{2,\dots,(p-1)/2\}$, $\GL_2(\F_p)$ acts transitively on ordered pairs $(\pm A,\pm A')\in\mathcal{A}_p^2$ of angle $r$, and $U_r$ is an irreducible $\Q$-rational symmetric correspondence of bidegree $(p+1,p+1)$. Over $\overline{\Q}$ (specifically over the quadratic subfield $\Q(\sqrt{p^*})\subset\Q(\zeta_p)$), $\widetilde{U}_r$ remains geometrically irreducible if $\chi(1-r^2)=-1$, and splits into two Galois-conjugate symmetric components each of bidegree $((p+1)/2,(p+1)/2)$ if $\chi(1-r^2)=+1$.
+\item[\textup{(ii)}] For $r=0$, $\GL_2(\F_p)$ acts transitively on orthogonal pairs $(\pm A,\pm A')$ ($\tr(AA')=0$), and $U_0$ is a $\Q$-rational symmetric correspondence of bidegree $((p+1)/2,(p+1)/2)$. When $p\equiv 1\pmod 4$, $\widetilde{U}_0$ is geometrically irreducible.
+\item[\textup{(iii)}] For every prime $q\nmid p(p^2-1)$, $\widetilde{U}_r$ and $X$ extend to smooth proper curves over $\Z_q$ such that $\pi_1,\pi_2:\widetilde{\UU}_{r,\Z_q}\to\XX_{\Z_q}$ are finite flat of the generic degree, and formation of $U_r$ commutes with base change to $\F_q$. Moreover, $U_r$ commutes with all prime-to-$p$ Hecke correspondences $T_n$ ($(n,p)=1$).
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+Fix the first axis to be $\pm A_0$. For $r\ge 2$, $\beta=+r\not\equiv -r\pmod p$ fixes a unique sign representative $A' = r\sqrt{\nu}+b\sigma$ of $\pm A'$, subject to $\Nm(b)=\nu(1-r^2)\in\F_p^\times$. The norm map $\Nm:\F_{p^2}^\times\to\F_p^\times$ is surjective with kernel $T_1=\ker(\Nm)=T\cap\SL_2(\F_p)$ of order $p+1$. Conjugation by $u\in T$ sends $r\sqrt{\nu}+b\sigma$ to $r\sqrt{\nu}+bu^{1-p}\sigma$; since $u\mapsto u^{1-p}$ surjects $T$ onto $T_1$, $T\subset N(T)$ acts transitively on the $p+1$ axes $\pm A'$. Hence there is a single $\GL_2(\F_p)$-orbit of ordered pairs of angle $r$. To determine $\det(H_r)$, observe first that $\ker(T\to\operatorname{Perm}(\text{fibre})) = \F_p^\times I_2$ has determinant subgroup $(\F_p^\times)^2$. For an element $w\sigma\in N(T)\setminus T$ ($w\in\F_{p^2}^\times$), conjugation sends $r\sqrt{\nu}+b\sigma$ to $-r\sqrt{\nu}+w^{1-p}\sigma(b)\sigma = -(r\sqrt{\nu}-w^{1-p}\sigma(b)\sigma)$, which stabilizes $\pm A'$ if and only if $w^{1-p}=-b/\sigma(b)=-b^{1-p}$; since $(\sqrt{\nu}b)^{1-p}=-b^{1-p}$, the solutions are $w\in\F_p^\times\cdot\sqrt{\nu}b$, with $\det(w\sigma)=-\Nm(w)\in-(-\nu)\nu(1-r^2)(\F_p^\times)^2 = \nu^2(1-r^2)(\F_p^\times)^2$. Thus $\det(H_r) = (\F_p^\times)^2 \cup (1-r^2)(\F_p^\times)^2$, which equals $\F_p^\times$ when $\chi(1-r^2)=-1$ and has index $2$ in $\F_p^\times$ when $\chi(1-r^2)=+1$.
+By the standard connected-component dictionary for modular curves $X(p)/H$, the geometric connected components of $X(p)/H$ over $\overline{\Q}$ are in bijection with $\F_p^\times/\det(H)$, defined over the fixed field in $\Q(\zeta_p)$ of $\det(H)\subset\F_p^\times$. Thus $\widetilde{U}_r$ is geometrically irreducible when $\chi(1-r^2)=-1$, and splits over $\Q(\sqrt{p^*})$ into two Galois-conjugate components when $\chi(1-r^2)=+1$. Symmetry holds because $\tr(AA')=\tr(A'A)$.
+
+For $r=0$, $\beta=0$ gives $A'=b\sigma$ with $\Nm(b)=\nu$, and $+b\sigma,-b\sigma$ represent the same unordered axis, so the fibre has size $(p+1)/2$. Here $w\sigma$ with $w=b$ fixes $\pm b\sigma$ and has $\det(b\sigma)=-\Nm(b)=-\nu$; when $p\equiv 1\pmod 4$, $\chi(-\nu)=\chi(-1)\chi(\nu)=-1$, so $\det(H_0)$ surjects onto $\F_p^\times$ and $\widetilde{U}_0$ is geometrically irreducible.
+
+For (iii), when $q\nmid p(p^2-1)$, the level $p$ is invertible in $\Z_q$ and $\#H_r = 2(p^2-1)/(p+1) = 2(p-1)$ (or $4(p-1)$ for $r=0$) is a $q$-adic unit. By Katz--Mazur \cite{KM}, the full-level smooth curve $\XX(p)_{\Z_q}$ admits tame quotient curves $\widetilde{\UU}_{r,\Z_q}=\XX(p)_{\Z_q}/H_r$ and $\XX_{\Z_q}=\XX(p)_{\Z_q}/N(T)$ that are smooth and proper over $\Z_q$. Any non-constant morphism between smooth proper curves over a discrete valuation ring is finite and flat (by miracle flatness), and cycle pushforward commutes with flat/lci base change to $\F_q$. Finally, for $(n,p)=1$, every cyclic $n$-isogeny $\phi:E\to E'$ induces an isomorphism $\phi[p]:E[p]\xrightarrow{\sim}E'[p]$ transporting pairs of axes while preserving $\tr(AA')/(2\nu)$, and the dual $\hat{\phi}[p]=n\phi[p]^{-1}$ induces the inverse conjugation on unordered axes; hence $U_r$ and $T_n$ commute as correspondences.
+\end{proof}
+
+\begin{remark}[Canonical equivalence with Shimura double cosets $N(T)g_r N(T)$]\label{rem:double-coset}
+Because $\GL_2(\F_p)$ acts transitively on $\mathcal{A}_p$ with stabilizer $N(T)$ at $\pm A_0$ and $N(T)$ acts transitively on the fibre of axes $\pm A'$ at unsigned angle $r$ to $\pm A_0$, choosing any $g_r\in\GL_2(\F_p)$ with $g_r(\pm A_0)g_r^{-1}=\pm A'$ gives $H_r = N(T)\cap g_r N(T)g_r^{-1}$ and identifies $(\widetilde{U}_r,\pi_1,\pi_2)$ canonically with the standard Shimura double-coset correspondence $[N(T)g_r N(T)]$ on $X(p)/N(T)$ \textup{(}sending $(E,N(T)\phi)$ to $\sum_{g_i\in N(T)\backslash N(T)g_r N(T)} (E,N(T)g_i\phi)$\textup{)}. Thus the moduli axis-pair definition used for finite-flat good reduction and fixed-point counts and the abstract double-coset operator used in \cite[\S1, Theorem~1.2]{Jaswal} are identical as algebraic $1$-cycles over $\Q$ and over $\Z_q$.
+\end{remark}
+
+\subsection{Exact fixed divisor, holomorphic trace, and operator independence}
+
+\begin{theorem}[Fixed divisor and trace of $U_r$]\label{thm:Ur-fixed}
+Let $p>3$ be prime, $\nu\in\F_p^\times$ a nonsquare, and $r\in\{0,2,3,\dots,(p-1)/2\}$ with $2r\not\equiv\pm 1\pmod p$ when $r\ne 0$. Write $F_r = \Delta_X^* U_r$ on $X_\Q$, counted with schematic intersection multiplicities, and $t_r = \Tr(U_r\mid H^0(X_\Q,\Omega^1))$.
+\begin{enumerate}
+\item[\textup{(i)}] \emph{(General formula with inert elliptic recovery.)} Assume that if $\chi(-1)=+1$ then $\chi(1\pm r)=\chi(-2)$, and if $\chi(-3)=+1$ then $\chi(1\pm 2r)=\chi(-1)$. Define
+\[
+  m_r \;=\; 2\sum_{\epsilon\in\{\pm 1\}}\bigl[\chi\bigl(2\nu(1+\epsilon r)\bigr)=+1\bigr],
+\]
+and set
+\begin{align*}
+  S_2(r) &\;=\; \begin{cases}\{s\in\{1,\dots,c\} : 2s^2-1\equiv \pm r\pmod p\}, & \chi(-1)=-1,\\ \varnothing, & \chi(-1)=+1,\end{cases}\\
+  S_3(r) &\;=\; \begin{cases}\{s\in\{1,\dots,c\} : 3s^2-1\equiv \pm 2r\pmod p\}, & \chi(-3)=-1,\\ \varnothing, & \chi(-3)=+1.\end{cases}
+\end{align*}
+Let $Y_4\in X(\Q)$ (when $\chi(-1)=-1$) and $Y_3\in X(\Q)$ (when $\chi(-3)=-1$) denote the unique rational inner CM centres above $j=1728$ and $j=0$. Then for $r\ge 2$,
+\begin{equation}\label{eq:Fr-general}
+  F_r \;=\; m_r C + \frac{1}{2}\sum_{s\in S_2(r)} U_s(Y_4) + \frac{2}{3}\sum_{s\in S_3(r)} U_s(Y_3) \;\in\; \operatorname{Div}(X_\Q),
+\end{equation}
+where each term $\frac{1}{2}U_s(Y_4)$ (resp.\ $\frac{2}{3}U_s(Y_3)$) is an integral effective divisor equal to $1$ (resp.\ $2$) times the reduced support of $U_s(Y_4)$ (resp.\ $U_s(Y_3)$), and
+\[
+  t_r \;=\; p + 1 - \frac{\deg F_r}{2}.
+\]
+\item[\textup{(ii)}] \emph{(Pure-cusp locus and parity dichotomy.)} Define the pure-cusp set
+\begin{equation}\label{eq:Rp-def}
+  \mathcal{R}_p \;=\; \bigl\{r\in\{0,2,3,\dots,c\} \;:\; \chi(1\pm r)=\chi(-2)\ \text{and}\ \chi(1\pm 2r)=\chi(-1)\bigr\}.
+\end{equation}
+For every $r\in\mathcal{R}_p\setminus\{0\}$, both $S_2(r)$ and $S_3(r)$ are empty and $\chi(2\nu(1\pm r))=-\chi(-1)$, so
+\begin{equation}\label{eq:Fr-pure}
+  F_r \;=\; 2\bigl(1-\chi(-1)\bigr)C \;=\;
+  \begin{cases}
+    4C, & p\equiv 3\pmod 4,\\
+    0,  & p\equiv 1\pmod 4,
+  \end{cases}
+  \qquad
+  t_r \;=\;
+  \begin{cases}
+    2,   & p\equiv 3\pmod 4,\\
+    p+1, & p\equiv 1\pmod 4.
+  \end{cases}
+\end{equation}
+Moreover, $0\in\mathcal{R}_p$ if and only if $p\equiv 1\pmod 8$, in which case $F_0=0$ and $t_0=(p+1)/2$.
+\item[\textup{(iii)}] \emph{(Exact supply count and operator linear independence.)} Let $N_p = \#(\mathcal{R}_p\setminus\{0\})$, and let $a_m = p+1-\#E_m(\F_p)$ for $E_m:y^2=X(X-1)(X-m)$ ($m\in\{3,4\}$). Then
+\[
+  32 N_p \;=\; p + 1 - 2a_3 - 3a_4 - 8[p\equiv 1\bmod 4] - 16\bigl([p\equiv 1\bmod 8]+[p\equiv 1\bmod 12]+[p\equiv 1\bmod 24]\bigr).
+\]
+In particular $\#\mathcal{R}_p \ge 4$ for all primes $p\ge 151$ and $\#\mathcal{R}_p\ge 5$ for all $p\ge 197$. For all primes $p\ge 97$, the operators $\{U_r : r\in\{0,2,\dots,c\}\}$ are linearly independent on $H^0(X_\Q,\Omega^1)$ (and on $H^0(\XX_{\F_q},\Omega^1)$ for every prime $q>3$, $q\nmid p(p^2-1)$).
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+By the projection formula for $\varphi=(\pi_1,\pi_2):\widetilde{U}_r\to X\times X$, we have $F_r = \Delta_X^*(\varphi_*[\widetilde{U}_r]) = \pi_{1,*}(\varphi^*\Delta_X)$. We compute $\varphi^*\Delta_X$ separately at interior points and at cusps.
+
+\emph{Interior points.} Let $E/\C$ be an elliptic curve and $(\pm A,\pm A')$ a pair of axes on $E[p]$ of angle $r\ne 1$. Their images in $X(\C)$ coincide if and only if there exists $\gamma\in\Aut(E)$ such that $\gamma[p]A\gamma[p]^{-1}=\pm A'$. If $j(E)\notin\{0,1728\}$, $\Aut(E)=\{\pm 1\}$ acts trivially on axes, contradicting $r\ne 1$.
+
+At $j(E)=1728$, $\Aut(E)/\{\pm 1\}$ has order $e=2$, generated by $G$ with $G^2=-I$, $\tr G=0$, $\det G=1$. Writing $G=x\sqrt{\nu}+b_0\sigma$ in \eqref{eq:frob-decomp} gives $\nu x^2+\Nm(b_0)=-1$. Since $b_0=0$ gives $G A_0 G^{-1}=A_0$ ($r=1$), any non-diagonal image has $b_0\ne 0$ (equivalently $1+\nu x^2\ne 0$) and Cayley--Hamilton on $A_0 G$ ($\det(A_0 G)=-\nu$, $\tr(A_0 G)=2\nu x$) gives
+\[
+  \frac{\tr(A_0\cdot G A_0 G^{-1})}{2\nu} \;=\; \frac{-\tr((A_0 G)^2)}{2\nu} \;=\; -(2\nu x^2+1).
+\]
+Thus $1+\epsilon r = -2\nu x^2$ for some $\epsilon\in\{\pm 1\}$. Since $\chi(-2\nu)=-\chi(-2)$ and $r\not\equiv\pm 1\pmod p$, no solution $x\in\F_p$ exists when $\chi(1\pm r)=\chi(-2)$ (notice $x=0$ would give $\epsilon r=-1$, excluded). When $\chi(-1)=-1$, $-1=\nu u_0^2$ so $Y_4$ corresponds to the $G$-invariant axis $A_4 = u_0^{-1}G$; setting $s=u_0 x = \tr(A_0 A_4)/(2\nu)$ converts $-(2\nu x^2+1)$ into $2s^2-1$. Because $r\notin\{0,1\}$, $s\notin\{0,1\}$, so $\pm A_0$ lies in $\Supp(U_s(Y_4))$ and has trivial stabilizer $\Aut(E,\pm A_0)=\{\pm 1\}$. Hence $U_s(Y_4)$ hits each of the $p+1$ such coarse points with multiplicity $e=2$. Locally in the fine deformation parameter $z$ at $j=1728$ (where $j-1728 = c_0 z^2+\cdots$), $G$ acts as $z\mapsto -z$; both $\pi_1$ and $\pi_2$ are \'etale at the preimage $(E,\pm A_0, \pm G A_0 G^{-1})$ and pull the coarse local parameter $z$ back to $z$ and $-z$, whose difference $2z$ has valuation $1$! Thus each point of $\Supp(U_s(Y_4))$ has multiplicity $1 = \frac{1}{2}\cdot 2$ in $F_r$.
+
+At $j(E)=0$, $\Aut(E)/\{\pm 1\}$ has order $e=3$, generated by $G=(I+M)/2$ with $M^2=-3I$, $\tr M=0$. Writing $M=y\sqrt{\nu}+c_0\sigma$ gives $\nu y^2+\Nm(c_0)=-3$, and $G^{-1}=(I-M)/2$ yields
+\[
+  \frac{\tr(A_0\cdot G A_0 G^{-1})}{2\nu} \;=\; -\frac{\nu y^2+1}{2},
+\]
+so $1+2\epsilon r = -\nu y^2$. Since $2r\not\equiv\pm 1\pmod p$ excludes $y=0$ and $\chi(-\nu)=-\chi(-1)$, no solution $y\in\F_p$ exists when $\chi(1\pm 2r)=\chi(-1)$. When $\chi(-3)=-1$, writing $-3=\nu v_0^2$ and $s=v_0 y$ converts $-(\nu y^2+1)/2$ into $(3s^2-1)/2$. For $s\in S_3(r)$, $s\notin\{0,1\}$, so each point of $\Supp(U_s(Y_3))$ has $\Aut(E,\pm A_0)=\{\pm 1\}$, appears with multiplicity $e=3$ in $U_s(Y_3)$, and receives two distinct transverse fixed branches from $G$ and $G^2$ (whose local parameters differ by $(1-\zeta_3)z$ and $(1-\zeta_3^2)z$, each of contact order $1$), yielding multiplicity $2 = \frac{2}{3}\cdot 3$ in $F_r$.
+
+\emph{Cusps.} Over $\C((q_T^{1/p}))$ on the Tate curve $\C^\times/q_T^\Z$ with basis $(\zeta_p, q_T^{1/p})$, every axis is stabilized up to sign by some cusp unipotent conjugate and takes the form
+\[
+  J_{b,t} \;=\; b^{-1}\begin{pmatrix}-t & 1\\ \nu b^2-t^2 & t\end{pmatrix},\qquad b\in\{1,\dots,c\},\quad t\in\F_p,
+\]
+where changing $t$ translates the cusp uniformizer $z=q_T^{1/p}$ by $\zeta_p^t z$, and $b$ indexes the $c=(p-1)/2$ cusps of $X$. Taking source $J_{a,0}$ ($z_1=z$), an axis $J_{b,t}$ has angle $\pm r$ with $J_{a,0}$ if and only if
+\[
+  t^2 \;=\; \nu(a^2+b^2\pm 2rab).
+\]
+A cusp can meet the diagonal only when $b=a$, which gives $t^2 = 2\nu a^2(1\pm r)$. Since $r\ne 1$, $1\pm r\not\equiv 0\pmod p$, so every solution has $t\not\equiv 0\pmod p$; there are exactly $m_r = 2\sum_{\epsilon=\pm 1}[\chi(2\nu(1+\epsilon r))=1]$ solutions $t\in\F_p^\times$. At each such branch both $\pi_1$ and $\pi_2$ are unramified (width $p$ on both $\widetilde{U}_r$ and $X$, as the unipotent $\bigl(\begin{smallmatrix}1 & p\Z\\ 0 & 1\end{smallmatrix}\bigr)$ acts trivially on $E[p]$), and the two pullback uniformizers are $z$ and $\zeta_p^t z$. Since $\zeta_p^t\ne 1$, $z-\zeta_p^t z = (1-\zeta_p^t)z$ has $z$-valuation $1$! Thus every fixed cusp branch intersects $\Delta_X$ transversely, proving \eqref{eq:Fr-general}. By the Lefschetz fixed-point formula for a symmetric correspondence of bidegree $(d_r,d_r)$ without diagonal component on a smooth projective curve, $\deg F_r = d_r - 2t_r + d_r = 2d_r - 2t_r$, whence $t_r = d_r - \frac{1}{2}\deg F_r$.
+
+For (ii), if $r\in\mathcal{R}_p\setminus\{0\}$, then $\chi(2\nu(1\pm r)) = \chi(2)\chi(\nu)\chi(-2) = -\chi(4)\chi(-1) = -\chi(-1)$, giving $m_r = 2(1-\chi(-1))$ and \eqref{eq:Fr-pure}. For $r=0$, $\chi(1)=\chi(-2)$ and $\chi(1)=\chi(-1)$ hold if and only if $p\equiv 1\pmod 8$; here $t^2=2\nu a^2$ has no solution since $\chi(2\nu)=-1$, so $F_0=0$ and $t_0=d_0=(p+1)/2$.
+
+For (iii), setting $x=2r$, the four conditions in \eqref{eq:Rp-def} become $\chi(x-1)=\chi(-x-1)=\chi(x-2)=\chi(-x-2)=+1$. The smooth projective curve $\mathcal{C}/\F_p$ with function field $\F_p(x)(\sqrt{x-1},\sqrt{-x-1},\sqrt{x-2},\sqrt{-x-2})$ has genus $5$ and five involutive genus-$1$ quotients giving $\Jac(\mathcal{C})\sim E_3^2\times E_4^3$, so $\#\mathcal{C}(\F_p)=p+1-2a_3-3a_4$. Subtracting the boundary fibres above $x=\infty$ ($8[p\equiv 1\bmod 4]$), $x=0$ ($16[p\equiv 1\bmod 8]$), $x=\pm 2$ ($16[p\equiv 1\bmod 12]$), and $x=\pm 1$ ($16[p\equiv 1\bmod 24]$), each remaining unordered pair $\{\pm x\}$ contributes $32$ rational points, giving the displayed exact identity. By Hasse's bound $|a_3|,|a_4|\le 2\sqrt{p}$, one has $32 N_p \ge p + 1 - 10\sqrt{p} - 56 = p - 10\sqrt{p} - 55 > 128$ for every prime $p\ge 383$ (forcing $N_p\ge 5$, hence $\#\mathcal{R}_p\ge 5$), and direct evaluation of the exact formula on the $36$ primes $151\le p \le 379$ in \texttt{audit\_repo\_low35.py} confirms $\#\mathcal{R}_p\ge 4$ for all $151\le p\le 379$ (with $N_{193}=3$ supplemented by $0\in\mathcal{R}_{193}$ since $193\equiv 1\pmod 8$) and $\#\mathcal{R}_p\ge 5$ for all $197\le p\le 379$. The character-theoretic multiplicity bound $[H^1(Y):V]\ge \frac{p-1}{6}-\frac{\sqrt{2(p+1)}}{2}-\frac{2\sqrt{p+1}}{3}-2 > 0$ ($p\ge 97$) on $Y=\PGL_2(\F_p)\times_{\PSL_2(\F_p)} X(p)$ shows that every nonlinear irreducible $\PGL_2(\F_p)$-representation occurs in $H^0(Y,\Omega^1)$ (and modulo $q$ for $q\nmid \#\PGL_2(\F_p)=p(p^2-1)$, $q>3$, via central primitive idempotents). Since $\det:H\to\F_p^\times/(\F_p^\times)^2$ is surjective on $H=N(T)/\{\pm I\}$, the sign character has no $H$-invariants, so the kernel of $e_H\Q[\PGL_2(\F_p)]e_H\to\End(H^0(X,\Omega^1))$ lies solely in the trivial representation, spanned by the all-ones adjacency sum $I + U_0 + \sum_{r=2}^c U_r$. Any linear relation omitting the diagonal $I$ is therefore identically zero.
+\end{proof}
+
+\subsection{Unconditional off-$q$ local intersection cancellation}
+
+A crucial subtlety at the bad prime $v=p$ is that $U_r$ alters the $p$-torsion marking, so points in $U_r(y)$ and $U_r(z)$ need \emph{not} specialize to the same component of $\XX_{\F_p}$ as $y$ and $z$, nor does $U_r$ extend to a finite flat correspondence over the regular model at $p$. We prove that \emph{no} finite-flatness or component-preservation hypothesis on $U_r$ at $v\ne q$ is required.
+
+\begin{theorem}[Unconditional off-$q$ local height cancellation]\label{thm:off-q-cancel}
+Let $X/\Q$ be a smooth projective geometrically connected curve with good reduction at a prime $q$, let $U\in Z^1(X\times_\Q X)$ be a symmetric correspondence ($\tau^* U = U$) containing no diagonal, horizontal, or vertical component, and write $F_U = \Delta_X^* U \in \operatorname{Div}(X_\Q)$. Let $y,z\in X(\Q)$ be distinct rational points such that:
+\begin{enumerate}
+\item[\textup{(a)}] None of the four points $(y,y),(z,z),(y,z),(z,y)\in (X\times X)(\Q)$ lies in $\Supp(U)$ \textup{(}which holds automatically whenever $U$ has finite flat specialization $\UU_{\F_q}$ at $q$, $\bar{z}_q=\bar{y}_q$, and $(\bar{y}_q,\bar{y}_q)\notin\Supp(\UU_{\F_q})$\textup{)};
+\item[\textup{(b)}] At a finite place $v\ne q$, on a regular proper model $\XX$ of $X$ over $\Z_v$, the closures $\overline{y}$ and $\overline{z}$ meet the \emph{same} geometrically irreducible component $\Gamma_0$ of $\XX_{\F_v}$.
+\end{enumerate}
+Then the local N\'eron/Arakelov intersection pairing at $v$ satisfies
+\[
+  i_v\bigl(z-y,\; F_U - U(y) - U(z)\bigr) \;=\; 0,
+\]
+and for any trace-zero combination $Z=\sum_i a_i U_i$ ($\deg(F_Z-2Z(y))=0$) of correspondences each satisfying \textup{(a)}, the $v$-component of the $q$-adic cyclotomic Coleman--Gross height pairing satisfies $h_v(z-y,\; D_Z - Z(z-y)) = 0$.
+\end{theorem}
+\begin{proof}
+By linearity in $U$ (writing any symmetric cycle as a linear combination of $\Gamma+\tau^*\Gamma$ for integral curves $\Gamma\subset X\times X$), we may assume $U$ is effective. Since $\overline{y}$ is a section of $\XX/\Z_v$, we have $(\overline{y}\cdot\XX_{\F_v})=1$, which forces $\Gamma_0$ to have multiplicity $1$ in $\XX_{\F_v}$ and both $\overline{y},\overline{z}$ to meet $\XX_{\F_v}$ inside the smooth locus $\Gamma_0\cap\XX^{\mathrm{sm}}$. Moreover, $(\overline{z}-\overline{y}\cdot\Gamma)=0$ for every irreducible component $\Gamma$ of $\XX_{\F_v}$, so the vertical $\Q$-divisor $\Phi_v(z-y)$ orthogonalizing $\overline{z}-\overline{y}$ against all vertical components is identically zero. By definition of the local N\'eron symbol away from $q$,
+\[
+  i_v\bigl(z-y,\; F_U - U(y) - U(z)\bigr) \;=\; \bigl(\overline{z}-\overline{y} \;\cdot\; \overline{F_U} - \overline{U(y)} - \overline{U(z)}\bigr)_{\XX},
+\]
+where overlines denote horizontal cycle closures in $\XX$.
+
+Base-change to a finite unramified extension $\OO'/\Z_v$ splitting $\Gamma_0$ (unramified base change preserves regularity of $\XX$ and intersection multiplicities). Set $S=\Spec\OO'$ and define the open subscheme
+\[
+  V \;:=\; \XX \setminus \bigl(\XX_s \setminus (\Gamma_0\cap\XX^{\mathrm{sm}})\bigr) \;\subset\; \XX^{\mathrm{sm}}.
+\]
+Observe three key properties of $V$:
+\begin{enumerate}
+\item $V\to S$ is smooth of relative dimension $1$, with \emph{irreducible} special fibre $V_s = \Gamma_0\cap\XX^{\mathrm{sm}}$ and \emph{full proper generic fibre} $V_K = X_K$ (since only points of the special fibre $\XX_s$ were excised);
+\item Both sections $y,z:S\to\XX$ factor through $V$;
+\item Because $\overline{y}(S)$ and $\overline{z}(S)$ are closed in $\XX$ and contained in $V$, for any divisor $E\in\operatorname{Div}(X_K)$ avoiding $y_K$ and $z_K$, every intersection point of $\overline{E}$ with $\overline{z}$ or $\overline{y}$ on $\XX$ lies in $V$ (any branch of $E$ specializing in $\XX_s\setminus V_s$ is disjoint from $\overline{y}\cup\overline{z}$!), so
+\[
+  (\overline{z}-\overline{y}\cdot\overline{E})_{\XX} \;=\; \deg_S\bigl(z^*(\overline{E}|_V)\bigr) - \deg_S\bigl(y^*(\overline{E}|_V)\bigr).
+\]
+\end{enumerate}
+
+Now form the fibre square $W := V\times_S V$. Because $V\to S$ is smooth and $S$ is regular of dimension $1$, $W$ is a \emph{regular} scheme of dimension $3$, with generic fibre $W_K = X_K\times_K X_K$ and irreducible special fibre $W_s = V_s\times_k V_s$. Let $\UU$ be the horizontal cycle closure of $U\subset W_K$ in $W$. Because every local ring of $W$ is regular (hence a UFD), $\UU$ is an effective \emph{Cartier divisor} on $W$ satisfying $\tau_W^*\UU = \UU$.
+
+Consider the three $S$-morphisms $\Delta_V=(\mathrm{id}_V,\mathrm{id}_V)$, $i_y=(y\circ\pi_V,\mathrm{id}_V)$, and $i_z=(z\circ\pi_V,\mathrm{id}_V)$ from $V$ to $W$. None of their images lies in $\Supp(\UU)$ because on the generic fibre $W_K=X_K\times_K X_K$, $U$ contains neither $\Delta_{X_K}$ nor $\{y_K\}\times X_K$ nor $\{z_K\}\times X_K$. Thus $\Delta_V^*\UU$, $i_y^*\UU$, $i_z^*\UU$ are well-defined effective Cartier divisors on $V$ whose restrictions to $V_K=X_K$ are $F_U$, $U(y)$, $U(z)$, respectively. Since $V_s = \pi_V^*(s)$ is the \emph{unique} vertical prime divisor on $V$, there exist integers $c_\Delta,c_y,c_z\in\Z_{\ge 0}$ such that on $V$:
+\[
+  \Delta_V^*\UU \;=\; \overline{F_U}|_V + c_\Delta V_s,\qquad
+  i_y^*\UU \;=\; \overline{U(y)}|_V + c_y V_s,\qquad
+  i_z^*\UU \;=\; \overline{U(z)}|_V + c_z V_s.
+\]
+For the section $z:S\to V$, we have $\pi_V\circ z = \mathrm{id}_S$, so $z^* V_s = s$, and likewise $y^* V_s = s$; hence $\deg_S(z^*(c V_s)) - \deg_S(y^*(c V_s)) = c - c = 0$ for every $c\in\Z$! Setting $\mathcal{E} := \Delta_V^*\UU - i_y^*\UU - i_z^*\UU \in \operatorname{Div}(V)$, all vertical multiples cancel between $z^*$ and $y^*$:
+\[
+  \bigl(\overline{z}-\overline{y} \;\cdot\; \overline{F_U} - \overline{U(y)} - \overline{U(z)}\bigr)_{\XX} \;=\; \deg_S(z^*\mathcal{E}) - \deg_S(y^*\mathcal{E}).
+\]
+Finally, by hypothesis~(a), none of the four sections $(z,z),(y,y),(y,z),(z,y):S\to W$ maps into $\Supp(\UU)$. By functoriality of Cartier divisor pullbacks along compositions $S\to V\to W$, we have exact equalities of Cartier divisors on $S$:
+\begin{align*}
+  z^*\mathcal{E} &\;=\; (z,z)^*\UU - (y,z)^*\UU - (z,z)^*\UU \;=\; -(y,z)^*\UU,\\
+  y^*\mathcal{E} &\;=\; (y,y)^*\UU - (y,y)^*\UU - (z,y)^*\UU \;=\; -(z,y)^*\UU.
+\end{align*}
+Since $\tau_W\circ(y,z)=(z,y)$ and $\tau_W^*\UU=\UU$, we have $(z,y)^*\UU = (y,z)^*(\tau_W^*\UU) = (y,z)^*\UU$, so $z^*\mathcal{E} - y^*\mathcal{E} = 0$ identically on $S$. At $v=\infty$, the $q$-adic cyclotomic character vanishes on $\mathbb{R}^\times$, so $h_\infty=0$; at every finite $v\ne q$, $h_v = -\log_q(p_v)\,i_v = 0$.
+\end{proof}
+
+\section{Kummer unit descent and regular-model components at $v=p$}\label{sec:hllmp}
+
+We now connect the global Kummer coordinates $\rho_k\in\F_p$ of \texttt{units.tex} (Proposition~2.1 and Lemma~2.2) to the regular model $\XX^{\mathrm{reg}}_{\Z_p}$ of $X=X_{\mathrm{ns}}^+(p)$ constructed by Edixhoven--Parent \cite{EP} and Hashimoto--Lido--Lombardo--Mascot--Parent \cite[\S5]{HLLMP}, while correcting a horizontal multiplicity factor printed in \cite[Proposition~5.2.9]{HLLMP}.
+
+\begin{theorem}[Regular-model smooth-leaf localization at $v=p$]\label{thm:hllmp-bridge}
+Let $37<p<367$ be prime, and let $\XX=\XX^{\mathrm{reg}}_{\Z_p}$ be the uncontracted regular proper model of $X=X_{\mathrm{ns}}^+(p)$ over $\Z_p$ whose geometric special fibre $\XX_{\overline{\F}_p}$ is given by \cite[\S5.1, Figure~2 and Proposition~5.2.1]{HLLMP} \textup{(}retaining the component $G_0$ above $j\equiv 1728\pmod p$ when $p\equiv 3\pmod 4$\textup{)}.
+\begin{enumerate}
+\item[\textup{(i)}] Every rational point $z\in X(\Q)$ extends to a section $\overline{z}\in\XX(\Z_p)$ meeting $\XX_{\F_p}$ transversely at an $\F_p$-rational smooth point of a unique geometrically irreducible multiplicity-one component $\Gamma_z$ defined over $\F_p$. The $\F_p$-rational multiplicity-one components of $\XX_{\F_p}$ are in bijection with the $\F_p$-rational supersingular $j$-invariants $s\in\F_p$: namely the end-leaf $F_s\simeq\PP^1_{\F_p}$ for $s\not\equiv 0,1728\pmod p$, $F_0\simeq\PP^1_{\F_p}$ for $s=0$ \textup{(}when $p\equiv 2\pmod 3$\textup{)}, and $H_0\simeq\PP^1_{\F_p}$ for $s\equiv 1728\pmod p$ \textup{(}when $p\equiv 3\pmod 4$\textup{)}.
+\item[\textup{(ii)}] \emph{(Correction to \cite[Proposition~5.2.9]{HLLMP} and degree-one coordinates.)} Let $\tilde{s}\in W(\overline{\F}_p)$ be the Teichm\"uller/exact lift of a supersingular $j$-invariant $s\in\overline{\F}_p$, taking $\tilde{s}=0$ if $s=0$ and $\tilde{s}=1728$ if $s=1728$, and set $e = \frac{1}{2}\#\Aut(E_{\tilde{s}})\in\{1,3,2\}$ accordingly. In the horizontal zero divisor of $j-\tilde{s}$ on $\XX_{W(\overline{\F}_p)}$, each coarse marked point $[E_{\tilde{s}},\pm A]$ enters with multiplicity equal to the coarse ramification index
+\[
+  w_A \;=\; \frac{\#\Aut(E_{\tilde{s}})}{\#\Aut(E_{\tilde{s}},\pm A)} \;=\; \frac{e}{h_A},\qquad h_A = \frac{1}{2}\#\Aut(E_{\tilde{s}},\pm A),
+\]
+so that $\sum_{[E_{\tilde{s}},\pm A]} w_A = p(p-1)/2 = \deg(j)$ \textup{(}whereas the printed formula $m_C = h_A$ in \cite[Proposition~5.2.9]{HLLMP} sums to $<p(p-1)/2$ whenever $e>1$\textup{)}. The unique inertia-fixed axis on $E_{\tilde{s}}$ has $h_A=e$, hence $w_A=1$, and specializes to the multiplicity-one leaf $\Gamma_s\in\{F_s,F_0,H_0\}$. Consequently, the rational function
+\[
+  x_s \;:=\; \begin{cases}
+    (j-\tilde{s})/p, & s\not\equiv 0,1728\pmod p,\\
+    j/p^3, & s=0\quad (p\equiv 2\pmod 3),\\
+    (j-1728)/p^2, & s=1728\quad (p\equiv 3\pmod 4)
+  \end{cases}
+\]
+restricts to a degree-one isomorphism $\Gamma_s\xrightarrow{\sim}\PP^1_{\overline{\F}_p}$ mapping the unique node of $\Gamma_s$ to $\infty$ and $\Gamma_s\cap\XX^{\mathrm{sm}}$ onto $\mathbb{A}^1$.
+\item[\textup{(iii)}] \emph{(Same-component conclusion.)} If the Kummer unit coordinates $(\rho_k(z))_{k\in K}$ of $z\in X(\Q)$ match a good-prime marked reduction table and uniquely single out one rational supersingular arm $s\in\F_p$ (and parameter $x_s(\bar{z})\in\F_p$) coinciding with the arm of an inner CM centre $y_D\in X(\Q)$, then $\overline{z}$ and $\overline{y}_D$ meet the \emph{exact same} geometrically irreducible multiplicity-one component $\Gamma_s$ in $\XX^{\mathrm{sm}}$. By Theorem~\ref{thm:off-q-cancel}, all off-$q$ height corrections vanish identically ($w_Z=0$).
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(i) By properness of $\XX/\Z_p$, $z\in X(\Q_p)$ extends to $\overline{z}\in\XX(\Z_p)$ with $1 = (\overline{z}\cdot\XX_{\F_p}) = \sum_\Gamma m_\Gamma (\overline{z}\cdot\Gamma)_{\overline{\F}_p}$. Since intersection multiplicities of a section with geometric components are nonnegative integers and Galois-invariant, $\overline{z}$ meets a single $\F_p$-rational component $\Gamma_z$ of multiplicity $m_{\Gamma_z}=1$ with $(\overline{z}\cdot\Gamma_z)=1$, necessarily away from all nodes. In \cite[Figure~2]{HLLMP}, the central component $A$ has multiplicity $c=(p-1)/2\ge 20 > 1$, the intermediate components $D_s,E_s,D_0,E_0,G_0$ have multiplicities $(p+1)/e$ or $(p+1)/(2e)$ (all $\ge (41+1)/6 = 7 > 1$), so the only multiplicity-one components are the end-leaves $\Gamma_s\in\{F_s,F_0,H_0\}$, which are $\F_p$-rational precisely when $s\in\F_p$.
+
+(ii) Over $W(\overline{\F}_p)$, a fine deformation parameter $u$ of $(E_{\tilde{s}},\iota)$ carries the faithful action of $\Aut(E_{\tilde{s}})/\{\pm 1\}\simeq\mu_e$ by $u\mapsto\zeta_e u$, so the coarse $j$-line has local parameter $u^e$ while the coarse point $[E_{\tilde{s}},\pm A]$ on $X$ has local parameter $u^{h_A}$; the ramification index of $j:X\to\PP^1$ at $[E_{\tilde{s}},\pm A]$ is therefore $e/h_A = w_A$. Choose a second distinct supersingular invariant $\tilde{b}\in W(\overline{\F}_p)$ (which always exists for $p>37$) and set $R=(j-\tilde{s})/(j-\tilde{b})$, cancelling the cuspidal poles on $A$. By \cite[Proposition~5.2.1]{HLLMP}, the inertia orbit lengths of axes above $\tilde{s}$, divided by $w_A$, equal the multiplicities of the components of the $s$-arm $M_s$ to which they specialize; thus the horizontal zero divisor $Z_0$ of $R$ specializes entirely into the smooth locus of the $s$-arm, with $(Z_0\cdot\Gamma_s)=1$ from the unique fixed axis ($h_A=e, w_A=1$). Writing $D$ for the component of multiplicity $m_D=(p+1)/e$ meeting both $A$ (multiplicity $c$) and $\Gamma_s$ (multiplicity $1$, self-intersection $-m_D$), orthogonality of $\divv(R)$ to $M_s$ and to $\Gamma_s$ gives
+\[
+  0 \;=\; \divv(R)\cdot M_s \;=\; pc - c\,v_D(\divv R) \implies v_D(R)=p,
+\]
+\[
+  0 \;=\; \divv(R)\cdot\Gamma_s \;=\; 1 + v_D(R) - m_D\,v_{\Gamma_s}(R) \;=\; (p+1) - \frac{p+1}{e}v_{\Gamma_s}(R) \implies v_{\Gamma_s}(R)=e.
+\]
+Hence $R/p^e$ has vertical order $0$ along $\Gamma_s$, a single simple zero on $\Gamma_s\cap\XX^{\mathrm{sm}}$, and a single simple pole of order $p - e m_D = -1$ at $\Gamma_s\cap D$. Since $j-\tilde{b} = (\tilde{s}-\tilde{b})/(1-R)$ restricts to the nonzero constant $\tilde{s}-\tilde{b}\bmod p$ along $\Gamma_s$, $x_s = (j-\tilde{s})/p^e$ defines a degree-one coordinate on $\Gamma_s\simeq\PP^1$.
+
+(iii) Since $X$ has good reduction at all primes $\ell\ne p$ (where $\XX_{\Z_\ell}$ has a single irreducible smooth special fibre), $v=p$ is the \emph{only} bad place of $X$. Once the arm $s\in\F_p$ of $z$ coincides with that of $y_D$, both $\overline{z}$ and $\overline{y}_D$ factor through $\Gamma_s\cap\XX^{\mathrm{sm}}$ at $v=p$ and through the unique smooth fibre at every $\ell\ne p,q$; Theorem~\ref{thm:off-q-cancel} applies at every $v\ne q$.
+\end{proof}
+
+\section{Third-kind differentials, Cartier uniqueness, and coarse uniformizers}\label{sec:third-kind}
+
+Fix an auxiliary prime $q\ge 5$, $q\ne p$ (in all $35$ levels of \texttt{discs.tex}, $q\equiv 1\pmod p$, so $q\nmid p(p^2-1)$ and $\XX=\XX_{\Z_q}$ is smooth and proper over $\Z_q$).
+
+\begin{theorem}[Integrality, $q$-divisibility for ramified supports, Cartier identification, and \'etale CM discs]\label{thm:third-kind}
+Assume $n_q := \#J_X(\F_q) \equiv \det(I-T_q\mid H^0(\XX_{\F_q},\Omega^1)) \not\equiv 0\pmod q$, and equip $H^1_{\mathrm{dR}}(X_{\Q_q})$ with a $\Z_q$-integral isotropic splitting $W_{\Z_q}$ of the Hodge filtration \textup{(}so $\omega_D$ denotes the normalised third-kind differential of a degree-zero divisor $D\in\operatorname{Div}^0(X_{\Q_q})$ whose cohomology class around $D$ projects into $W_{\Q_q}$\textup{)}.
+\begin{enumerate}
+\item[\textup{(i)}] \emph{($q$-divisibility and integrality without unramifiedness of support points.)} Let $D\in\operatorname{Div}^0(X_{\Q_q})$ be any $\Q_q$-rational divisor \textup{(}allowing points in $\Supp(D)$ to be ramified over $\Q_q$ or over the $j$-line, such as elliptic points or cusps\textup{)}, and let $U(\bar{y})$ be a residue disc of $\XX_{\Z_q}$ with smooth integral uniformizer $\tau$ such that $\bar{y}\notin\Supp(\bar{D})$. Then $\omega_D|_{U(\bar{y})}\in\Z_q[[\tau]]\,d\tau$. If moreover $D$ has degree $0$ in every geometric residue disc of $\XX_{\overline{\F}_q}$, then $\omega_D|_{U(\bar{y})}\in q\Z_q[[\tau]]\,d\tau$.
+\item[\textup{(ii)}] \emph{(Cartier uniqueness over $\F_q$.)} For $D\in\operatorname{Div}^0(X_{\Q_q})$, choose $\bar{f}\in\F_q(\XX_{\F_q})^\times$ with $\divv(\bar{f})=n_q\bar{D}$. Then the reduction $\bar{\omega}_D\in H^0(\XX_{\F_q},\Omega^1(\Supp\bar{D}))$ equals $n_q^{-1}\,d\log\bar{f}$, and is the \emph{unique} rational differential on $\XX_{\F_q}$ with only simple poles, residue divisor $\bar{D}$, and Cartier invariance $\mathcal{C}(\bar{\omega}_D)=\bar{\omega}_D$.
+\item[\textup{(iii)}] \emph{(\'Etale coarse parameter at inner CM centres.)} Let $y_D\in X(\Q)$ be an inner CM centre of discriminant $-D$ ($\chi(-D)= -1$). If $D\in\{3,4\}$, then for \emph{every} prime $q\ge 5$, $q\ne p$, the coarse map $j:\XX_{\Z_q}\to\PP^1_{j,\Z_q}$ is \'etale at $y_D$. If $D\notin\{3,4\}$, then $j:\XX_{\Z_q}\to\PP^1_{j,\Z_q}$ is \'etale at $y_D$ whenever $j(y_D)\not\equiv 0,1728\pmod q$. Across all $35$ levels $41\le p\le 211$ and all $230$ pairs $(q,D)$ in \texttt{Table~1} of \texttt{discs.tex}, $j(y_D)\not\equiv 0,1728\pmod q$ holds for every $D\notin\{3,4\}$; hence $\tau = j - j(y_D)$ is unconditionally a valid $\Z_q$-integral uniformizer on the residue disc of $y_D$ in every single one of the $230$ discs.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(i) Because $\XX$ is smooth over $\Z_q$, every geometric point $\bar{x}\in\XX(\overline{\F}_q)$ (whether or not $j:\XX\to\PP^1$ ramifies at $\bar{x}$) admits a smooth integral parameter $\tau_{\bar{x}}$ on $\XX_{W(\overline{\F}_q)}$ vanishing at $\bar{x}$. Let $K^{\mathrm{unr}}=\operatorname{Frac}W(\overline{\F}_q)$. Suppose first that $D$ has degree $0$ in every geometric residue disc; decomposing $D$ by geometric residue discs, on each disc $U(\bar{x})$ write $D|_{U(\bar{x})} = A_+ - A_-$ where $A_+,A_-$ are effective divisors of the same degree $d$ stable under $\operatorname{Gal}(\overline{\Q}_q/K^{\mathrm{unr}})$. Even when individual points $P\in A_\pm$ lie in ramified extensions of $K^{\mathrm{unr}}$, the monic polynomial $\prod_{P\in A_+}(\tau_{\bar{x}}-\tau_{\bar{x}}(P)) = \tau_{\bar{x}}^d\bigl(1 + \sum_{k=1}^d a_k\tau_{\bar{x}}^{-k}\bigr)$ has coefficients $a_k\in K^{\mathrm{unr}}$ of strictly positive $q$-adic valuation; because $K^{\mathrm{unr}}$ is unramified over $\Q_q$, $v_q(a_k)\in\Z_{>0}$, so $a_k\in q W(\overline{\F}_q)$! Since $m - v_q(m)\ge 1$ for all $m\ge 1$ ($q\ge 5$), $\log\bigl(1+\sum_{k=1}^d a_k\tau_{\bar{x}}^{-k}\bigr)\in q W(\overline{\F}_q)[[1/\tau_{\bar{x}}]]$, so all divided power sums $m^{-1}\sum_{P\in A_+}\tau_{\bar{x}}(P)^m$ lie in $q W(\overline{\F}_q)$. By the integral B\'ezout/Hodge projection construction of $\omega_D$ \cite[Lemmas~2.3--2.5 and Proposition~2.6]{Jaswal}, subtracting $A_-$ cancels the constant integration term on $U(\bar{x})$ and makes every local Mittag-Leffler principal part and $W_{\Z_q}$-projection divisible by $q$, so $\omega_D|_{U(\bar{y})}\in q W(\overline{\F}_q)[[\tau]]\,d\tau \cap \Q_q[[\tau]]\,d\tau = q\Z_q[[\tau]]\,d\tau$.
+
+For general $D\in\operatorname{Div}^0(X_{\Q_q})$ with $\bar{y}\notin\Supp(\bar{D})$, since $n_q$ kills $J_X(\F_q)$, $n_q\bar{D}=\divv(\bar{f})$ for some $\bar{f}\in\F_q(\XX_{\F_q})^\times$. Lifting the reduced pole support of $\bar{f}$ horizontally to an ample divisor $\mathcal{A}$ on $\XX$ supported on the discs of $\Supp(\bar{D})$ with $H^1(\XX_{\F_q},\OO(\bar{\mathcal{A}}))=0$, cohort surjectivity $H^0(\XX,\OO(\mathcal{A}))\twoheadrightarrow H^0(\XX_{\F_q},\OO(\bar{\mathcal{A}}))$ yields $f\in\Q_q(X)^\times$ reducing to $\bar{f}$ whose zeros and poles all specialize inside $\Supp(\bar{D})$ \cite[Lemma~2.8]{Jaswal}. Thus $D_1 := n_q D - \divv(f)$ has degree $0$ in every geometric residue disc, and $f$ is a unit on $U(\bar{y})$. Normalisation gives $\omega_{\divv(f)} = df/f$, so $n_q\omega_D = \omega_{D_1} + df/f$. Since $\omega_{D_1}|_{U(\bar{y})}\in q\Z_q[[\tau]]\,d\tau$, $(df/f)|_{U(\bar{y})}\in\Z_q[[\tau]]\,d\tau$, and $n_q\in\Z_q^\times$, we obtain $\omega_D|_{U(\bar{y})}\in\Z_q[[\tau]]\,d\tau$ and $\bar{\omega}_D = n_q^{-1}d\log\bar{f}$ on $U(\bar{y})$ (hence globally on $\XX_{\F_q}$).
+
+(ii) Clearly $\mathcal{C}(d\log\bar{f})=d\log\bar{f}$ and $\operatorname{Res}(n_q^{-1}d\log\bar{f}) = n_q^{-1}\divv(\bar{f})=\bar{D}$. Any two $\F_q$-rational logarithmic-pole differentials with the same residue divisor differ by an element of $H^0(\XX_{\F_q},\Omega^1)^{\mathcal{C}=1}$. Over the prime field $\F_q$, the Cartier operator $\mathcal{C}$ is $\F_q$-linear and satisfies $\mathcal{C} = T_q^*$ on $H^0(\XX_{\F_q},\Omega^1)$ (since $\bar{F}\circ\bar{V}=q=0$ and $T_q = \bar{F}+\bar{V}$ mod $q$). By Eichler--Shimura, $\det(I-T_q\mid H^0(\XX_{\F_q},\Omega^1))\equiv n_q\not\equiv 0\pmod q$, so $I-\mathcal{C}$ is invertible on $H^0(\XX_{\F_q},\Omega^1)$ (note that one must combine full $\operatorname{Gal}(\overline{\F}_q/\F_q)$-orbits into $\F_q$-rational divisors before invoking uniqueness, as $\mathcal{C}$ is only semilinear over extensions $\F_{q^r}$).
+
+(iii) On the smooth curve $\XX_{\overline{\F}_q}$ ($q\ge 5, q\ne p$), the ramification index of $j:\XX_{\overline{\F}_q}\to\PP^1_{\overline{\F}_q}$ at a marked point $[(\bar{E},\pm A)]$ is $\#\Aut_{\overline{\F}_q}(\bar{E})/\#\Aut_{\overline{\F}_q}(\bar{E},\pm A)$. For $q\ge 5$, $\#\Aut_{\overline{\F}_q}(\bar{E})$ equals $6$ if $j(\bar{E})=0$, $4$ if $j(\bar{E})=1728$, and $2$ otherwise (even if $\bar{E}$ is supersingular at $q$, extra quaternion endomorphisms have degree $>1$). When $D\in\{3,4\}$, $E_{y_D}$ has $j=0$ or $1728$ in characteristic zero, $\Aut_{\overline{\Q}}(E_{y_D}) = \OO_{-D}^\times$, and the inner Cartan axis $\pm A$ is generated by $\OO_{-D}/p$, so $\OO_{-D}^\times$ commutes with $A$ on $E_{y_D}[p]$. By prime-to-$q$ torsion specialization, $\Aut_{\overline{\F}_q}(\bar{E}_{y_D}) = \Aut_{\overline{\Q}}(E_{y_D})$ stabilizes $\pm A$, giving ramification index $6/6=1$ ($D=3$) or $4/4=1$ ($D=4$). When $D\notin\{3,4\}$ and $j(y_D)\not\equiv 0,1728\pmod q$, $\#\Aut_{\overline{\F}_q}(\bar{E}_{y_D})=2=\#\Aut_{\overline{\F}_q}(\bar{E}_{y_D},\pm A)$, giving ramification index $1$. Exhaustive arithmetic evaluation in \texttt{audit\_repo\_low35.py} confirms $j(y_D)\not\equiv 0,1728\pmod q$ for all $D\notin\{3,4\}$ across all $230$ discs.
+\end{proof}
+
+\section{Rank-deficient $\Z_q$-projection and non-ordinary Hodge splittings}\label{sec:rank-def}
+
+Among the $35$ levels $41\le p\le 211$, two structural phenomena go beyond the basic full-rank ordinary setup of \cite{Zheng}:
+(A)~at $p\in\{109,173\}$, $T_q\bmod q$ has nontrivial kernel on $H^0(\XX_{\F_q},\Omega^1)$ (non-ordinary Jacobian at $q$), although $\det(I-T_q)\not\equiv 0\pmod q$; and
+(B)~at $p\in\{163,173,179,181\}$, the available rational CM divisor classes fail to span the full dual lattice $\Lambda = H^0(\XX_{\Z_q},\Omega^1)^\vee$ under $\kappa = q^{-1}\log_{J_X}$, missing a $1$- or $2$-dimensional Hecke direct summand.
+
+\begin{theorem}[Non-ordinary splittings and exact $\Z_q$-idempotent elimination]\label{thm:projected}
+Let $p>37$ and $q\ge 5$, $q\equiv 1\pmod p$, with $n_q=\#J_X(\F_q)\not\equiv 0\pmod q$. Set $M = J_X(\Q)\otimes\Z_q$, $V = M[1/q]$, and $\Lambda = H^0(\XX_{\Z_q},\Omega^1)^\vee$.
+\begin{enumerate}
+\item[\textup{(i)}] \emph{(Rosati symmetry, non-ordinary integral Hodge splitting, and Hecke orthogonality.)} Every prime-to-$p$ Hecke correspondence $T_n$ ($(n,p)=1$) on $X=X_{\mathrm{ns}}^+(p)$ is symmetric ($\tau^*T_n=T_n$), hence Rosati-self-adjoint ($T_n^\vee=T_n$) on $J_X$. Suppose the integral Hecke algebra $\mathbb{T}_{\Z_q}\subset\End(\Lambda)$ makes $\Lambda$ a free $\mathbb{T}_{\Z_q}$-module of rank $1$ \textup{(}for example, when some $S\in\mathbb{T}_{\Z}$ has squarefree characteristic polynomial on $H^0(\XX_{\F_q},\Omega^1)$, by Nakayama's lemma\textup{)}. Then without assuming invertibility of $T_q\bmod q$, the Hodge filtration of $H^1_{\mathrm{dR}}(\XX_{\Z_q}/\Z_q)$ admits a $\Z_q$-integral, $\mathbb{T}_{\Z_q}$-stable, cup-product-isotropic splitting $W_{\Z_q}$ \cite[Lemmas~2.1--2.2]{Jaswal}, and the resulting $q$-adic cyclotomic Coleman--Gross height pairing $h:V\times V\to\Q_q$ satisfies $h(T A, B) = h(A, T B)$ for all $T\in\mathbb{T}_{\Q_q}$. In particular, for any idempotent $R=R^2\in\mathbb{T}_{\Z_q}$ and $E=1-R$, the summands $RV$ and $EV$ are \emph{exactly orthogonal} under $h$: $h(RV,EV)=0$.
+\item[\textup{(ii)}] \emph{(Centralizer automatic membership under simple Hecke spectrum.)} Suppose $S\in\mathbb{T}_\Q$ has simple spectrum on an isogeny factor $A_f$ of $J_X$ over $\Q$ \textup{(}so $\mathbb{T}_\Q|_{A_f}\simeq\prod_j K_j$ has $\Q$-dimension $\dim A_f$\textup{)}. Then every $\Q$-endomorphism of $J_X$ commuting with $\mathbb{T}$ — in particular every angular operator $U_r$ — satisfies $U_r|_{A_f}\in\mathbb{T}_\Q|_{A_f}$. Consequently, for any $\Z_q$-idempotent $E\in\mathbb{T}_{\Z_q}$ supported on $A_f$, the action of $U_r$ on $EV\subset J_X(\Q)\otimes\Q_q$ is given by the \emph{exact same} element of $E(\mathbb{T}_{\Z_q})$ as its action on $E\Lambda$.
+\item[\textup{(iii)}] \emph{(Exact $\Z_q$-kernel lifting from a mod-$q$ unit maximal minor.)} Let $U_{r_1},\dots,U_{r_n}$ ($r_i\in\mathcal{R}_p\setminus\{0\}$, so $F_{r_i}=m C$ is purely cuspidal and $t_{r_i}=t_0$ is constant) be pure-cusp angular correspondences, and let $E = 1-R \in \mathbb{T}_{\Z_q}$ be a $\Z_q$-idempotent of rank $d_E\in\{1,2\}$ on which $\mathbb{T}_{\Z_q}$ is generated over $\Z_q$ by $S|_E$ with simple spectrum mod $q$ \textup{(}so $E(\mathbb{T}_{\Z_q})\simeq\Z_q[X]/(f(X))$ is free of $\Z_q$-rank $d_E$, and $U_{r_i}|_{E\Lambda}$ has exact coordinates $(u_{i,1},\dots,u_{i,d_E})\in\Z_q^{d_E}$ in the power basis $1,S,\dots,S^{d_E-1}$\textup{)}. Form the $(1+d_E)\times n$ matrix over $\Z_q$:
+\[
+  B \;=\; \begin{pmatrix}
+    1 & 1 & \cdots & 1\\
+    u_{1,1} & u_{2,1} & \cdots & u_{n,1}\\
+    \vdots & \vdots & \ddots & \vdots\\
+    u_{1,d_E} & u_{2,d_E} & \cdots & u_{n,d_E}
+  \end{pmatrix} \;\in\; \mathrm{M}_{(1+d_E)\times n}(\Z_q).
+\]
+Assume that $\operatorname{rank}_\Q J_X(\Q)\le g$, that $\kappa(RM)=R\Lambda$ \textup{(}if $EV=0$ this requires $\operatorname{rank}_{\Z_q}RM = g-d_E$, verified when $\operatorname{rank}J_X(\Q)\le g-d_E$; if $d_E=1$ and $\operatorname{rank}J_X(\Q)\le g$, it suffices either that $EV\ne 0$ via a nonzero mixed height on $E$, as at $p=179$, or that $\kappa:M\xrightarrow{\sim}\Lambda$ is already an isomorphism with only the second mixed-height orbit missing $E$, as at $p\in\{163,173,181\}$\textup{)}, and that $h(A,B)=q\,\beta_R(\kappa A,\kappa B)$ on $RM$ with $\beta_R:R\Lambda\times R\Lambda\to\Z_q$ integral.
+
+If $\bar{B} = B\bmod q \in \mathrm{M}_{(1+d_E)\times n}(\F_q)$ has a nonzero $(1+d_E)\times(1+d_E)$ minor in $\F_q^\times$, then every vector $\bar{a}\in\ker_{\F_q}(\bar{B})\subset\F_q^n$ lifts to $\tilde{a}\in\ker_{\Z_q}(B)\subset\Z_q^n$, and for any second rational point $z\ne y$ in the same good-$q$ disc and same bad-$p$ component as $y$, one common $s\in\F_q$ satisfies
+\[
+  \bar{a}\cdot(\bar{\nu} - \bar{H}_R) + s\,(\bar{a}\cdot\bar{Q}_R) \;=\; 0 \qquad\text{for all }\bar{a}\in\ker_{\F_q}(\bar{B}).
+\]
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(i) For $(n,p)=1$, a cyclic $n$-isogeny $\phi:E\to E'$ transports $\pm A$ to $\pm \phi[p]A\phi[p]^{-1}$, and the dual $\hat{\phi}:E'\to E$ satisfies $\hat{\phi}[p]=n\phi[p]^{-1}$, whose conjugation action on $\pm\phi[p]A\phi[p]^{-1}$ cancels the scalar $n$ and recovers $\pm A$. Thus $T_n=\tau^*T_n$ and $T_n^\vee=T_n$. When $\Lambda$ is free of rank $1$ over $\mathbb{T}_{\Z_q}$, the Hodge exact sequence $0\to H^0(\XX_{\Z_q},\Omega^1)\to H^1_{\mathrm{dR}}(\XX_{\Z_q})\to\Lambda\to 0$ splits as a sequence of $\mathbb{T}_{\Z_q}$-modules because $\Lambda\simeq\mathbb{T}_{\Z_q}$ is projective; modifying a $\mathbb{T}_{\Z_q}$-linear section $\sigma_0:\Lambda\to H^1_{\mathrm{dR}}$ by $\sigma = \sigma_0 - \frac{1}{2}\iota\circ\psi$ (where $2\in\Z_q^\times$ and $\psi:\Lambda\to\Lambda^\vee=H^0(\Omega^1)$ represents the alternating cup product $\langle\sigma_0(\cdot),\sigma_0(\cdot)\rangle$, which is $\mathbb{T}_{\Z_q}$-linear because $T_n^\vee=T_n$ is symplectic-adjoint on $H^1_{\mathrm{dR}}$) yields an isotropic $\mathbb{T}_{\Z_q}$-stable $\Z_q$-complement $W_{\Z_q}=\sigma(\Lambda)$ without ever invoking $T_q^{-1}\bmod q$ \cite[Lemmas~2.1--2.2]{Jaswal}. Because $T_n^* W_{\Q_q}\subseteq W_{\Q_q}$, we have $T_n^*\omega_D = \omega_{T_n^* D}$ identically (no holomorphic discrepancy), so $h_q(T_n A,B)=h_q(A,T_n B)$, while $h_v(T_n A,B)=h_v(A,T_n B)$ holds at all $v\ne q$ by functoriality of N\'eron symbols. Hence every idempotent $R\in\mathbb{T}_{\Z_q}$ satisfies $h(RA,(1-R)B)=h(A,R(1-R)B)=0$.
+
+(ii) In characteristic zero, the tangent representation $\End_\Q(A_f)\otimes\Q \hookrightarrow \End_\Q(H^0(A_f,\Omega^1))$ is injective. Under the simple-spectrum hypothesis, $K=\mathbb{T}_\Q|_{A_f}\subset\End_\Q(A_f)\otimes\Q$ is a commutative semisimple $\Q$-algebra of dimension $\dim_\Q H^0(A_f,\Omega^1)$, making $H^0(A_f,\Omega^1)$ a free $K$-module of rank $1$. The centralizer of $K$ in $\End_\Q(K)$ is $\End_K(K)=K$; by injectivity of the tangent representation, any endomorphism of $A_f$ commuting with $K$ lies in $K$.
+
+(iii) Choose an integer $\Z$-basis $\{Z^{(1)},\dots,Z^{(n-1)}\}$ of the primitive integer trace-zero kernel $\{\alpha\in\Z^n : \sum_{i=1}^n \alpha_i = 0\}$ (e.g.\ $Z^{(k)} = U_{r_{k+1}}-U_{r_1}$). For each $Z^{(k)}$, $F_{Z^{(k)}}=0$ and $Z^{(k)}(C)=0$, so $D_{Z^{(k)}} = -2 Z^{(k)}(y)$ has degree $0$, off-$q$ cancellation holds by Theorem~\ref{thm:off-q-cancel}, and in $\Q_q$:
+\[
+  \int_y^z \omega_{D_{Z^{(k)}}} - \int_y^z \omega_{Z^{(k)}(z-y)} \;=\; h(P, [D_{Z^{(k)}}]) - h(P, Z^{(k)} P),\qquad P=[z-y].
+\]
+Because $\bar{B}$ has full row rank $1+d_E$ over $\F_q$, $B:\Z_q^n\to\Z_q^{1+d_E}$ is split surjective over $\Z_q$, so $\ker_{\Z_q}(B)\twoheadrightarrow\ker_{\F_q}(\bar{B})$. Given $\bar{a}\in\ker_{\F_q}(\bar{B})$, pick a lift $\tilde{a}\in\ker_{\Z_q}(B)$. Its first row equation $\sum_{i=1}^n \tilde{a}_i = 0$ in $\Z_q$ expresses $\tilde{Z}:=\sum_{i=1}^n\tilde{a}_i U_{r_i} = \sum_{k=1}^{n-1} c_k Z^{(k)}$ with $c_k\in\Z_q$. Taking the $\Z_q$-linear combination of the $n-1$ identities in $\Q_q$ and noting $[D_{\tilde{Z}}] = -2\tilde{Z}[y - C/\deg C]$ in $V = J_X(\Q)\otimes\Q_q$, rows $2,\dots,1+d_E$ of $B\tilde{a}^{\mathsf{t}}=0$ state that $\tilde{Z}|_{E\Lambda}=0$ in $E(\mathbb{T}_{\Z_q})$. By (ii), $E\tilde{Z}=0$ on $V$, so $E[D_{\tilde{Z}}]=0$ and $E\tilde{Z}P=0$ \emph{identically in $V$}. By (i), $h(RV,EV)=0$, so
+\[
+  h(P,[D_{\tilde{Z}}]) - h(P,\tilde{Z}P) \;=\; h(RP, R[D_{\tilde{Z}}]) - h(RP, R\tilde{Z}(RP)) \;=\; q\,\beta_R(\kappa RP, R d_{\tilde{Z}}') - q\,\beta_R(\kappa RP, (\kappa RP)R\tilde{Z}).
+\]
+On the left-hand side, each $\omega_{Z^{(k)}(z-y)}\in q\Z_q[[\tau]]\,d\tau$ by Theorem~\ref{thm:third-kind}(i); writing $\tau(z)=qu\ne 0$ ($u\in\Z_q$), for every $m\ge 0$ we have $v_q\bigl((qu)^m/(m+1)\bigr)\ge 0$ (as $q\ge 5$ implies $v_q(m+1)\le m$ for $m\ge 0$), so $\tau(z)^{-1}\int_y^z\omega_{Z^{(k)}(z-y)}\in q\Z_q$ even when $q\mid u$ ($\bar{u}=0$). Dividing the $\Z_q$-linear identity in $\Q_q$ by $\tau(z)=qu$ and then reducing modulo $q$, every remaining coefficient is $\Z_q$-integral, so the reduction depends only on $\tilde{a}\bmod q = \bar{a}$, giving $\bar{a}\cdot(\bar{\nu}-\bar{H}_R)+\bar{u}(\bar{a}\cdot\bar{Q}_R)=0$ in $\F_q$ with $s=\bar{u}$.
+\end{proof}
+
+\begin{remark}[Canonical mod-$q$ invariance under choice of $\Z_q$-integral isotropic Hodge splitting]\label{rem:hodge-invariance}
+Any two $\Z_q$-integral isotropic splittings $W_{\Z_q},W'_{\Z_q}$ of $H^1_{\mathrm{dR}}(\XX_{\Z_q}/\Z_q)$ \textup{(}for example, the unit-root Frobenius splitting on ordinary blocks versus a cyclic Hecke-generator splitting on all blocks\textup{)} differ by a symmetric $\Z_q$-bilinear form $\Psi:\Lambda\times\Lambda\to\Z_q$. Because $n_q\in\Z_q^\times$ implies $\log_{J_X}(A)=q\kappa(A)\in q\Lambda$ for all $A\in M$, shifting $W_{\Z_q}\mapsto W'_{\Z_q}$ changes $\omega_D$ by $\Psi(\log_{J_X}[D],\cdot)\in q H^0(\XX_{\Z_q},\Omega^1)$ \textup{(}leaving $\bar{\omega}_D$ and the reduced jet vector $\bar{\nu}\in\F_q^n$ strictly invariant\textup{)} and changes the global Coleman--Gross height pairing $h_W(A,B)$ by $\Psi(\log_{J_X}A,\log_{J_X}B) = q^2\Psi(\kappa A,\kappa B)\in q^2\Z_q$ \textup{(}leaving $\bar{\beta} = (q^{-1}h_W)\bmod q$ strictly invariant and recoverable purely from off-$q$ Arakelov intersections on balanced disc-zero CM pairs $B_q Y_a$, where $h_{q,W}\in q^2\Z_q$ by \cite[Corollary~2.7]{Jaswal}\textup{)}.
+\end{remark}
+
+\begin{remark}[Two-block variant at $p=173$ and truncation-ambiguity variant at $p=193$]
+At $p=173, q=347$, two rank-one Hensel blocks ($E_{321}$, missing from the mixed logarithm pair, and $E_{174}$, the unique non-ordinary root of $T_{347}\bmod 347$) are annihilated simultaneously: the $3\times 5$ matrix $\bar{B}$ imposing trace zero and vanishing on both rank-one blocks has leading $3\times 3$ minor $209\not\equiv 0\pmod{347}$, so Theorem~\ref{thm:projected}(iii) applies verbatim with $E=E_{321}+E_{174}$. At $p=193, q=773$, the logarithm and height matrices have full rank $g=1473$, and the second row of $\bar{B}$ instead kills the $1$-dimensional truncation kernel $\ker L_{17}(I-T_{773})$ shared by a single candidate third-kind differential across the four columns $(U_{13},U_{47},U_{94},U_0)$; here only mod-$q$ annihilation is needed because $E=0$.
+\end{remark}
+
+\section{Resulting de-conditionalization of \texttt{discs.tex} ($41\le p\le 211$)}
+
+Combining Proposition~2.1 and Lemmas~2.2--2.3 of \texttt{units.tex} with Theorems~\ref{thm:Ur-fixed}, \ref{thm:off-q-cancel}, \ref{thm:hllmp-bridge}, \ref{thm:third-kind}, and~\ref{thm:projected} above reduces \texttt{Hypothesis~3.1} (\texttt{hyp:disc-inputs}) of \texttt{discs.tex} purely to \emph{finite level-specific arithmetic certificates} (no abstract geometric, bad-prime intersection, ramified third-kind, or rank-deficient lifting hypotheses remain):
+\begin{enumerate}
+\item \textbf{Finite localization transcript:} Full-fibre enumeration of marked reductions at the chosen good prime(s) $q$ and (for $67\le p\le 211$) the rational supersingular arm polynomial evaluations at $v=p$, certifying that every surviving global Kummer tuple lands in one of the $230$ inner CM discs (and on the same smooth leaf at $v=p$, or within the enumerated component-difference set at $p\in\{41,61\}$).
+\item \textbf{Modular rank certificate:} An interval-arithmetic check $L(f,1)\ne 0$ or $L'(f,1)\ne 0$ on each rational newform orbit of $J_{\mathrm{ns}}^+(p)$ (yielding $\operatorname{rank}J_X(\Q)\le g$ by Gross--Zagier--Kolyvagin in the modular Chabauty form of \cite[Appendix, Proposition~8]{DLF}), together with $\det(I-T_q)\not\equiv 0\pmod q$ and squarefreeness of the separating Hecke polynomial on the omitted block $E$ (or full space).
+\item \textbf{Finite height and Cartier evaluation transcript:} Exact evaluation of the reduced CM logarithms, the mixed CM Arakelov intersection numbers (horizontal ideal-norm sieve plus vertical regular-model Schur complement at $v=p$) reconstructing $\bar{\beta}_R$, and the cusp-expansion/Cartier polynomial identities certifying the reduced third-kind differential jets $\bar{\nu}$, feeding into the terminal verification \texttt{replay/sixty/low/check.py} (all $35$ levels, $230$ centres verified).
+\end{enumerate}
+
+\begin{thebibliography}{99}
+\bibitem{DLF} N. Dogra and S. Le Fourn, \emph{Quadratic Chabauty for modular curves and modular forms of rank one}, Math.\ Ann.\ \textbf{380} (2021), 393--448.
+\bibitem{EP} B. Edixhoven and P. Parent, \emph{Semistable reduction of modular curves associated with maximal subgroups in prime level}, Doc.\ Math.\ \textbf{26} (2021), 231--269.
+\bibitem{HLLMP} S. Hashimoto, G. M. Lido, D. Lombardo, N. Mascot and P. Parent, \emph{Equationless quadratic Chabauty for non-split Cartan modular curves}, arXiv:2608.10919v2, 2026.
+\bibitem{Jaswal} M. Jaswal, \emph{The rational points of the non-split Cartan modular curve of level 121}, arXiv:2611.25183v1, 2026.
+\bibitem{KM} N. M. Katz and B. Mazur, \emph{Arithmetic moduli of elliptic curves}, Annals of Mathematics Studies \textbf{108}, Princeton Univ.\ Press, 1985.
+\bibitem{Zheng} Project working note, \emph{A finite criterion for quadratic Chabauty on Cartan curves and the rational points at level 71}, repository commit \texttt{e713c3f}, 2026.
+\end{thebibliography}
+
+\end{document}

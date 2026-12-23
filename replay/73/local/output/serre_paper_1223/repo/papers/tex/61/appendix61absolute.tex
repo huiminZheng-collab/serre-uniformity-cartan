@@ -1,0 +1,196 @@
+\section{Absolute readings without a reference point}\label{app:abs61}
+This appendix gives a further check on the single-good-prime
+sieve. None of the arguments in the main proof relies on it.
+We use the norm convention of Section~\ref{sec:global61}.
+\begin{proposition}\label{prop:absolute61}
+Let $p\ge5$ be prime, and let $E:y^2=x^3+ax+b$ over
+$\mathbf F_{p^2}$ have $p^2$-power Frobenius equal to $[-p]$.
+Put
+\[
+ B_E=[x^{p-2}](x^3+ax+b)^{(p-1)/2}.
+\]
+Use any lift of the equation to the unramified quadratic ring,
+$T=x^{-1/2}\sim-x/y$, and $\pi^{p^2-1}=p$. For leading labels
+$\alpha,\beta\in\mathbf F_{p^2}$, the Weil pairing satisfies
+\[
+ \frac{e_p(P_\alpha,P_\beta)-1}{\pi^{p+1}}
+    \equiv \pm B_E^p(\alpha^p\beta-\alpha\beta^p)\pmod\pi ,
+\]
+with a common sign depending on convention. In particular,
+for $i^2=\nu$ a fixed nonsquare in $\mathbf F_p$ and a fixed
+pairing $\zeta$, set $\delta=(\zeta-1)/\pi^{p+1}\bmod\pi$.
+As above $d_E$ is defined by the form
+$d_E\alpha^{p+1}$ in leading coordinates. Then
+\[
+            d_E=\pm 2iB_E^p/\delta.
+\]
+\end{proposition}
+\begin{proof}
+Work first in the special fibre. Put
+$D(T)=1+aT^4+bT^6$ and write $D(T)^{-1/2}=\sum c_jT^j$.
+Through degree $p+1$ these coefficients agree with those of
+$D(T)^{(p-1)/2}$, since the ratio is $1+O(T^{4p})$.
+Thus $c_{p-1}=0$ by supersingularity and $c_{p+1}=B_E$.
+The rational function
+\[
+ f=-y\sum_{j=0}^{(p-3)/2}c_{2j} x^{(p-3)/2-j}
+     =T^{-p}-B_E T+O(T^3)
+\]
+has no other poles. Consequently $df=-B_E\,dx/(2y)$, as
+$df$ is regular and $dx/(2y)$ starts with $dT$. In particular
+$B_E\ne0$, since $df=0$ would make $f$ a $p$th power with a
+$p$th root having a single simple pole.
+
+Use the group-scheme Weil pairing, given by the character
+of translation on a trivialization of $[p]^*\mathcal O((Q)-(O))$
+for $Q\in E[p]$. Equivalently, if this pulled-back divisor is
+$\operatorname{div}(g)$, the pairing against $P$ is
+$g(X+P)/g(X)$ or its inverse. This description works also over
+the dual numbers: the ratio is a global unit since $[p]P=O$,
+and it is the descent character of the trivialized bundle.
+Here we use the identification $E\simeq\Pic^0(E)$ by
+$Q\mapsto[(Q)-(O)]$ and Cartier duality for $[p]$.
+Equivalently the character definition and the usual generic
+Weil pairing agree up to a fixed convention on the generic fibre
+of a lift and hence, by finite flatness, on its special fibre.
+Take $T(Q)=\epsilon$, $\epsilon^2=0$. The local equation for the
+pulled-back divisor at $O$ is
+\[
+     1-\epsilon/[p](T)=1+\epsilon T^{-p^2}.
+\]
+It is therefore the divisor of $g=1+\epsilon f^p$, since the two
+equations differ by a unit and $[p]^{-1}(O)$ is supported at $O$.
+For $T(P)=U$ in the ring $\mathbf F_{p^2}[U]/(U^{p^2})$, evaluate
+at the generic $X$. Invariance of $dx/(2y)$ gives
+\[
+ f(X+P)-f(X)=-B_EU+O(U^2).
+\]
+The coefficient of $\epsilon$ in the translation ratio is the
+$p$th power of this difference.
+
+The lowest nonconstant homogeneous part of the pairing in
+$U,V$ is additive in both variables and alternating. In degrees
+at most $p+1$ the truncations $U^{p^2}=V^{p^2}=0$ impose no
+relations, so the only possible term is a multiple of
+$U^p V-UV^p$. The preceding calculation of the coefficient
+linear in $V$ gives the multiple $\pm B_E^p$. The pairing lifts
+over the unramified ring on the finite flat $p$-torsion.
+In its formal expansion, coefficients zero in the special
+fibre in these degrees are divisible by $p$, of $\pi$-order
+$p^2-1>p+1$. Substituting $U/\pi\equiv\alpha$,
+$V/\pi\equiv\beta$ proves the congruence.
+
+For an adapted basis the labels are $\alpha,\pm i\alpha$ and
+$d_E=1/\alpha^{p+1}$. This gives the asserted formula, since
+$\delta\ne0$ for a primitive $p$th root.
+\end{proof}
+
+At $p=61$ the three coefficients $B_E$ at $s=50,41,9$ are
+$54,53,15$, respectively. Dividing by $54$ gives $1,36,24$,
+the three relative norm scales using $s=50$ as reference. The calculation in
+\path{codex61_global/optional/absolute61.py} also checks the differential
+identity for $f$ explicitly.
+
+\paragraph{Absolute readings.}
+Now restrict to $E$ defined over $\F_p$ and put $b_E=B_E$,
+so $B_E^p=b_E$. Fix the pairing $\zeta_p$ and put
+$\xi=(\zeta_p-1)/\pi^{p+1}\bmod\pi$. The cyclotomic equation
+gives $\xi^{p-1}=-1$. Let $\iota^2=\nu$ for the nonsquare $\nu$
+used to define the norm form. A Cartan-adapted basis has
+leading labels $\alpha,\pm\iota\alpha$, since an identification
+of the two multiplication Cartans differs from the usual one
+by multiplication and possibly conjugation. Its norm scaling
+is $d=1/\alpha^{p+1}$, so Proposition~\ref{prop:absolute61} gives
+$d\,\xi=\pm 2\iota b_E$.
+
+Let $k$ be even with $2\le k\le p-3$, put $r=p-1-k$,
+$m=(p+1)r$ and assume $B_r\not\equiv0\bmod p$, with
+$B_r$ the Bernoulli number. In the global unit line of
+Section~\ref{sec:global61} consider the class
+$V_k=\prod_{i=1}^{(p-1)/2}\eta_i^{e_i}$. In the truncated
+ring of Lemma~\ref{lem:badlabel61}, writing $w$ for the
+class of $\pi$, the coefficient of degree $m$ in its logarithmic
+derivative $wV'_k/V_k$ is $-B_r\xi^r/r!$.
+To see this, first cancel the common factors by dividing every
+$\eta_i$ by $\eta_1$. As a power series in $z=\zeta_p-1$ the
+resulting ratio is a unit. Put $t=\log(1+z)$ formally through
+degree $r$. With $\eta_i=(1-e^{it})(1-e^{-it})$, where $i$
+denotes the integer index, one has
+\[
+ t\frac{d}{dt}\log(\eta_i/\eta_1)
+    =2\sum_{\substack{2\le j\le r\\ j\ {\rm even}}}
+      \frac{B_j}{j!}(i^j-1)t^j+O(t^{r+1}).
+\]
+All coefficients used here are $p$-integral. Weighted summation
+kills the terms below $r$ modulo $p$, and
+$\sum e_i i^r\equiv-1/2\bmod p$. Finally
+$z=\xi w^{p+1}+\cdots$ and $p+1\equiv1\bmod p$, giving the
+asserted coefficient.
+
+Consequently, whenever the global unit argument writes
+$W_k(P)=V_k^{a_k}$ modulo $p$th powers, comparison with
+$-d^k\Gamma_k(j)$ gives the absolute formula
+\[
+ \boxed{\displaystyle
+ a_k=-\left(4\nu b_E^2\right)^{k/2}
+          \frac{(p-1-k)!}{B_{p-1-k}}\,\Gamma_k(j)
+                 \pmod p .}
+\]
+In particular $\xi$ has disappeared. For $p=61,\nu=2$ the
+script \path{codex61_beta/optional/absolute.py} obtains
+$1362,27,6$ matches at $367$ for successive columns $2,6,10$
+without any calibration data. The Miller-function derivation in the
+accompanying files is independent of the group-scheme calculation here. The six pairs remain exactly the
+same when all eleven eligible columns in the stored table are
+compared.
+
+\subsection{Three calibrated polynomials suffice geometrically}
+
+For each of the five models use the coefficient $B_{E_s}$ of
+Proposition~\ref{prop:absolute61} and put
+\[
+     P_{s,k}=(B_{E_s}^p)^kG_{s,k},\qquad k=2,6,10.
+\]
+For the three rational models these are the absolute readings
+up to nonzero column constants. For all five we regard them as
+polynomials over $\F_{61^2}$ on the parameter lines of
+Theorem~\ref{thm:immersion}.
+
+\begin{proposition}
+The map to $\mathbf A^3$ given by $(P_{s,2},P_{s,6},P_{s,10})$
+on the disjoint union of these five lines is a closed immersion.
+None of the three coordinate projections to $\mathbf A^2$
+is injective even on the rational parameters of the rational lines.
+\end{proposition}
+\begin{proof}
+The first coordinate is cubic on every line, so the map is
+finite. Put $f_k=P_{s,k}(X)-P_{t,k}(Y)$, first dividing by
+$X-Y$ if $s=t$. We test the resultants in $Y$ of $f_2$ with
+$f_6$ and $f_{10}$. The degree bounds in $X$ are $42,66$ as
+before. The leading coefficients in $Y$ are nonzero constants.
+The program \path{affine61.py} uses $69$ distinct arguments
+for interpolation. The degrees are $12,20$ on the same line
+and $21,33$ on distinct lines. On the fifteen unordered pairs
+the gcd is one with just one exception. With $s=9,t=50$
+it is $X+54$. At the resulting $X=7$ we obtain
+\[
+ \gcd(f_2(7,Y),f_6(7,Y))=Y+30,\quad
+ \gcd(f_2(7,Y),f_{10}(7,Y))=Y+26 .
+\]
+Thus there is no common solution. As in
+Theorem~\ref{thm:immersion}, the divided diagonal also excludes
+a zero tangent vector, proving the first assertion.
+
+For the second, the following table gives equal projected
+values on the two lines $9$ and $41$, respectively.
+\[
+ \begin{array}{c|r|r|c}
+ k\text{ retained}&H_9&H_{41}&\text{common pair}\\\hline
+ 2,6&59&0&(14,47)\\
+ 2,10&49&53&(14,49)\\
+ 6,10&39&25&(16,21)
+ \end{array}
+\]
+These examples establish minimality only among projections
+of this particular triple.
+\end{proof}

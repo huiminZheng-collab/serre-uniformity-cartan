@@ -1,0 +1,30 @@
+level 73 q 293 rows 211 Hecke 193 Brandt 6 joint 199 intersection 0
+Brandt column indices (zero based) [0, 1, 2, 3, 14, 15] unit determinant 54 last selected index 223 held out 12
+projector PA=I and PB=0 for all 36 raw Brandt columns
+log determinants [64, 6, 180]
+projected height matrix determinant 263
+det(I-T293) 195
+D -7 QZ 0 LZ 52 det 236
+D -11 QZ 0 LZ 81 det 90
+D -28 QZ 0 LZ 242 det 49
+D -43 QZ 0 LZ 11 det 275
+D -163 QZ 0 LZ 80 det 230
+PASS projected moments to five discs; archived five.json only used for comparison
+recovered 43_31 211 moments; first six [132, 62, 33, 85, 231, 103]
+recovered 43_83 211 moments; first six [129, 218, 138, 241, 61, 121]
+recovered 31_83 211 moments; first six [70, 210, 27, 252, 123, 69]
+PASS: rejection control, all recovered moments match
+level 79 q 317 rows 280 Hecke 228 Brandt 7 joint 235 intersection 0
+Brandt column indices (zero based) [0, 1, 2, 3, 4, 5, 40] unit determinant 59 last selected index 261 held out 45
+projector PA=I and PB=0 for all 49 raw Brandt columns
+recovered 4_11 280 moments; first six [303, 247, 111, 1, 296, 187]
+recovered 4_67 280 moments; first six [76, 156, 134, 305, 120, 56]
+recovered 11_67 280 moments; first six [15, 75, 226, 204, 56, 199]
+PASS: rejection control, all recovered moments match
+level 83 q 167 rows 262 Hecke 253 Brandt 8 joint 261 intersection 0
+Brandt column indices (zero based) [0, 1, 2, 3, 4, 5, 6, 54] unit determinant 92 last selected index 299 held out 1
+projector PA=I and PB=0 for all 64 raw Brandt columns
+recovered 23_131 262 moments; first six [165, 61, 50, 85, 19, 132]
+recovered 23_7 262 moments; first six [130, 124, 93, 14, 78, 154]
+recovered 131_7 262 moments; first six [72, 110, 105, 161, 97, 98]
+PASS: rejection control, all recovered moments match

@@ -1,0 +1,21 @@
+317 through j 0 80 0.14
+317 through j 100 209 2.16
+317 through j 200 336 4.02
+317 through j 300 382 5.72
+317 PASS psi3 391 rows 7038 values [(0, 165), (1, 147), (41, 5)] 6.06
+1423 through j 0 39 0.01
+1423 through j 100 133 2.12
+1423 through j 200 182 4.22
+1423 through j 300 226 6.0
+1423 through j 400 311 7.83
+1423 through j 500 398 9.76
+1423 through j 600 482 11.56
+1423 through j 700 537 14.09
+1423 through j 800 586 16.0
+1423 through j 900 677 18.06
+1423 through j 1000 764 20.23
+1423 through j 1100 847 21.95
+1423 through j 1200 895 23.91
+1423 through j 1300 982 25.86
+1423 through j 1400 1074 28.26
+1423 PASS psi3 1085 rows 19530 values [(0, 737), (1, 677), (41, 9)] 29.08

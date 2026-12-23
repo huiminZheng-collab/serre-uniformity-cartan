@@ -1,0 +1,52 @@
+0.0 {1: 1759, 2: 1759, 3: 1759, 4: 1759, 5: 1759, 6: 1759, 7: 1759, 8: 1759, 9: 1759, 10: 1759, 11: 17521, 12: 1759, 13: 1759, 14: 1759, 15: 1759, 16: 1759, 17: 1759, 18: 1759, 19: 1759, 20: 1759, 21: 1759, 22: 1759, 23: 1759, 24: 1759, 25: 1759, 26: 1759, 27: 1759, 28: 11103, 29: 4381, 30: 1759, 31: 1759, 32: 1759, 33: 1759, 34: 1759, 35: 1759, 36: 2345}
+3.88 2 1759 written
+5.03 36 2345 written
+7.28 1 1759 written
+Tate 28 11103 b 1 ready Tue Dec 22 09:55:14 2026
+Tate 11 17521 b 1 ready Tue Dec 22 09:55:16 2026
+Tate 28 11103 b 3 ready Tue Dec 22 09:55:18 2026
+Tate 28 11103 b 4 ready Tue Dec 22 09:55:21 2026
+Tate 11 17521 b 3 ready Tue Dec 22 09:55:22 2026
+Tate 28 11103 b 5 ready Tue Dec 22 09:55:25 2026
+Tate 11 17521 b 4 ready Tue Dec 22 09:55:28 2026
+Tate 28 11103 b 6 ready Tue Dec 22 09:55:29 2026
+Tate 28 11103 b 7 ready Tue Dec 22 09:55:32 2026
+Tate 11 17521 b 5 ready Tue Dec 22 09:55:33 2026
+Tate 28 11103 b 8 ready Tue Dec 22 09:55:36 2026
+36.41 28 11103 written
+Tate 11 17521 b 6 ready Tue Dec 22 09:55:39 2026
+Tate 11 17521 b 7 ready Tue Dec 22 09:55:44 2026
+45.95 29 4381 written
+48.88 3 1759 written
+Tate 11 17521 b 8 ready Tue Dec 22 09:55:50 2026
+51.11 11 17521 written
+51.92 4 1759 written
+54.03 5 1759 written
+54.92 6 1759 written
+56.86 7 1759 written
+57.59 8 1759 written
+59.44 9 1759 written
+60.19 10 1759 written
+62.09 12 1759 written
+62.89 13 1759 written
+64.81 14 1759 written
+65.59 15 1759 written
+67.42 16 1759 written
+68.24 17 1759 written
+70.2 18 1759 written
+71.02 19 1759 written
+72.97 20 1759 written
+73.88 21 1759 written
+76.27 22 1759 written
+77.3 23 1759 written
+79.52 24 1759 written
+80.49 25 1759 written
+82.78 26 1759 written
+84.08 27 1759 written
+87.61 30 1759 written
+89.5 31 1759 written
+93.47 32 1759 written
+95.52 33 1759 written
+101.12 34 1759 written
+102.92 35 1759 written
+102.97 PASS

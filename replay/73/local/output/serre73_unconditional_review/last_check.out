@@ -1,0 +1,7 @@
+PASS F20 and F2 cusp comparisons, both independent seeds
+D -7 nu 24 H 265 L 52 det 236 remaining []
+D -11 nu 103 H 22 L 81 det 90 remaining []
+D -28 nu 122 H 173 L 242 det 49 remaining []
+D -43 nu 221 H 210 L 11 det 275 remaining []
+D -163 nu 47 H 260 L 80 det 230 remaining []
+PASS conditional exclusion in all five residue discs. Assumptions in README_zh.md.

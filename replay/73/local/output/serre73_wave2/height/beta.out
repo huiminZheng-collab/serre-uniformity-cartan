@@ -1,0 +1,8 @@
+indices 211 extra [209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 220, 221, 222, 224, 226, 227, 228, 229] det 48
+pair 43 31 extra mismatches []
+rank H,rank beta,det beta,initial 193 193 263 [180, 171, 214, 2, 86, 118]
+pair 43 83 extra mismatches []
+rank H,rank beta,det beta,initial 193 193 263 [180, 171, 214, 2, 86, 118]
+pair 31 83 extra mismatches []
+rank H,rank beta,det beta,initial 193 193 263 [180, 171, 214, 2, 86, 118]
+PASS 3 separate reconstructions, all entries agree 37249

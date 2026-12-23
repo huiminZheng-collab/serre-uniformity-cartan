@@ -1,0 +1,43 @@
+p 73 q 293 degree 193 repeated part 0
+anchor -43 det K 64
+label -31 codimension 0 missing factor 1
+label -43 codimension 0 missing factor 1
+label -83 codimension 0 missing factor 1
+edge (-43, -31) misses 0 degrees, remaining 0
+edge (-43, -83) misses 0 degrees, remaining 0
+edge (-31, -83) misses 0 degrees, remaining 0
+Bezout PASS, multiplier degrees [192, -1, -1]
+p 79 q 317 degree 228 repeated part 0
+anchor -4 det K 140
+label -4 codimension 0 missing factor 1
+label -11 codimension 0 missing factor 1
+label -16 codimension 0 missing factor 1
+label -67 codimension 0 missing factor 1
+edge (-4, -11) misses 0 degrees, remaining 0
+edge (-4, -67) misses 0 degrees, remaining 0
+edge (-11, -67) misses 0 degrees, remaining 0
+Bezout PASS, multiplier degrees [227, -1, -1]
+exploratory log pair (-11, -16) missing degrees 0
+exploratory log pair (-16, -67) missing degrees 0
+p 83 q 167 degree 253 repeated part 0
+anchor -23 det K 103
+label -7 codimension 0 missing factor 1
+label -23 codimension 0 missing factor 1
+label -131 codimension 0 missing factor 1
+edge (-23, -131) misses 0 degrees, remaining 0
+edge (-23, -7) misses 0 degrees, remaining 0
+edge (-131, -7) misses 0 degrees, remaining 0
+Bezout PASS, multiplier degrees [252, -1, -1]
+p 107 q 643 degree 433 repeated part 0
+anchor -19 det K 273
+label -3 codimension 0 missing factor 1
+label -11 codimension 2 missing factor x^2 + 6*x + 604
+label -19 codimension 0 missing factor 1
+label -267 codimension 2 missing factor x^2 + 631*x + 33
+edge (-19, -11) misses 2 degrees, remaining 2
+edge (-19, -267) misses 2 degrees, remaining 0
+Bezout PASS, multiplier degrees [432, 1]
+exploratory log pair (-3, -11) missing degrees 2
+exploratory log pair (-3, -19) missing degrees 0
+-11 missing irreducible x^2 + 6*x + 604
+-267 missing irreducible x^2 + 631*x + 33

@@ -1,0 +1,14 @@
+det T293, I-T293 71 195
+-31 224 det tangent 245 det log 173
+-31 225 det tangent 93 det log 161
+-31 249 det tangent 13 det log 252
+-43 61 det tangent 237 det log 64
+-83 103 det tangent 173 det log 28
+-83 122 det tangent 120 det log 141
+-83 182 det tangent 291 det log 29
+-43 sum det 64
+-31 sum det 6
+-83 sum det 180
+Distinct geometric tangents 356
+O(-8) half-trace error in 191 coordinates
+PASS closed sums for Y(-28), F20

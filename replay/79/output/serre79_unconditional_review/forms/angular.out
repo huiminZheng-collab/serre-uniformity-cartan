@@ -1,0 +1,15 @@
+r 23 D -11 dim 186 nu 244
+r 23 D -16 dim 186 nu 28
+r 23 D -67 dim 186 nu 221
+r 23 D -4 dim 226 nu 188
+r 23 D -8 dim 186 nu 57
+r 23 D -19 dim 186 nu 57
+r 23 D -163 dim 186 nu 172
+r 26 D -11 dim 186 nu 185
+r 26 D -16 dim 186 nu 133
+r 26 D -67 dim 186 nu 269
+r 26 D -4 dim 226 nu 100
+r 26 D -8 dim 186 nu 255
+r 26 D -19 dim 186 nu 74
+r 26 D -163 dim 186 nu 176
+PASS 14 angular columns, 28 fit + 8 extra terms at 39 cusps

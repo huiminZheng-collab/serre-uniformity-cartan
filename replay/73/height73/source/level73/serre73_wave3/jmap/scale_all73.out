@@ -1,0 +1,5 @@
+0.19 marked point counts [((-163, 'Y'), 1), ((-83, 'Y'), 3), ((-80, 'O'), 148), ((-80, 'Y'), 4), ((-52, 'O'), 74), ((-52, 'Y'), 2), ((-51, 'Y'), 2), ((-44, 'Y'), 3), ((-43, 'Y'), 1), ((-31, 'Y'), 3), ((-28, 'Y'), 1), ((-20, 'O'), 74), ((-20, 'Y'), 2), ((-11, 'Y'), 1), ((-8, 'O'), 36), ((-7, 'Y'), 1)]
+0.19 geometric 356 rational 14 quadratic 171
+2.98 cubic coefficients verified 1296 1068 228
+4.39 j unramified and chart nonzero at 356
+4.58 PASS all 356 geometric points, 193 tangent coordinates each, 68708 entries

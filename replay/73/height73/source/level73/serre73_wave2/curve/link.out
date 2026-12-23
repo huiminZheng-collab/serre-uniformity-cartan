@@ -1,0 +1,6 @@
+cyclic column 35 det 199
+T 2 trace 277 matrix OK
+T 3 trace 272 matrix OK
+T 5 trace 260 matrix OK
+T293 trace det det(1-T) 115 71 195
+PASS Hecke coordinates, T293 from modular symbols; independent Cartier checks separate

@@ -1,0 +1,126 @@
+\section{A sufficient criterion}\label{sec:criterion}
+Suppose $X$ has genus $g\ge2$. Use a good prime $q\ge5$, row
+coordinates on the dual of the lattice $L$ of integral regular
+differentials, and right action on rows. In this section $q$
+is prime. The following are sufficient inputs.
+
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item A finite set of known rational centres. Each rational point
+reduces at $q$ to a centre and meets the same geometric component
+as that centre in the smooth locus at each bad prime. Each centre
+has an integral parameter $\tau$ on its disc, with $\tau(y)=0$.
+\item The rational rank is at most $g$, $T_q$ is invertible modulo
+$q$, and $q\nmid\#J(\F_q)$, equivalently $\det(I-T_q)$ is a unit
+by Eichler--Shimura. Use an integral isotropic Hecke-stable
+splitting for the cyclotomic height with the local integrality
+properties of \cite[Proposition 2.6 and Lemma 2.8]{Jaswal121}.
+A set of $g$ rational classes has invertible reduced logarithm
+matrix for $\kappa=q^{-1}\log_J$. The matrix $\beta$ defined by
+$h(P,R)=q\beta(\kappa P,\kappa R)$ on the rational lattice is
+integral and known modulo $q$.
+\item For each centre choose finitely many symmetric, integral
+Hecke correspondences $C_i$ of bidegree $(d_i,d_i)$, finite flat
+with compatible specialization at $q$, commuting with $T_q$.
+The special fibre of each $C_i$ misses $(\bar y,\bar y)$.
+Use the horizontal closures of $F_i=\Delta^*C_i$ on the generic fibre with $\deg F_i=2d_i-2t_i$, $t_i=\Tr(C_i\mid H^0(K_X))$.
+Require the local intersection cancellation
+\[
+ i_v(z-y,F_i-C_i(y)-C_i(z))=0\qquad(v\ne q)
+\]
+for points in (i) associated to $y$. We explain below how to
+obtain it by symmetry on the smooth opens. Assume that the
+specialized divisor data and the logarithms below are available.
+\end{enumerate}
+
+Here a bar means reduction modulo $q$. Use the modular
+Hecke correspondence $T_q$ of bidegree $(q+1,q+1)$. Put
+$B_q=(q+1)-T_q$ and $v(A)=\bar\kappa[B_q A]$ on rational
+divisors of any degree. Write $e$ for the row of regular
+differentials divided by $d\tau$ at $\bar y$. Compute
+\[
+ d_i'=(v(F_i)-2v(C_i(y)))(I-T_q)^{-1},\quad
+ H_i=\bar\beta(e,d_i'),\quad Q_i=\bar\beta(e,e C_i).
+\]
+For an integral linear combination $Z=\sum_i a_i C_i$
+with $a\cdot t=0$ write
+$D_Z=\sum_i a_i(F_i-2C_i(y))$. It has degree zero and
+$\sum_i a_i d_i'=\bar\kappa[D_Z]$.
+Let $\nu$ be any vector such that on these combinations
+$a\cdot\nu=(\bar\omega_{D_Z}/d\tau)(\bar y)$ for the normalized
+differential of the third kind. Such a vector exists by linearity on the centre disc
+and saturation of the trace kernel. Below we construct one by
+balancing residues at cusps. Write $L_0=\nu-H$ and set
+$t^*=t/\gcd_i(t_i)$ if $t\ne0$, and $t^*=0$ otherwise.
+
+\begin{theorem}\label{th:span}
+Under \textup{(i)--(iii)}, a second rational point in the disc
+would imply
+\[
+  L_0\in\operatorname{span}_{\F_q}\{\bar t^*,Q\}.
+\]
+Nonmembership at all centres suffices to determine $X(\Q)$.
+In fact nonmembership is equivalent to inconsistency of the
+entire first-order system for these correspondences. It can
+always be certified with at most two trace-zero equations.
+\end{theorem}
+\begin{proof}
+For a second point $z$ set $P=[z-y]$ and write
+$\tau(z)=qu\ne0$. The local height identity, with signs as
+in \cite[\S3]{Jaswal121}, is
+\[
+ \int_y^z \omega_{D_Z}-\int_y^z\omega_{Z(z-y)}
+   =h(P,[D_Z])-h(P,ZP).
+\]
+Indeed the divisor in the pairing is
+$\sum_i a_i(F_i-C_i(y)-C_i(z))$ and all terms off $q$ vanish.
+The first differential is integral on the disc. The second is
+divisible by $q$ there, since the support misses the disc and
+the degree in each geometric residue disc is zero. This last
+assertion uses specialization of the correspondence and the
+divisor version of the integrality lemma, which allows ramified
+points. For $m\ge1$ we have $v_q(\tau(z)^m/(m+1))\ge1$.
+Consequently $\kappa P=u(e+O(q))$. Divide in $\Q_q$ by
+$\tau(z)$ before reducing. The resulting condition is
+$a\cdot(L_0+\bar u Q)=0$, also when $\bar u=0$.
+
+If $t\ne0$, the homomorphism $a\mapsto a\cdot t^*$ is split
+surjective over $\Z$. Its kernel therefore reduces to the full
+orthogonal hyperplane of $\bar t^*$, even when every trace is
+divisible by $q$. If $t=0$ all combinations are allowed. Hence
+some $\bar u$ works exactly when the displayed membership holds.
+A scalar affine system is inconsistent either by a single
+nonzero constant equation or by two equations with different
+roots. This proves the last assertion.
+\end{proof}
+
+\paragraph{Obtaining the height matrix.}
+The logarithm in (ii) is integral because the reduction group
+has order prime to $q$. Its full rank test and Nakayama's lemma
+give an isomorphism $J(\Q)\otimes\Z_q\simeq L^\vee$. Thus
+$\beta$ exists over $\Q_q$ before the integrality test. For
+three lists of $g$ classes let $V_i$ denote their logarithm
+matrices and $M_{ij}$ the matrices of their mixed heights
+divided by $q$. If $V_0$ and $M_{21}$ are integral with unit
+determinants, and $M_{01},M_{20}$ are integral, then
+\[
+         V_0\beta V_0^t=M_{01}M_{21}^{-1}M_{20}.
+\]
+Indeed $M_{21}=V_2\beta V_1^t$ makes all three factors invertible
+over $\Q_q$, so the equality follows by cancellation. This proves
+integrality and reconstructs the reduction from mixed heights.
+One can choose lists of Hecke translates. A simple spectrum for
+one small Hecke operator is a computational convenience. Checking
+the required ranks directly also suffices.
+
+\paragraph{Localization versus separation.}
+For example, suppose a component has parameter $x\in\F_p$,
+and its necessary conditions for a complete good reduction $r$
+are $f_{sk}(x)=b_{rk}$. Its possible parameters are the roots of
+\[
+       \gcd\bigl(X^p-X,\ f_{sk}(X)-b_{rk}\ (k\in K)\bigr).
+\]
+Removing $X^p-X$ gives the stronger geometric fibre test.
+Input (i) needs only the appropriate component and reduction
+for each surviving pair. The polynomials need not separate
+unobserved points. Nor does separation of the bad parameters
+imply that all good reductions have been identified.

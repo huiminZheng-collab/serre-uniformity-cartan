@@ -1,0 +1,6 @@
+Hasse cleared numerator (78, [(x + 15, 1), (x + 58, 1), (x + 62, 1), (x + 64, 1), (x, 13), (x + 10, 20), (x^2 + 14*x + 62, 1)])
+inertia generator t 1 prequotient orbits [(1, 1), (40, 1), (80, 38)]
+coarse (size,horizontal multiplicity), number [((1, 1), 1), ((40, 1), 1), ((40, 2), 38)]
+horizontal intersections [77, 1] vertical orders [79, 2]
+horizontal intersections [38, 1, 1] vertical orders [79, 40, 1]
+PASS special and ordinary-shaped supersingular arms

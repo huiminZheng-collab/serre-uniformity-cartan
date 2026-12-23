@@ -1,0 +1,4 @@
+pair 43 31 cumulative total and bad place comparisons 432 396
+pair 43 83 cumulative total and bad place comparisons 864 792
+pair 31 83 cumulative total and bad place comparisons 1296 1188
+PASS direct integer factorizations 1296 and bad place lengths 1188

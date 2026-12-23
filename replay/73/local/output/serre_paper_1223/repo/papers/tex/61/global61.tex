@@ -1,0 +1,147 @@
+\subsection{Three modular units and complete localizations}
+\label{sec:global61}
+Set $p=61$, $q=367$ and $r=977$. We use the descent in
+\cite[Section 2]{Four}, with the following data and checks.
+The cusps form a single closed point of degree $30$ over $\Q$.
+Take $F=\Q(\zeta_p)^+$ and $I=\{1,\ldots,30\}$, and let $[a]$
+be the representative of a nonzero residue up to sign.
+In a Cartan-adapted basis of fixed Weil pairing take the norm
+$x^2-2y^2$. For $k=2,6,10$ choose integer lifts $e_i\equiv i^k\bmod p$
+with $\sum_{i\in I}e_i=0$ and put
+\[
+ W_k=\prod_{(x,y)\ne(0,0)}
+       \psi_3(P_{x,y})^{e_{[x^2-2y^2]}} .
+\]
+Here $\psi_3$ is the third division polynomial and $P_{x,y}$
+has coordinates $(x,y)$ in the chosen basis.
+The common weight cancels because each shell has $124$ elements.
+The determinant-one normalizer preserves the norm up to sign.
+Changing the pairing by $d$ relabels the shells by $d^{-1}$, so
+these modular units over $F$ have classes of character $\omega^{-k}$
+modulo $p$th powers, where $\omega$ is the Teichm\"uller character.
+
+For a rational point $P$ all valuations of $W_k(P)$ are multiples
+of $p$. Away from $p$, in potential good reduction extend to good
+reduction with a full level structure. The nonzero $p$-torsion
+sections miss the zeros and poles of $\psi_3$ and any common
+vertical factor cancels. At a pole of $j$ the unipotent inertia
+on the Tate curve is trivial on $p$-torsion, since the twist is
+scalar and the normalizer has order prime to $p$. Thus the Tate
+parameter has valuation divisible by $p$. In its $p$th root the
+individual order, up to a common factor, is
+$w(x)=3x-ph(h-1)/2-hu$ with $3x=ph+u$, $0\le x,u<p$.
+Summation gives
+$\sum_{x,y} w(x)(x^2-2y^2)^k=0\bmod p$
+for all three exponents. Indeed both $\sum_y(x^2-2y^2)^k$ and
+$\sum_y y(x^2-2y^2)^k$ vanish in $\F_p$ by the degree bound,
+also removing the purely root-of-unity factors in the Tate term.
+Changing cusp only rescales this sum
+by a unit, and leading factors are units away from $p$.
+Finally the single valuation above $p$ kills these nontrivial
+characters modulo $p$.
+
+The class number of $F$ is one by \cite[Theorem 1.1]{Miller}.
+Consequently the classes come from units. The nontrivial characters
+each occur once in the units modulo $p$th powers by Dirichlet's
+theorem and the integral character idempotents, as $p\nmid30$.
+Write $\eta_i=(1-\zeta_p^i)(1-\zeta_p^{-i})$. For $s=q,r$ use
+the roots $z_s=7,14$ respectively, with
+$z_s^{\lambda_s(v)}=v^{(s-1)/p}$ in $\F_s$ after removing
+the uniformizer power. For $\prod_i\eta_i^{e_i}$ the readings
+$H_s(k)=\sum_{i\in I}i^k\lambda_s(\eta_i)$ are
+\[
+ (H_q(2),H_q(6),H_q(10))=(18,16,46),\qquad
+ (H_r(2),H_r(6),H_r(10))=(55,44,41).
+\]
+They are nonzero, so the units generate the three lines.
+Hence $\lambda_s(W_k(P))/H_s(k)$ is the same at both places.
+On the noncuspidal locus the weight-zero product reduces on a
+good model and descends by automorphism invariance. At cusp $c_d$
+the unnormalized reading is
+$(3^{-2k}-9)(-2)^kd^{-k}H_s(2k)$ by the Tate leading term.
+Indeed $s\equiv1\bmod p$ makes the full local unipotent image
+trivial, and the Tate parameter is a $p$th power. The three
+$H_s(2k)$ are $(27,10,54)$ and $(51,11,1)$, respectively.
+
+\paragraph{Counting the fibres.}
+For each $j$ compute the actual Frobenius trace $t$ of a model.
+The determinant on $p$-torsion is one. A scalar would give all
+$p^2$ torsion points on a quadratic twist, contrary to Hasse's
+bound. A nontrivial Jordan block is excluded by the group order.
+For distinct eigenvalues and nonzero trace modulo $p$ there is
+one stable Cartan in the irreducible case and none in the split
+case. At trace zero modulo $p$, Frobenius is split since
+$11^2=-1\bmod61$. In an eigenbasis there are exactly $30$
+anticommuting structures
+$\left(\begin{smallmatrix}0&b\\2/b&0\end{smallmatrix}\right)$
+modulo sign and no commuting one.
+
+On each contributing model we verify a basis $P,\mathrm{Fr}P$
+and the Weil pairing. As in \cite{Four}, enumerate binary forms of
+discriminant $8$ modulo sign preserved up to sign by Frobenius,
+and compute the shell products by orbit norms. If the actual pairing in this basis is $z_s^e$, a form
+$Q$ of discriminant $8$ is read with shell labels $eQ$.
+Indeed the change to a basis with pairing $z_s$ has determinant
+$1/e$, so the pulled-back norm in the original coordinates has
+discriminant $8e^2$ up to the irrelevant sign of the norm.
+For $j=0,1728$ the number of stable geometric orbits equals the average over
+twists by orbit-stabilizer. The distinct raw tuples for
+$k=2,6,8,10,12,16,18,20,22,26,28$ attain this count.
+An independent check enumerates the $1830$ trace-zero matrices
+squaring to $2I$ modulo sign, first dividing by the automorphism
+action, then taking Frobenius fixed points. For $j=0,1728$ there
+are respectively $610,930$ geometric orbits. The stable counts
+are $0,30$ at $q$ and $30,0$ at $r$.
+The numbers of $j$-fibres of sizes $0,1,30$ are
+$(192,166,9)$ and $(510,455,12)$. Adding $30$ cusps on each side
+gives $466,845$ points.
+
+Keeping multiplicities and matching successively at $k=2,6,10$
+gives $6393,110,6$ pairs. Here is the complete final list.
+\[
+\begin{array}{r|rr|r}
+D&j\bmod367&j\bmod977&\text{normalized readings}\\\hline
+-7 &295&533&(3,55,49)\\
+-8 &293&184&(43,42,37)\\
+-11&262&450&(57,60,56)\\
+-28&315&708&(34,35,46)\\
+-43&75&28&(36,5,1)\\
+-67&46&262&(10,41,46)
+\end{array}
+\]
+The six known rational CM points have distinct $j$-invariants
+already modulo $q$, so they exhaust the pairs of complete points.
+The four supersingular centres at $q$ also give these readings
+by direct multiplication over all $3720$ nonzero torsion labels
+using the CM actions computed below.
+
+\subsection{The rank of the Jacobian}
+Use the Hecke-equivariant isogeny of \cite{Chen} with the
+Fricke-plus new quotient at $61^2$. On the modular symbols of
+one complex conjugation sign, projection to the Fricke-plus
+part of the $276$-dimensional new space gives dimension $131$.
+The two auxiliary traces are $-98,133$, agreeing with both
+point counts by Eichler--Shimura. The characteristic polynomial
+of $T_2$ here is squarefree modulo $367$, and its rational factors
+have degrees $1,3,4,4,6,6,16,16,75$. The integral projection
+modulo $367$ checks the characteristic polynomial independently.
+The commuting prime operators up to $59$ are expressed as exact
+rational polynomials in $T_2$ using a cyclic vector. Their
+coefficients are $367$-integral. The Hecke recursions then give
+$142$ operators of index at most $170$, with all $18602$
+coefficients agreeing modulo $367$ with the cusp calculation.
+Furthermore $\det(I-T_q)=352\bmod q$.
+
+Every normalized eigenform in this space has negative sign.
+Splitting the Mellin integral at $1/61$ gives, with $c=2\pi/61$,
+\[
+ L'(f,1)=2\sum_{n\ge1}\frac{a_n(f)}n\,\Gamma(0,cn).
+\]
+As $|a_n|\le 2n$ and $\Gamma(0,x)\le e^{-x}/x$, the tail
+from $n=61$ is bounded by
+$4e^{-61c}/(61c(1-e^{-c}))<0.012146531$.
+Isolating all $131$ real roots at $768$ and $1024$ bits and
+evaluating the first $60$ terms by interval arithmetic gives
+$L'(f,1)>0.667893344$ throughout, after deduction of this tail.
+The rank-one theorem for modular factors recalled in the appendix
+to \cite{DograLeFourn} now gives $\operatorname{rank}J(\Q)=131$.

@@ -1,0 +1,6 @@
+level79 theta rank 7 joint 235 det 224 last 261 holdout 45
+pair 11 67 log det 116 261 beta rank 228 beta det 176 theta correction [74, 3, 69, 301, 111, 76, 0]
+primary pair complete before any comparison
+pair 4 11 log det 140 116 beta rank 228 beta det 176 theta correction [63, 137, 303, 163, 163, 122, 0]
+pair 4 67 log det 140 261 beta rank 228 beta det 176 theta correction [114, 143, 144, 39, 266, 245, 0]
+PASS 3x(280x3) horizontal entries and 51984 beta entries agree with archived data

@@ -1,0 +1,88 @@
+\subsection{Fixing the local normalization on a whole disc}
+\label{sec:calibrated61}
+The loss of a common norm scaling can be eliminated once per
+supersingular residue class. We give this alternative check using
+only the three original exponents $2,6,10$ and the good prime
+$367$.
+
+\begin{lemma}\label{lem:constant-scale61}
+Fix $s\in\{9,41,50\}$. For $j=s+ph$ with $h\in\mathbf Z_p$, the
+norm scaling $d$ in the proof of Lemma~\ref{lem:badlabel61} is
+independent of $h$ up to sign, for a fixed Weil pairing and
+a fixed choice of $\pi$.
+\end{lemma}
+\begin{proof}
+Let $K$ be the unramified quadratic extension of $\mathbf Q_p$
+with $\pi$ adjoined, and put $A=\mathcal O_K\langle H\rangle$,
+the ring of restricted power series. Take $j=s+pH$ in the
+Weierstrass model of Lemma~\ref{lem:badlabel61}. Its discriminant
+is a unit and its reduction is constant. The series
+$[p](\pi X)/(p\pi)$ belongs to $A\langle X\rangle$ and reduces to
+$X-X^{p^2}$ modulo $\pi$. Indeed the reduction of $[p](T)$
+modulo $p$ is $-T^{p^2}$ even with the indeterminate $H$,
+and the coefficient valuations after substitution tend to infinity.
+By completeness for the $\pi$-adic topology, each simple root
+$\alpha\in\mathbf F_{p^2}$ lifts uniquely to an element of $A$
+with this reduction. These roots yield sections $P_\alpha$ of
+the $p$-torsion over $K\langle H\rangle$, specializing to the
+leading-coordinate labelling at every $h\in\mathbf Z_p$.
+Addition of the sections corresponds to addition of their labels.
+
+For fixed $\alpha,\beta$, the Weil pairing of $P_\alpha,P_\beta$
+is a $p$th root of unity in the integral domain $K\langle H\rangle$.
+All such roots already lie in $K$, as follows also by specialization
+at $H=0$ and nondegeneracy. Hence the pairing is constant.
+Choose two labels at $H=0$ giving a Cartan-adapted basis with
+the prescribed pairing. The same labels work for every $h$, since
+the inertia Cartan in these coordinates acts by multiplication
+on $\mathbf F_{p^2}$. Thus the corresponding norm form is unchanged.
+Any other adapted basis with the same pairing changes its value
+at most by a sign.
+\end{proof}
+
+Write $R=(50,45,14)$ for the raw readings at $367$ of $y_{-11}$
+and $G=(54,43,25)$ for its three $\Gamma$-values at $721$.
+By the local coefficient comparison, a necessary raw tuple for
+a point with $j\equiv s+ph\bmod p^2$ is
+\[
+ \left(R_k c_s^k\Gamma_k(s+ph)/G_k\right)_{k=2,6,10},
+ \qquad c_s=d_s/d_{50}\pmod{\{\pm1\}}.
+\]
+Each $c_s$ can be obtained from a known rational CM point on its
+component. We require the predicted tuple to occur anywhere in
+the fibre over that point's $j$-invariant modulo $367$.
+The following tests give a unique representative $1\le c_s\le30$
+in each case.
+\[
+\begin{array}{r|r|r|r|r|c}
+s & D & j\bmod367 & \text{fibre size} & c_s &\text{raw readings}\\ \hline
+50 & -11&262&1&1 &(50,45,14)\\
+9  & -43&75&1&24 &(38,19,46)\\
+41 & -7&295&30&25 &(54,26,58)
+\end{array}
+\]
+In particular the last test does not need an identification of
+the correct point among the thirty in advance.
+
+The program \path{codex61_global/calibrated61.py} compares the
+$183$ possible pairs $(s,h)$ with all $466$ good reductions.
+The successive numbers of matches, with multiplicities, are
+$1362,27,6$. We can also use the polynomials in $h$ giving the
+three $\Gamma$-values. For each good tuple $v$ and each $s$, take
+the monic gcd of
+\[
+ R_kc_s^k\Gamma_k(s+pH)/G_k-v_k,\qquad k=2,6,10,
+\]
+in $\mathbf F_{61}[H]$, interpreting $\Gamma_k(s+pH)$ as its
+polynomial in the lift parameter. Of the $1398$ gcds, $1392$
+are one. The other six are linear, as follows.
+\[
+\begin{array}{r|rrrrrr}
+ j\bmod367 & 295 &293 &262 &315 &75 &46\\
+ s &41&9&50&50&9&41\\
+ \text{gcd}&H+56&H+52&H+50&H+52&H+21&H+54
+\end{array}
+\]
+They give exactly the six known pairs of a complete reduction at
+$367$ and a value of $j$ modulo $61^2$. This argument uses no
+table at $977$.

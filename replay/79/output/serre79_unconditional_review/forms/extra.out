@@ -1,0 +1,39 @@
+D=-8 Velu root [225] CM matrix scalar [14] axis (33, 39, 39, 46) Frobenius size 40
+weights -4 1728 317 0
+weights -16 86518 317 0
+weights -8 8000 318 302
+weights -163 39383 318 302
+weights -19 19665 318 101
+0.53 F, orbits (68, 35, 26, 68) [(1, 17, 28, 78), (1, 62, 51, 78)]
+4.34 cubic coefficients verified 1482 1252 266
+5.47 geometry (1, 17, 28, 78) [21, 136, 61, 217, 79, 179, 306, 51]
+8.03 geometry (1, 62, 51, 78) [57, 161, 79, 290, 182, 255, 61, 248]
+PASS O16 geometry: field, 40 points, tangents and Frobenius orbits
+8.08 weights [217, 282, 218, 245, 205] 0
+PASS independent FLINT convolutions -16 40
+11.75 tan [[21, 136, 61, 217, 79, 179], [57, 161, 79, 290, 182, 255], [174, 190, 231, 275, 85, 116]]
+12.55 cartier [[91, 53, 97, 173, 65, 277], [150, 297, 211, 15, 154, 270], [101, 35, 99, 152, 40, 172]]
+13.14 log [[213, 145, 122, 65, 265, 216], [52, 292, 268, 136, 43, 190], [244, 56, 232, 155, 78, 240]]
+13.14 PASS O-16 v [265, 120, 73, 201, 308, 89, 42, 205, 56, 233, 281, 278]
+PASS O16 import reran two full orbit traces
+D j last weight tangent log -8 75 302 [201, 164, 245, 195, 77] [161, 157, 96, 212, 216] seconds 19.77
+PASS D -8 full supersingular row with independent torsion seed
+D j last weight tangent log -19 11 101 [104, 216, 267, 101, 158] [56, 264, 223, 177, 56] seconds 19.28
+PASS D -19 full supersingular row with independent torsion seed
+D j last weight tangent log -163 75 302 [169, 7, 74, 315, 149] [284, 260, 236, 22, 239] seconds 17.2
+PASS D -163 full supersingular row with independent torsion seed
+69.28 start -11 200 CM lift 67721 wt [72, 177, 226, 204]
+71.86 torsion -11 200 r 40 reps 78
+72.62 E coefficients -11 200
+representation change -11 point [221, 248, 299, 69, 145, 232, 156, 2, 315, 228 [59, 191, 229, 126, 251, 148, 23, 45, 272, 58,
+PASS D -11 terms 317 tangent, log, Cartier, 228 coefficients each
+73.28 start -16 294 CM lift 86518 wt [217, 282, 218, 245]
+76.3 torsion -16 294 r 40 reps 78
+77.08 E coefficients -16 294
+representation change -16 point [227, 294, 218, 9, 227, 205, 295, 304, 205, 27 [114, 8, 62, 52, 114, 163, 49, 101, 163, 292, 
+PASS D -16 terms 317 tangent, log, Cartier, 228 coefficients each
+77.75 start -67 84 CM lift 43513 wt [208, 312, 146, 105]
+79.09 torsion -67 84 r 20 reps 156
+80.25 E coefficients -67 84
+representation change -67 point [61, 124, 197, 293, 226, 230, 210, 64, 20, 253 [307, 94, 134, 217, 202, 113, 241, 161, 189, 1
+PASS D -67 terms 317 tangent, log, Cartier, 228 coefficients each

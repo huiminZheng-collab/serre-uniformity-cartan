@@ -1,0 +1,29 @@
+3.56 M,2M,3M ready 266 759 1252
+3.74 supports {'O-48': 78, 'Y-23': 3} geometric points 81
+5.19 PASS remainder 81 84
+6.53 PASS center-11 1 1
+7.8 PASS center-16 1 1
+9.14 PASS center-67 1 1
+10.47 PASS center-4 1 1
+11.99 PASS center-8 1 1
+13.56 PASS center-19 1 1
+14.92 PASS center-163 1 1
+16.7 PASS O8 40 40
+18.41 PASS O16 40 40
+20.28 PASS O64 80 80
+22.03 PASS Y55 4 4
+residues and zero cuspidal residues of holomorphic corrections OK
+cusp 5
+cusp 10
+cusp 15
+cusp 20
+cusp 25
+cusp 30
+cusp 35
+39 cusps, 12 differential blocks, checked through t^1902 on both denominators 228 228
+all regular columns pass cyclic traces 213408
+33.08 all triples {'-11': {'2,4,12': 104, '2,4,16': 18, '2,12,16': 165, '4,12,16': 107}, '-16': {'2,12,16': 291}, '-67': {'2,4,12': 159, '2,4,16': 113, '2,12,16': 13, '4,12,16': 146}, '-4': {'4,12,16': 205}, '-8': {'4,12,16': 225}, '-19': {'2,4,12': 7, '2,4,16': 161, '2,12,16': 90, '4,12,16': 287}, '-163': {'2,4,12': 119, '2,4,16': 65, '2,12,16': 22, '4,12,16': 91}}
+33.66 checked cusp 10 12000
+34.06 checked cusp 20 24000
+34.67 checked cusp 30 36000
+PASS 19 valid triples and 25 clear-pole identities

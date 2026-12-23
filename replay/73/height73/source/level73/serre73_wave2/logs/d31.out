@@ -1,0 +1,12 @@
+0.03 start -31 224 CM lift 28645 wt [232, 272, 53, 123]
+2.75 torsion -31 224 r 37 reps 144
+4.3 E coefficients -31 224
+6.28 done -31 224 [268, 104, 265, 256, 288]
+6.31 start -31 225 CM lift 43296 wt [19, 270, 170, 280]
+9.09 torsion -31 225 r 37 reps 144
+10.48 E coefficients -31 225
+12.0 done -31 225 [69, 282, 217, 207, 291]
+12.03 start -31 249 CM lift 13141 wt [286, 224, 128, 168]
+14.44 torsion -31 249 r 37 reps 144
+16.11 E coefficients -31 249
+17.86 done -31 249 [290, 228, 154, 7, 20]

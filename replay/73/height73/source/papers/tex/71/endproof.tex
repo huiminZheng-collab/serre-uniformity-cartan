@@ -1,0 +1,72 @@
+\begin{proof}[Proof of Theorem~\ref{main}]
+For the three indices $a,b,c$ in a row we display the
+coefficients of $Z_{ab},Z_{ac}$ in that order. All entries
+are in $\F_q$. The last column is $L_1Q_2-L_2Q_1$.
+\[
+\begin{array}{r|c|c|c|c|c|r}
+D&(a,b,c)&\nu&H&L&Q&\det\\\hline
+-3&2,5,6&222,1&450,416&341,154&166,495&412\\
+-4&6,8,12&343,253&78,443&265,379&308,313&353\\
+-8&5,8,12&522,147&52,147&470,0&9,460&549\\
+-12&2,5,6&317,90&14,529&303,130&432,483&287\\
+-16&2,6,12&392,190&553,563&408,196&215,336&494\\
+-19&2,6,8&250,333&265,124&554,209&193,480&259\\
+-27&2,5,6&110,377&380,292&299,85&318,515&68\\
+-43&2,5,6&139,236&119,165&20,71&477,473&60\\
+\end{array}
+\]
+All determinants are nonzero. For example, at $-8$ the second
+equation forces $\bar u=0$ while the first has constant
+term $470$. The calculation excludes a second point also
+at arbitrarily large depth, since division by the nonzero
+parameter was performed before reduction. This proves the
+theorem.
+\end{proof}
+
+\paragraph{Two independent arithmetic checks.}
+For the cyclic maps, the program \path{cyltrace.py} goes
+directly through the primitive Tate kernels. For $ae=n$ omit the
+term if $k=ie/a$ is not integral. Otherwise the multiplier
+of the coefficient at $k$ in the
+computation of output coefficient $i$ is
+\[
+       \frac{a}{e}
+       \sum_{\substack{0\le b<e\\ \gcd(a,b,e)=1}}\xi_e^{bk}.
+\]
+The sum is evaluated by reduction
+modulo the $e$th cyclotomic polynomial. This reproduces all
+$19224$ coefficients of the $24$ traces, including the
+non-squarefree indices eight and twelve.
+
+To check the final equations without the stored height matrix,
+identify the row space with
+$R=\mathbf F_{569}[X]/(\bar P)$ by $a\mapsto v_{-4}a(A)$.
+Self-adjointness makes the height pairing in these coordinates
+$(a,b)\mapsto\lambda(ab)$ for a linear functional $\lambda$.
+Solving for $\lambda$ directly from each of the five sets of
+$198$ mixed values gives the same functional. We use polynomial
+inversion of $1-T_q$ and evaluate traces by taking coefficient
+$180$ of $a\bar P'\bmod\bar P$. This uses the Lagrange
+interpolation formula at the distinct roots of $\bar P$.
+In the local calculation \path{scalarcheck.py} reuses the raw
+Cartier data from the $35$ cusps, rechecks the low rows and
+recomputes $676$ of the entries from the expansions used for
+the cyclic traces. It solves separately for the regular form
+and the correction under $1-T_q$, then checks all $2353$
+correction coefficients. The resulting eight determinants
+agree with the matrix calculation.
+
+\paragraph{Reproducibility and scope.}
+The programs reuse several input tables and the same
+finite-field libraries. Their agreement tests different
+calculations of the indicated quantities. The supplement
+distinguishes replay of saved data from their regeneration.
+\paragraph{AI disclosure.}
+The arguments, programs, numerical tests, manuscript and
+internal reviews were produced by OpenAI Codex and its agents,
+using the earlier AI-assisted project notes. No independent
+human review or formal verification is claimed.
+
+\appendix
+\input{appendix71logs}
+\input{refs}

@@ -1,0 +1,12 @@
+ordinary, excluded 13 0
+ordinary, excluded 13 1728
+supersingular 17 0 length:count {1: 1, 3: 45} degree 136 printed 48
+ordinary, excluded 17 1728
+ordinary, excluded 19 0
+supersingular 19 1728 length:count {1: 11, 2: 80} degree 171 printed 102
+ordinary, excluded 73 0
+ordinary, excluded 73 1728
+ordinary, excluded 79 0
+supersingular 79 1728 length:count {1: 41, 2: 1520} degree 3081 printed 1602
+supersingular 83 0 length:count {1: 1, 3: 1134} degree 3403 printed 1137
+supersingular 83 1728 length:count {1: 43, 2: 1680} degree 3403 printed 1766

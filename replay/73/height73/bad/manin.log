@@ -1,0 +1,25 @@
+N P1 free 73 74 11
+N P1 free 5329 5402 899
+old push 0, Krylov columns built
+P relation and rank 193
+B verified 2
+B verified 3
+B verified 5
+B verified 7
+B verified 11
+B verified 13
+B verified 17
+B verified 19
+B verified 23
+B verified 29
+B verified 31
+B verified 37
+B verified 41
+B verified 43
+B verified 47
+B verified 53
+B verified 59
+B verified 61
+B verified 67
+B verified 71
+PASS

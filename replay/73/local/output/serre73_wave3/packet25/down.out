@@ -1,0 +1,35 @@
+down -80 (62, 23) 1 38 [[1, 0], [58, 183], [244, 229]]
+down -80 (229, 246) 1 38 [[1, 0], [253, 39], [11, 272]]
+down -20 (292, 292) -1 38 [[1, 0], [197, 205], [2, 169]]
+down -44 (229, 47) 1 1 [[1, 0], [286, 141], [244, 8]]
+down -44 (229, 246) 1 1 [[1, 0], [286, 152], [244, 285]]
+down -44 (127, 0) -1 1 [[1, 0], [255, 0], [217, 0]]
+PASS -44 vs -80 disjoint geometric coordinates at j=229 +/-47*iota
+-80 0.12 weights [(209, 101), (172, 269), (102, 115)] (246, 0)
+-80 4.53 torsion jets (2664, 294, 2) lambda^2 [1, 0]
+-80 5.28 contracted logs
+-80 6.11 contracted Cartier
+-80 6.53 all contractions
+-80 6.56 Cartier PASS
+-80 0.09 weights [(233, 179), (180, 103), (73, 42)] (292, 0)
+-80 5.25 torsion jets (2664, 294, 2) lambda^2 [1, 0]
+-80 6.31 contracted logs
+-80 7.53 contracted Cartier
+-80 8.27 all contractions
+-80 8.33 Cartier PASS
+-44 0.16 weights [(4, 162), (180, 190), (73, 251)] (292, 0)
+-44 6.58 torsion jets (2664, 294, 2) lambda^2 [1, 0]
+-44 7.78 contracted logs
+-44 8.99 contracted Cartier
+-44 9.0 all contractions
+-44 9.02 Cartier PASS
+-44 0.16 weights [(82, 0), (184, 0), (19, 0)] (68, 0)
+-44 8.58 torsion jets (2664, 294, 2) lambda^2 [289, 54]
+-44 10.16 contracted logs
+-44 11.44 contracted Cartier
+-44 11.45 all contractions
+-44 11.45 Cartier PASS
+verification -44 Y [124  52 260 165 208 106] [124  52 260 165 208 106]
+verification -80 Y [102 225 254  70 114 283] [102 225 254  70 114 283]
+verification -80 O [245 189 135  87  60  13] [245 189 135  87  60  13]
+PASS exact T2 transport on all 193 coordinates

@@ -1,0 +1,11 @@
+k 2 remaining pairs 5364
+k 4 remaining pairs 86
+k 8 remaining pairs 7
+D -4 row 103 degrees 4 23 26 Z [1, -11, 28] det 219 QZ 0 LZ 96
+D -8 row 323 degrees 4 23 26 Z [5, 31, 54] det 149 QZ 0 LZ 31
+D -11 row 364 degrees 4 23 26 Z [1, 13, 4] det 136 QZ 0 LZ 105
+D -16 row 176 degrees 2 23 26 Z [1, -33, 42] det 254 QZ 0 LZ 118
+D -19 row 185 degrees 2 23 26 Z [1, -30, 39] det 263 QZ 0 LZ 274
+D -67 row 261 degrees 2 23 26 Z [7, 30, 33] det 167 QZ 0 LZ 219
+D -163 row 44 degrees 4 23 26 Z [3, 25, 26] det 26 QZ 0 LZ 282
+PASS 11 triples; 7 discs; 7 x 317 first-order residues excluded including zero.

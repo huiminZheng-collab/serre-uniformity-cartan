@@ -1,5 +1,11 @@
 # Serre 一致性与非分裂 Cartan 模曲线
 
+## 73、79 级证明稿与计算程序
+
+[73 级完整英文稿](replay/73/proof73/Proof73-complete.md)和 [79 级中文主证明与四份附录](replay/79/output/serre79_unconditional_review/README.md)分别给出五个与七个有理点的分类论证，均包含盘内唯一性证明。两份计算机辅助证明稿不假设 Wang 的界、一般 BSD 或 GRH。另见[证据索引与 73 级第二份证明](papers/73-79.md)和[复算说明](REPRODUCING.md#levels-73-and-79)。数学分析、程序和写作主要由 AI 完成，尚待独立人工审查，未正式形式化核验。这里的两个个案不改变六十级论文的条件性。
+
+## 六十级的条件性归约
+
 **2026 年 12 月 23 日**　[60 个素数的英文工作稿](papers/sixty-primes.pdf) · [TeX 源码](papers/tex/sixty/main.tex) · [复算说明](replay/sixty/README.md)
 
 对定义在有理数域上的非复乘椭圆曲线，研究模 $p$ 表示的像能否落入非分裂 Cartan 子群的正规化子。新稿在列出的前提下覆盖 $37<p<367$ 的 60 个素数。前 35 级检验 230 个复乘中心的圆盘方程，中间 14 级用二十次多项式权比较四档高度，后 11 级采用固定素数的对角估计。对 $p\ge367$，文中说明如何从 [Wang 第二版](https://hexagonmath.org/2612.05154v2) 第 12 节的下降命题推出该段结论。

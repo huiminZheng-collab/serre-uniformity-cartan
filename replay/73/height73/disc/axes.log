@@ -1,0 +1,14 @@
+D -11 j (48, 0) n 3 kappa (147, 29) H (17, 44, 33, 56) marked {'Y': 1}
+D -163 j (88, 0) n 41 kappa (147, 23) H (19, 64, 42, 54) marked {'Y': 1}
+D -28 j (212, 0) n 7 kappa (0, 27) H (65, 3, 18, 8) marked {'Y': 1}
+D -7 j (141, 0) n 2 kappa (147, 133) H (53, 8, 13, 20) marked {'Y': 1}
+D -51 j (212, 0) n 13 kappa (147, 141) H (47, 32, 48, 26) marked {'Y': 1}
+D -51 j (243, 0) n 13 kappa (147, 141) H (65, 61, 40, 8) marked {'Y': 1}
+D -52 j (233, 34) n 13 kappa (0, 124) H (3, 17, 5, 70) marked {'O': 37, 'Y': 1}
+D -44 j (127, 0) n 11 kappa (0, 58) H (34, 38, 3, 39) marked {'Y': 1}
+D -44 j (229, 47) n 11 kappa (0, 58) H (69, 2, 43, 4) marked {'Y': 1}
+D -80 j (229, 246) n 20 kappa (0, 24) H (28, 37, 24, 45) marked {'O': 37, 'Y': 1}
+D -80 j (62, 23) n 20 kappa (0, 24) H (70, 44, 66, 3) marked {'O': 37, 'Y': 1}
+D -20 j (292, 1) n 5 kappa (0, 12) H (6, 3, 30, 67) marked {'O': 37, 'Y': 1}
+D -8 j (89, 0) n 2 kappa (0, 138) H (69, 15, 13, 4) marked {'O': 36}
+PASS 349 geometric supersingular marks including conjugates

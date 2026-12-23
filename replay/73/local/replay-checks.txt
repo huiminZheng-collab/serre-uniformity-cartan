@@ -1,0 +1,13 @@
+delta73 manifest and project bytes match
+source73 manifest and project bytes match
+full73 manifest and project bytes match
+Independent clean extract in verify73-pbox3w1r
+Checking descent/gauge.py --short
+Checking descent/gauge.py
+Checking coverage.py
+Checking brandt_separation.py
+Checking p107/test.py
+Checking p107/mixed.py
+Checking ../serre73_wave3/check_final.py
+PASS 7 local replays. This tests the saved data and arithmetic, not every geometric assertion.
+All archive hashes are unchanged after replays

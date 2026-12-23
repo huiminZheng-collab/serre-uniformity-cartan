@@ -1,0 +1,7 @@
+PASS all 193 entries of v(-7)(T2-2)=v(-28)
+D -7 known center term in H 57
+D -11 known center term in H 278
+D -28 known center term in H 26
+D -43 known center term in H 103
+D -163 known center term in H 232
+PASS five center contractions; fixed divisors and third-kind terms outstanding

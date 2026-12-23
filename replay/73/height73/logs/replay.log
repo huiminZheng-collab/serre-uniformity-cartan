@@ -1,0 +1,37 @@
+Verified 326 source blobs at e713c3ff48163c4f59357b260868720b4204297b
+Starting independent regenerations
+Rank computations complete
+43 31 representatives 3625592
+43 83 representatives 5932509
+31 83 representatives 5037148
+43 31 representatives 14552230
+43 83 representatives 23811548
+31 83 representatives 20217822
+Localization, jets, mixed heights complete
+-7 {'indices': [5, 13, 20], 'coeff': [17, -77, 33], 'nu': [57, 272, 242], 'H': [182, 158, 132], 'Q': [263, 100, 160], 'L': [168, 114, 110], 'nuZ': 24, 'HZ': 265, 'LZ': 52, 'det': 236}
+-11 {'indices': [2, 13, 20], 'coeff': [25, 38, -31], 'nu': [224, 218, 161], 'H': [46, 154, 159], 'Q': [49, 270, 172], 'L': [178, 64, 2], 'nuZ': 103, 'HZ': 22, 'LZ': 81, 'det': 90}
+-28 {'indices': [2, 5, 20], 'coeff': [53, 44, -50], 'nu': [201, 63, 143], 'H': [217, 281, 216], 'Q': [98, 123, 259], 'L': [277, 75, 220], 'nuZ': 122, 'HZ': 173, 'LZ': 242, 'det': 49}
+-43 {'indices': [2, 5, 20], 'coeff': [8, 70, -53], 'nu': [256, 59, 35], 'H': [161, 4, 197], 'Q': [120, 19, 198], 'L': [95, 55, 131], 'nuZ': 221, 'HZ': 210, 'LZ': 11, 'det': 275}
+-163 {'indices': [2, 5, 20], 'coeff': [76, 90, -91], 'nu': [54, 106, 114], 'H': [104, 225, 123], 'Q': [187, 180, 9], 'L': [243, 174, 284], 'nuZ': 47, 'HZ': 260, 'LZ': 80, 'det': 230}
+All independent joins passed. 1465 parameters excluded.
+bad/analytic.log: OK
+bad/check.log: OK
+bad/manin.log: OK
+bad/norm.tsv: OK
+bad/nu.json: OK
+bad/end.log: OK
+bad/final.json: OK
+bad/forms.log: OK
+bad/graphs.json: OK
+bad/vertical.tsv: OK
+bad/unlevelled.tsv: OK
+bad/intervals.log: OK
+disc/V.json: OK
+disc/M.json: OK
+disc/axes.log: OK
+disc/ranks.log: OK
+disc/weights.log: OK
+localize/good.log: OK
+localize/check.log: OK
+localize/cm.log: OK
+Full offline replay passed

@@ -1,0 +1,21 @@
+D=-8 Velu root [225] CM matrix scalar [14] axis (33, 39, 39, 46) Frobenius size 40
+weights -4 1728 317 0
+weights -16 86518 317 0
+weights -8 8000 318 302
+weights -163 39383 318 302
+weights -19 19665 318 101
+0.44 start -11 200 CM lift 67721 wt [72, 177, 226, 204]
+2.25 torsion -11 200 r 40 reps 78
+2.88 E coefficients -11 200
+representation change -11 point [221, 248, 299, 69, 145, 232, 156, 2, 315, 228 [59, 191, 229, 126, 251, 148, 23, 45, 272, 58,
+PASS D -11 terms 317 tangent, log, Cartier, 228 coefficients each
+3.53 start -16 294 CM lift 86518 wt [217, 282, 218, 245]
+5.0 torsion -16 294 r 40 reps 78
+5.45 E coefficients -16 294
+representation change -16 point [227, 294, 218, 9, 227, 205, 295, 304, 205, 27 [114, 8, 62, 52, 114, 163, 49, 101, 163, 292, 
+PASS D -16 terms 317 tangent, log, Cartier, 228 coefficients each
+6.05 start -67 84 CM lift 43513 wt [208, 312, 146, 105]
+6.89 torsion -67 84 r 20 reps 156
+7.58 E coefficients -67 84
+representation change -67 point [61, 124, 197, 293, 226, 230, 210, 64, 20, 253 [307, 94, 134, 217, 202, 113, 241, 161, 189, 1
+PASS D -67 terms 317 tangent, log, Cartier, 228 coefficients each

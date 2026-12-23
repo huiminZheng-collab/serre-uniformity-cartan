@@ -1,0 +1,14 @@
+bits 768 terms 23 tail [0.745902346645802 +/- 4.43e-16]
+degree 1 minimum lower bound > 2.970523263
+degree 2 minimum lower bound > 2.515380289
+degree 2 minimum lower bound > 1.323081507
+degree 4 minimum lower bound > 0.082649593
+degree 4 minimum lower bound > 0.385580637
+degree 4 minimum lower bound > 0.707323372
+degree 8 minimum lower bound > 0.942424518
+degree 15 minimum lower bound > 0.038665694
+degree 15 minimum lower bound > 0.284499839
+degree 30 minimum lower bound > 0.122009845
+degree 108 minimum lower bound > -0.399720483
+traces [193, -16, -21, 160, -33, -28, -30, -45, 130, -29, -69, -45, -27, -67, -66, 98, -64, -33, -60, -79, -62, -24, -97]
+minimum [-0.39972048269107241685 +/- 2.75e-22]

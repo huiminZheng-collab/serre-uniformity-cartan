@@ -1,0 +1,8 @@
+T7 old and boundary gcd over Q = 1; new positive cyclic rank 228
+exact P(T7), all 21 small primes, 280 T_n, T317 and geometric T2,T3,T7,T317 agree
+degree 6 minimum after tail >= 238390515 / 10^8
+degree 24 minimum after tail >= 111927488 / 10^8
+degree 30 minimum after tail >= 59357805 / 10^8
+degree 72 minimum after tail >= 41453642 / 10^8
+degree 96 minimum after tail >= 62090226 / 10^8
+PASS 228 real eigenlines; cyclic traces {2: -18, 4: -34, 12: -23, 16: -60}

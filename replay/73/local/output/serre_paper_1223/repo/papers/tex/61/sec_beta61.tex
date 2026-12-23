@@ -1,0 +1,238 @@
+\subsection{Integral coordinates, the fibre at 61, and the height}
+\label{sec:beta61}
+Write $p=61$, $q=367$, $g=131$, $B_q=(q+1)-T_q$ and
+$G_D=[B_qY_D]$, where $Y_D$ sums the inner CM points over the
+ideal classes. Here $T_n$ counts \emph{all} subgroups of order
+$n$. Write $\kappa=q^{-1}\log_J$ and $v_D=\bar\kappa G_D$.
+
+\paragraph{Integral Hecke coordinates.}
+For $A=T_2$ the characteristic polynomial $P$ on regular
+differentials is squarefree modulo $q$. The algebra
+$\mathcal A=\mathbf Z_q[A]$ is finite \'etale. Each local factor
+of the differential lattice, or its dual, is torsion-free of
+rank one over an unramified discrete valuation ring, by the
+multiplicity-one characteristic polynomial. Thus the centralizer
+is $\mathcal A$ and contains the full integral Hecke algebra,
+which therefore equals $\mathcal A$.
+
+Let $\lambda_i^{(b)}$ extract coefficient $i$ at the cusp with
+root $7^b$ over $\mathbf F_q$, and $\lambda_i=\lambda_i^{(1)}$.
+For $1\le m\le170$ prime to $p$ we compute
+\[
+   \lambda_i T_m
+       =\sum_{a\mid(i,m)} a\,\lambda_{im/a^2}^{(a^2/m)}
+          \qquad (i=1,2,3).
+\]
+Indeed in the Tate formula with $ae=m$, the $e$ translations
+annihilate the terms not divisible by $e$, and the pullback on
+differentials contributes $a/e$. The $30$ cusp expansions are
+needed only through exponent $510$. Each matrix of rows
+$\lambda_i A^j$, $0\le j<131$, has rank $131$. The three
+calculations of $T_m$ in $\mathbf F_q[A]$ agree, as do all
+Hecke product identities with index product at most $170$.
+The $155$ nonsquares in this range prime to $p$ span
+$\mathbf F_q[A]$, hence the corresponding operators span
+$\mathcal A$ integrally by Nakayama's lemma.
+
+\paragraph{Geometry at 61.}
+Use the normal crossings model of
+\cite[Theorem 3.8, Figure 6]{EdixhovenParent2022} in the
+case $p\equiv1\bmod12$. Order the supersingular invariants by
+\[
+ (9,41,50,42+4\sqrt 2,42-4\sqrt 2).
+\]
+They all have automorphism weights one. The central component
+of multiplicity $30$ meets a component $D_s$ of multiplicity
+$62$ at each invariant. Each $D_s$ meets the tail $E_s$ of
+multiplicity $31$ and the surviving component $F_s$ of
+multiplicity one. There is also the chain of multiplicities
+$20,10$ at the ordinary invariant $0$. The central self-intersection
+is $-(5\cdot62+20)/30=-11$. For the total pullback of $F_j$,
+write $a$ for the central coefficient. Orthogonality to the
+contracted components gives the coefficients
+$2(a+\delta_{sj}),a+\delta_{sj}$ on $D_s,E_s$, and $2a/3,a/3$
+on the ordinary chain. Hence $11a=10a+2+2a/3$, giving $a=6$.
+Intersecting with the surviving components gives the minimal
+intersection matrix
+\[
+       I_{61}=12\mathbf 1\mathbf 1^t-60I_5.
+\]
+A principal cofactor is $2592000$, prime to $q$. This also
+checks the component-group hypothesis for integral heights.
+
+Let $S_n$ have columns indexed by the source and count all order
+$n$ kernels between the supersingular invariants. These matrices
+act on component degrees on the smooth open by lifting the
+prime-to-$p$ kernels and transporting the structure. They are
+symmetric by duality. The calculation uses the level-$61$
+weight-two cuspidal Hecke module with the degree character
+adjoined, via the Brandt module correspondence. The matrix
+$S_2$, determined by modular-polynomial multiplicities, has
+simple spectrum, so the characteristic-zero coordinates of
+each prime operator in $S_2$ determine its matrix uniquely.
+We also check every prime up to $53$ by modular polynomials and
+use the all-subgroups Hecke recurrence for composite indices.
+
+\paragraph{The mixed horizontal terms.}
+Use the three pairwise relatively prime odd fundamental
+discriminants $-11,-35,-43$, with unit groups of order two.
+Each is inert at $61$ and split at $367$. The two class-number-one
+cases satisfy $4q=37^2+11\cdot3^2=36^2+43\cdot2^2$. For $-35$
+the two ordinary classes form a quadratic orbit at $q$.
+In all cases the full divisor $Y_D$ is Frobenius stable, so
+$B_qY_D$ has degree zero in every residue disc by
+Eichler--Shimura, even when the classes are permuted.
+After any isogenies, reductions of the two types in a pair
+are disjoint at $q$ by their different endomorphism algebras.
+Consequently the $q$-term of each mixed pairing is in
+$q^2\mathbf Z_q$ by \cite[Proposition 2.6 and Corollary 2.7]{Jaswal121}.
+
+For a pair $(D_1,D_2)$ put $\Delta=D_1D_2$,
+$M_x=(\Delta n^2-x^2)/4$, and
+$f(r)=(r^{q-1}-1)/q\bmod q$ for rational primes $r\ne q$.
+Use the ideal weight $R(x)$, unique obstructing prime above
+$r$, and its valuation $b(x)$ of \cite[Theorem 1.3]{Jaswal121}.
+Write $H(n)$ for the sum over $0<x<n\sqrt\Delta$,
+$x\equiv n\bmod2$, $61^2\mid M_x$, with this unique obstruction, of
+\[
+ f(r)R(x)
+ \begin{cases}
+ (b(x)+1)/2,& r\ne61,\\
+ (b(x)-1)/2,& r=61.
+ \end{cases}
+\]
+At good primes distinct from $q$, this is Theorem 1.3(a) there.
+The two signs of $x$ cancel the factor $2\cdot2/8$ and the zero
+term does not contribute. We justify separately the horizontal
+length at $61$, since part (b) assumes a different congruence
+class, see \cite[Remark 8.2]{Jaswal121}.
+
+Work over the Witt ring $W$ of the algebraic closure of
+$\mathbf F_{61}$. The two CM curves have good reduction here
+and all subgroups of order $n$ are defined over $W$ since
+$61\nmid n$. The inner Cartan structures are defined on the
+generic fibre over $\operatorname{Frac}W$ since all CM
+endomorphisms are, and can be transported through each quotient.
+Thus both the target and every quotient give sections of the
+regular model. Their reductions are supersingular and
+the sections necessarily meet the smooth opens of the $F_s$.
+Different supersingular invariants give disjoint sections.
+For equal invariants $s$ choose any lift $\widetilde s$ to $W$.
+By \cite[Corollary 5.2.10]{HLLMP2026} the function
+$(j-\widetilde s)/61$ restricts to a coordinate on $F_s$ and
+is regular away from its crossing. It follows that the two
+sections, with invariants $j_1,j_2$, have horizontal intersection
+length
+\[
+             v_{61}(j_1-j_2)-1.
+\]
+Indeed if their coordinates coincide in the residue field,
+subtracting a lift of this common coordinate gives a relative
+parameter in the completed smooth local ring. Otherwise the
+displayed length is zero.
+
+All five supersingular invariants have automorphism group
+$\{\pm1\}$. Hence for each fixed kernel the two special-fibre
+isomorphisms to the target differ only by sign. The unlevelled
+length $v_{61}(j_1-j_2)$ is the lifting length of either one,
+because $j$ is a local coordinate for elliptic curves modulo
+scalars at that invariant and the kernel lifts uniquely.
+Consequently we use the same count as in
+\cite[Lemmas 12.2 and 12.4]{Jaswal121}, replacing
+$(b(x)+1)/2$ by $(b(x)-1)/2$ for this place.
+Here $61$ splits in the real quadratic field and $61\nmid n\Delta$,
+so at most one prime above $61$ divides $(x+n\sqrt\Delta)/2$.
+Dividing $M_x$ by $61^2$ first subtracts two from that exponent.
+An obstructing exponent one contributes zero.
+
+\paragraph{Mixed vertical terms and reconstruction.}
+Reduction of the three class polynomials gives component columns
+\[
+ c_{-11}=e_3,\qquad c_{-35}=e_1+e_2,\qquad c_{-43}=e_1 .
+\]
+Put $d_i=((q+1)I_5-S_q)c_{D_i}$. Since $\mathbf1^td_i=0$,
+$I_{61}d_i/60=-d_i$. For our $155$ indices $m$ we obtain
+\[
+ q^{-1}h(G_{D_1},T_mG_{D_2})\equiv
+ H(m)-2H(mq)+H(mq^2)
+       +f(61)d_1^t S_m d_2/60 \pmod q.
+\]
+Indeed duality moves $B_q$ across the horizontal pairing, by
+reindexing prime-to-$61$ isogenies at $61$ and the projection
+formula at the other primes away from $q$. We used
+$T_q^2=T_{q^2}+q$ and $-\log_q(r)/q\equiv f(r)$.
+The vertical term is included once, from the intersection matrix.
+All values after division by $q$ are integral.
+Independent direct integer factorization checks $951$ horizontal
+sums against the progression sieve.
+
+The cyclic matrices $V_D$ with rows $v_D A^i$,
+$0\le i<131$, all have rank $131$ modulo $q$.
+Together with $\det(I-T_q)=352\bmod q$ and the rank upper
+bound, these give the lattice and integrality assertions of
+Proposition~\ref{prop:beta-large}. For each pair solve for
+$s_i=\overline{q^{-1}h(G_{D_1},A^iG_{D_2})}$ in the first
+$131$ powers, checking all $155$ relations. Extend to $i=260$
+by $P$. The initial values are
+\[
+\begin{array}{c|rrrrrr}
+(D_1,D_2)&s_0&s_1&s_2&s_3&s_4&s_5\\ \hline
+(-11,-35)&107&73&10&83&286&307\\
+(-11,-43)&344&302&11&39&31&336\\
+(-35,-43)&3&122&199&31&41&74
+\end{array}
+\]
+The three matrices
+$V_{D_1}^{-1}(s_{i+j})_{0\le i,j<131}V_{D_2}^{-t}$
+agree in all $17161$ entries, are symmetric and have rank $131$.
+
+\paragraph{A second treatment of the bad place in the disc tests.}
+Lemma~\ref{lem:badlabel61} already gives equality of the two
+specializations and hence vanishing vertical correction. Here
+is a calculation without this information. For each $n$ used
+below, the inner fixed divisor has component degrees
+$\operatorname{diag}S_n$ by direct class-polynomial reduction.
+The indices are squarefree. Each split outer class contains
+$30$ structures specializing to the central component. Each
+inert outer class contains $31$ structures specializing on the
+corresponding tail $E_s$, by
+\cite[Propositions 5.2.1 and 5.2.5]{HLLMP2026}. Indeed these
+are the small anticommuting orbits of the inertia tori.
+The degrees equal the multiplicities, giving intersection
+length one. A split class therefore adds $6\mathbf1$ to the
+component degrees and an inert one adds $6\mathbf1+e_s$.
+Writing $m_n$ for the component column of the fixed divisor gives
+\[
+\begin{array}{c|r|c|c}
+ n &\operatorname{Tr}T_n&m_n&m_n-\operatorname{diag}S_n\\ \hline
+ 2&-14&(8,8,6,6,6)&(7,6,6,6,6)\\
+ 5&-25&(12,12,14,12,12)&(12,12,12,12,12)\\
+ 6&-24&(14,12,14,16,16)&(12,12,12,13,13)\\
+ 7&-26&(12,14,14,14,14)&(12,13,13,12,12)\\
+13&-19&(14,12,12,14,14)&(12,12,12,12,12)
+\end{array}
+\]
+Let $i,j$ index the components of the centre and the second
+point respectively. They are among $1,2,3$. For a trace-zero
+combination $Z$ extend $m_n,S_n$ linearly, and put
+$a_2=1$, $a_7=-1$, $a_5=a_6=a_{13}=0$, likewise extended.
+The vertical intersection is
+\[
+ w_Z=\frac{(e_j-e_i)^t}{60}\bigl(m_Z-S_Z(e_i+e_j)\bigr)
+     =\frac{a_Z}{60}\bigl(\delta_{j1}-\delta_{i1}\bigr)
+\]
+by symmetry. The horizontal norm argument applies by
+\cite[Proposition 5.3.9]{HLLMP2026}. Thus the extra term in
+the global height is $-w_Z\log_q(61)$. Since $f(61)=86$
+and $86/60=136$ in $\mathbf F_q$, the necessary equations
+before division by the displacement, in the notation of the
+disc test, are
+\[
+       \bar u L_Z+\bar u^2 Q_Z+
+              136a_Z(\delta_{j1}-\delta_{i1})=0 .
+\]
+If both corrections vanish integrally we instead divide by the
+nonzero displacement first. For every nonzero correction vector,
+the two undivided equations have no common root even if both
+possible signs of the component change are tried.
+

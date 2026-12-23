@@ -1,0 +1,41 @@
+Hecke independent trace check mod 293,439 {2: -16, 3: -21, 5: -33, 6: -28, 7: -30, 8: -29, 10: -29, 11: -69, 13: -27, 19: -60, 20: -46} rank four PASS
+C 2 3 -16 {-7: 2} {-8: 36} loops {-7: [-7], -11: [], -28: [], -43: [], -163: []}
+diagonal degree 4
+C 5 6 -33 {-20: 1, -11: 2} {-20: 37} loops {-7: [], -11: [-11], -28: [], -43: [], -163: []}
+diagonal degree 10
+C 13 14 -27 {-52: 1, -51: 2, -43: 2} {-52: 37} loops {-7: [], -11: [], -28: [-51], -43: [-43], -163: [-12]}
+diagonal degree 26
+C 20 36 -46 {-80: 1, -44: 2, -31: 2} {-80: 37} loops {-7: [], -11: [], -28: [], -43: [], -163: []}
+diagonal degree 60
+center -7 indices (5, 13, 20) primitive trace-zero basis ((5, -1, -3), (9, -11, 0))
+center -11 indices (2, 13, 20) primitive trace-zero basis ((1, -4, 2), (13, -6, -1))
+center -28 indices (2, 5, 20) primitive trace-zero basis ((7, -2, -1), (12, -10, 3))
+center -43 indices (2, 5, 20) primitive trace-zero basis ((7, -2, -1), (12, -10, 3))
+center -163 indices (2, 5, 20) primitive trace-zero basis ((7, -2, -1), (12, -10, 3))
+O(-8) Frobenius: 18 pairs
+-7 x (141, 0) lift (82474, 0) t,t2 0 -586 torsion d 4 Y 1 O 0
+-8 x (89, 0) lift (8000, 0) t,t2 0 -586 torsion d 4 Y 0 O 36
+-11 x (48, 0) lift (53081, 0) t,t2 0 -586 torsion d 4 Y 1 O 0
+-20 x (292, 1) lift (31057, 49518) t,t2 None -586 torsion d 4 Y 1 O 37
+-28 x (212, 0) lift (12518, 0) t,t2 0 -586 torsion d 4 Y 1 O 0
+-31 x (249, 0) lift (13141, 0) t,t2 -26 90 torsion d 37 Y 1 O 0
+-31 x (225, 0) lift (43296, 0) t,t2 -26 90 torsion d 37 Y 1 O 0
+-31 x (224, 0) lift (28645, 0) t,t2 -26 90 torsion d 37 Y 1 O 0
+-43 x (61, 0) lift (23794, 0) t,t2 -22 -102 torsion d 74 Y 1 O 0
+-44 x (127, 0) lift (10968, 0) t,t2 0 -586 torsion d 4 Y 1 O 0
+-44 x (229, 47) lift (45058, 64800) t,t2 None 586 torsion d 2 Y 1 O 0
+-51 x (243, 0) lift (63824, 0) t,t2 0 -586 torsion d 4 Y 1 O 0
+-51 x (212, 0) lift (44162, 0) t,t2 0 -586 torsion d 4 Y 1 O 0
+-52 x (233, 34) lift (57368, 80316) t,t2 None -586 torsion d 4 Y 1 O 37
+-80 x (62, 23) lift (42840, 38992) t,t2 None 586 torsion d 2 Y 1 O 37
+-80 x (229, 47) lift (26306, 50736) t,t2 None 586 torsion d 2 Y 1 O 37
+-83 x (182, 0) lift (20692, 0) t,t2 33 503 torsion d 37 Y 0 O 0
+-83 x (122, 0) lift (11549, 0) t,t2 33 503 torsion d 37 Y 0 O 0
+-83 x (103, 0) lift (69251, 0) t,t2 -33 503 torsion d 74 Y 0 O 0
+-163 x (88, 0) lift (34662, 0) t,t2 0 -586 torsion d 4 Y 1 O 0
+common j (81, 1) -28 -51 possible quaternion trace [-16, 16]
+common j (264, 128, 1) -44 -80 possible quaternion trace [-1, 1]
+inner,outer degree1/degree2 [11, 5] [0, 166]
+old outer -24 t,f 386 90 relative period 3 closed count, degree 12 6
+old outer -40 t,f 566 24 relative period 37 closed count, degree 1 74
+PASS degree/CM arithmetic only. No marked torsion coordinates or logarithm values.

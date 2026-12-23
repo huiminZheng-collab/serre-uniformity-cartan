@@ -1,0 +1,114 @@
+\documentclass[11pt,reqno]{amsart}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage[expansion=false]{microtype}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=green!50!black,urlcolor=blue!60!black]{hyperref}
+\hypersetup{pdftitle={Rational points on the non-split Cartan modular curve of level 71},pdfsubject={Arithmetic of modular curves}}
+
+\setlength{\textwidth}{6.1in}
+\setlength{\oddsidemargin}{0.2in}
+\setlength{\evensidemargin}{0.2in}
+\setlength{\topmargin}{-0.1in}
+\setlength{\textheight}{8.6in}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{assumption}[theorem]{Hypothesis}
+
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Q}{\mathbf{Q}}
+\newcommand{\Z}{\mathbf{Z}}
+\newcommand{\F}{\mathbf{F}}
+\newcommand{\C}{\mathbf{C}}
+\newcommand{\R}{\mathbf{R}}
+\newcommand{\Pp}{\mathbf{P}}
+\newcommand{\OO}{\mathcal{O}}
+\newcommand{\TT}{\mathbb{T}}
+\newcommand{\Xns}{X_{\mathrm{ns}}^+}
+\newcommand{\Cns}{C_{\mathrm{ns}}^+}
+\newcommand{\GL}{\mathrm{GL}}
+\newcommand{\PGL}{\mathrm{PGL}}
+\newcommand{\SL}{\mathrm{SL}}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Jac}{\operatorname{Jac}}
+\newcommand{\Lie}{\operatorname{Lie}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Spf}{\operatorname{Spf}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Trd}{\operatorname{Trd}}
+\newcommand{\Nm}{\operatorname{Nm}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\Fix}{\operatorname{Fix}}
+\newcommand{\md}{\operatorname{md}}
+\newcommand{\fq}{\operatorname{fq}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\Cl}{\mathrm{Cl}}
+\newcommand{\Frob}{\mathrm{Frob}}
+\newcommand{\Ha}{\mathrm{Ha}}
+
+\title[Cartan curves and level 71]{A finite criterion for quadratic Chabauty on Cartan curves and the rational points at level 71}
+\author{}
+\date{15 December 2026}
+\begin{document}
+\begin{abstract}
+We give a sufficient criterion for determining the rational
+points of non-split Cartan normalizer curves. A primitive trace
+relation and a linear span test account for all first-order
+height equations, including those at arbitrarily deep points.
+We compute Cartier corrections using short expansions distributed
+over the rational cusps. At level $71$ the three division-unit
+coordinates $2,6,8$ embed all seven affine supersingular parameter
+lines, whereas $2,4,6$ identify two rational parameters. The
+first triple and one good prime suffice for localization. We give
+a computer-assisted determination of the eight rational points
+of the genus $181$ curve, all CM.
+\end{abstract}
+\maketitle
+\begin{center}\small Computer-assisted working note for independent review\\
+Companion to the four-level manuscript and the notes at levels $61,67$\end{center}
+\section{Introduction}
+For a prime $p$ write $X=\Xns(p)$ for the smooth projective
+curve attached to the normalizer of a non-split Cartan, and
+$J=\Jac X$. For an imaginary quadratic order of class number
+one and discriminant $D$ with $(D/p)=-1$, let $y_D$ denote
+the rational point given by the Galois-stable CM algebra on
+the $p$-torsion.
+\begin{theorem}\label{main}
+At level $71$ the full list is
+\[
+ X(\Q)=\{y_{-3},y_{-4},y_{-8},y_{-12},y_{-16},y_{-19},y_{-27},y_{-43}\}.
+\]
+\end{theorem}
+\begin{corollary}
+Every non-CM elliptic curve over $\Q$ has surjective
+mod-$71$ Galois representation.
+\end{corollary}
+\begin{proof}
+A proper image would lie in a conjugate of the non-split Cartan
+normalizer by \cite[Theorem 2.3]{Lemos}. It would give a point
+excluded by Theorem~\ref{main}.
+\end{proof}
+We build on equationless quadratic Chabauty
+\cite{HLLMP2026,Jaswal121}, the coordinates of \cite{Four},
+the Hecke trace method of \cite{Level61} and the local
+polynomials of \cite{Separation}. We first separate the hypotheses
+needed for the argument from convenient ways to check them.
+All claims about $71$ refer to this finite instance. No uniformity
+bound for varying $p$ enters the proof.

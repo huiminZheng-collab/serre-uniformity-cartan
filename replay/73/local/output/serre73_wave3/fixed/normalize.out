@@ -1,0 +1,11 @@
+6.0 M,2M,3M independent 228 648 1068
+12.4 Cartier rank 193 tested 217
+13.1 F 2 degree bound 38 kernel dim 191
+14.0 F 5 degree bound 78 kernel dim 151
+14.7 F 13 degree bound 82 kernel dim 149
+15.8 F 20 degree bound 164 kernel dim 70
+15.8 -7 {'fix': [222, 97, 144], 'image': [229, 59, 244], 'nu': [57, 272, 242], 'total': 24}
+15.8 -11 {'fix': [200, 156, 214], 'image': [281, 262, 173], 'nu': [224, 218, 161], 'total': 103}
+15.8 -28 {'fix': [254, 94, 96], 'image': [173, 162, 123], 'nu': [201, 63, 143], 'total': 122}
+15.8 -43 {'fix': [68, 291, 243], 'image': [199, 116, 104], 'nu': [256, 59, 35], 'total': 221}
+15.8 -163 {'fix': [241, 27, 58], 'image': [240, 107, 265], 'nu': [54, 106, 114], 'total': 47}

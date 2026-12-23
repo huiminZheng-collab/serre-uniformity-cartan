@@ -1,0 +1,6 @@
+degrees [1, 36] total v73 9 coincident mod 73 9 length 0
+degrees [3, 36] total v73 23 coincident mod 73 23 length 0
+degrees [7, 36] total v73 49 coincident mod 73 49 length 0
+degrees [15, 36] total v73 97 coincident mod 73 97 length 0
+degrees [31, 36] total v73 187 coincident mod 73 185 length 2
+PASS

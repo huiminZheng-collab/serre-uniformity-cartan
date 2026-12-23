@@ -1,0 +1,6 @@
+D j indices Q -7 141 (5, 13, 20) [263, 100, 160] rank(t,Q)=2
+D j indices Q -11 48 (2, 13, 20) [49, 270, 172] rank(t,Q)=2
+D j indices Q -28 212 (2, 5, 20) [98, 123, 259] rank(t,Q)=2
+D j indices Q -43 61 (2, 5, 20) [120, 19, 198] rank(t,Q)=2
+D j indices Q -163 88 (2, 5, 20) [187, 180, 9] rank(t,Q)=2
+PASS five tangent rows, nondegeneracy of the quadratic terms only

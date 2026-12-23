@@ -1,0 +1,6 @@
+D -7 k 109 packets used [5, 13]
+D -11 k 88 packets used [2, 5, 13]
+D -28 k 183 packets used [2, 5]
+D -43 k 249 packets used [2, 5]
+D -163 k 245 packets used [2, 5]
+READY k + sum row_i times v(packet_i)^t. Need packet values and normalized differentials.

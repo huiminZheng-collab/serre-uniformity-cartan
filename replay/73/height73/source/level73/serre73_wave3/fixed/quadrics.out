@@ -1,0 +1,10 @@
+6.4 M,2M,3M independent 228 648 1068
+6.8 supports [('-11', 1), ('-43', 1), ('-7', 1), ('20', 76), ('31', 3), ('51', 2), ('52', 76), ('8', 36)] distinct 196
+7.2 closed 185 distinct geometric points 356
+8.3 checked 900
+10.2 checked 5400
+12.9 checked 9900
+15.1 checked 14400
+16.9 checked 18900
+19.0 checked 23400
+20.2 PASS all 26106 products and 25458 quadrics

@@ -1,0 +1,10 @@
+default(realprecision,100);
+p=79; N=p^2; n=eval(getenv("RANK79_N")); target=getenv("RANK79_TARGET");
+if(n<0 || (n>1 && !isprime(n)),error("bad operator index"));
+W=msinit(N,2,1);
+if(n==0,U=msatkinlehner(W,N),U=mshecke(W,n));
+e=denominator(U); M=e*U;
+write(target,e); write(target,Vec(Vec(M)));
+print("operator=",n," dimensions=",matsize(U)," denominator=",e," max_entry_digits=",logint(vecmax(abs(Vec(concat(Vec(M))))),10));
+print("END");
+quit;

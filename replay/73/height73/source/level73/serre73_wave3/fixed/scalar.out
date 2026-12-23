@@ -1,0 +1,9 @@
+pair -31 -83 rank 193 functional [127, 267, 34, 245, 89, 223]
+pair -43 -83 rank 193 functional [127, 267, 34, 245, 89, 223]
+pair -43 -31 rank 193 functional [127, 267, 34, 245, 89, 223]
+-7 H [182, 158, 132] Q [263, 100, 160] det 236 survivors []
+-11 H [46, 154, 159] Q [49, 270, 172] det 90 survivors []
+-28 H [217, 281, 216] Q [98, 123, 259] det 49 survivors []
+-43 H [161, 4, 197] Q [120, 19, 198] det 275 survivors []
+-163 H [104, 225, 123] Q [187, 180, 9] det 230 survivors []
+PASS 633 moments and 1465 tests, including parameter zero

@@ -1,0 +1,35 @@
+43 31 power 1 counts [12330, 3613262, 1058687265]
+43 31 power 2 counts [170, 49496, 14502564]
+candidate at exponent 3 m j n x M M/p^e 61 0 61 1845 389017 1
+candidate at exponent 3 m j n x M M/p^e 122 0 122 3690 1556068 4
+candidate at exponent 3 m j n x M M/p^e 183 0 183 5535 3501153 9
+candidate at exponent 3 m j n x M M/p^e 206 0 206 6524 3501153 9
+43 31 power 3 counts [4, 692, 198661]
+43 31 power 4 counts [0, 8, 2723]
+43 31 power 5 counts [0, 0, 38]
+43 31 power 6 counts [0, 0, 0]
+43 31 power 7 counts [0, 0, 0]
+43 83 power 1 counts [20181, 5912328, 1732311105]
+43 83 power 2 counts [273, 80983, 23730292]
+candidate at exponent 3 m j n x M M/p^e 86 0 86 4984 389017 1
+candidate at exponent 3 m j n x M M/p^e 131 0 131 1455 14782646 38
+candidate at exponent 3 m j n x M M/p^e 172 0 172 9968 1556068 4
+candidate at exponent 3 m j n x M M/p^e 176 0 176 7894 12059527 31
+candidate at exponent 3 m j n x M M/p^e 217 0 217 3529 38901700 100
+43 83 power 3 counts [5, 1105, 325072]
+43 83 power 4 counts [0, 15, 4536]
+43 83 power 5 counts [0, 0, 60]
+43 83 power 6 counts [0, 0, 0]
+43 83 power 7 counts [0, 0, 0]
+31 83 power 1 counts [17140, 5020008, 1470863972]
+31 83 power 2 counts [234, 68767, 20148821]
+candidate at exponent 3 m j n x M M/p^e 67 0 67 811 2723119 7
+candidate at exponent 3 m j n x M M/p^e 134 0 134 1622 10892476 28
+candidate at exponent 3 m j n x M M/p^e 201 0 201 2433 24508071 63
+31 83 power 3 counts [3, 940, 276012]
+31 83 power 4 counts [0, 16, 3784]
+31 83 power 5 counts [0, 0, 50]
+candidate at exponent 6 m j n x M M/p^e 101 2 8670749 355737309 16723491344518523 110507
+candidate at exponent 6 m j n x M M/p^e 202 2 17341498 711474618 66893965378074092 442028
+31 83 power 6 counts [0, 0, 2]
+31 83 power 7 counts [0, 0, 0]

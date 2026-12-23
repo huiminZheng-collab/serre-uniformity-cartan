@@ -1,0 +1,33 @@
+payload 275 files 106379760 bytes; compressed 40879393
+1ef641e1929abb929323d1ffa4dc95956da832f76b366ebf177fb92a2573fecd  serre79-replay.zip
+extract extract-ntiosvoq
+PASS manifest
+CHECK verify79.py
+PASS verify79.py 0.5 seconds PASS 11 triples; 7 discs; 7 x 317 first-order residues excluded including zero.
+CHECK descent/arm79.py
+PASS descent/arm79.py 0.2 seconds PASS special and ordinary-shaped supersingular arms
+CHECK height/verify.py
+PASS height/verify.py 0.8 seconds PASS 3x(280x3) horizontal entries and 51984 beta entries agree with archived data
+CHECK angles.py
+PASS angles.py 16.4 seconds PASS one auxiliary CM pair, C2/C4 and U23,U26 only
+CHECK forms/angular.py
+PASS forms/angular.py 13.5 seconds PASS 14 angular columns, 28 fit + 8 extra terms at 39 cusps
+CHECK descent/verify.py
+PASS descent/verify.py 14.0 seconds PASS 317 Kimi exact table including row order
+CHECK rank.py
+PASS rank.py 17.0 seconds PASS 228 real eigenlines; cyclic traces {2: -18, 4: -34, 12: -23, 16: -60}
+PASS manifest after replay
+
+Extended checks on the same clean extraction, invoked separately:
+['forms/recheck.py'] 0 ['39.23 checked cusp 30 36000', 'PASS 19 valid triples and 25 clear-pole identities'] 
+['tate.py'] 0 ['cusp OK 39', 'PASS 19741722 coefficients, full regenerated basis'] 
+['forms/small.py', '8', '4'] 0 ['20.88 E coefficients -4 143', 'PASS D -4 terms 634 tangent, log, Cartier, 228 coefficients each'] 
+['forms/small.py', 'rest'] 0 ['representation change -67 point [61, 124, 197, 293, 226, 230, 210, 64, 20, 253 [307, 94, 134, 217, 202, 113, 241, 161, 189, 1', 'PASS D -67 terms 317 tangent, log, Cartier, 228 coefficients each'] 
+The original forms/small.py 16 printed PASS but ended in Windows 0xc0000374 during garbage collection. It was rerun with FQ using the same defining polynomial and all original assertions.
+Final ZIP with updated instructions and FQ selector only:
+709951079588b838993a22c6b84e6345bbc9de7eb1cf60b15c716011de4e87ce  serre79-replay.zip
+PASS clean copy 275 changed ['output/serre79_unconditional_review/bundle.md', 'output/serre79_unconditional_review/bundle.py']
+PASS manifest
+CHECK bundle.py --o16
+PASS bundle.py --o16 15.8 seconds PASS O16 import reran two full orbit traces
+PASS manifest after replay

@@ -1,5 +1,11 @@
 # Serre uniformity and non-split Cartan curves
 
+## Proof drafts and programs for levels 73 and 79
+
+The [level 73 draft](replay/73/proof73/Proof73-complete.md) and [level 79 draft](replay/79/output/serre79_unconditional_review/README.md) give proposed CM-only classifications of five and seven rational points, respectively. They include arguments for uniqueness inside the residue discs and do not assume Wang's bound, BSD or GRH. See the [evidence map and second proof at 73](papers/73-79.md) and the [replay instructions](REPRODUCING.md#levels-73-and-79). The drafts are primarily AI-generated and await independent review. These two case studies leave the scope of the sixty-prime paper unchanged.
+
+## Conditional reduction at sixty primes
+
 **23 December 2026.** [The non-split Cartan case of Serre uniformity at the sixty primes between 37 and 367](papers/sixty-primes.pdf) · [TeX source](papers/tex/sixty/main.tex) · [Reproducible calculations](replay/sixty/README.md)
 
 The new English working paper gives a conditional reduction at all 60 primes in the open interval. The first 35 levels involve 230 candidate CM centres. The next 14 use a degree-20 weight and four height bounds per level. The remaining 11 use fixed-prime diagonal comparisons. For primes at least 367, the paper explains the implication of Section 12 of [Wang v2](https://hexagonmath.org/2612.05154v2) via a quadratic twist.

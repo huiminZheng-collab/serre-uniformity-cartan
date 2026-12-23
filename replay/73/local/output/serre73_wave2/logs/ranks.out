@@ -1,0 +1,13 @@
+degrees of T5 factors [(1, 1), (2, 1), (2, 1), (2, 1), (2, 1), (2, 1), (2, 1), (3, 1), (3, 1), (3, 1), (3, 1), (3, 1), (3, 1), (4, 1), (4, 1), (4, 1), (6, 1), (6, 1), (6, 1), (9, 1), (12, 1), (12, 1), (45, 1), (54, 1)]
+D j rank(tangent) rank(log) det(tangent) -43 61 193 193 237
+trace log -43 rank 193 det 64 entries [173, 4, 219, 51, 221, 221, 202, 101]
+D j rank(tangent) rank(log) det(tangent) -31 224 193 193 245
+D j rank(tangent) rank(log) det(tangent) -31 225 193 193 93
+D j rank(tangent) rank(log) det(tangent) -31 249 193 193 13
+trace log -31 rank 193 det 6 entries [41, 28, 50, 177, 13, 126, 232, 259]
+D j rank(tangent) rank(log) det(tangent) -83 103 193 193 173
+D j rank(tangent) rank(log) det(tangent) -83 122 193 193 120
+D j rank(tangent) rank(log) det(tangent) -83 182 193 193 291
+trace log -83 rank 193 det 180 entries [76, 114, 257, 193, 255, 212, 35, 70]
+individual reconstruction [61, 224, 225, 249, 103, 122, 182]
+PASS rank 193 achieved. Ranks of the three divisor orbits {'-43': 193, '-31': 193, '-83': 193}

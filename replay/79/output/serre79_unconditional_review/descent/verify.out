@@ -1,0 +1,31 @@
+317 points 391 cusps 39 fibres [(0, 165), (1, 147), (41, 5)]
+317 anchor {2: 52, 4: 53, 6: 31, 8: 35, 10: 44, 12: 25, 14: 16, 16: 11, 18: 43, 20: 33, 22: 30, 24: 70, 26: 4, 28: 52, 30: 45, 32: 41, 34: 65, 36: 64}
+1423 points 1085 cusps 39 fibres [(0, 737), (1, 677), (41, 9)]
+1423 anchor {2: 69, 4: 37, 6: 42, 8: 54, 10: 21, 12: 38, 14: 17, 16: 71, 18: 38, 20: 24, 22: 53, 24: 12, 26: 78, 28: 69, 30: 25, 32: 60, 34: 37, 36: 46}
+good pairs 424235
+2 5364
+4 86
+8 7
+-163 44 1040 75 1386 (5, 71, 51)
+-4 103 266 143 305 (17, 10, 13)
+-16 176 92 294 50 (32, 22, 8)
+-19 185 314 11 370 (33, 52, 77)
+-67 261 963 84 1193 (52, 53, 35)
+-8 323 403 75 885 (65, 68, 3)
+-11 364 945 200 1384 (73, 73, 53)
+ss roots [15, 17, 21, 64, 69] bad labels 395 anchor {2: 61, 4: 2, 6: 4, 8: 11, 10: 59, 12: 39, 14: 35, 16: 40, 18: 26, 20: 78, 22: 33, 24: 49, 26: 61, 28: 35, 30: 12, 32: 43, 34: 72, 36: 11}
+double ratio -163 [(17, 78)]
+double ratio -4 [(69, 0)]
+double ratio -16 [(15, 5)]
+double ratio -19 [(64, 18)]
+double ratio -67 [(64, 28)]
+double ratio -8 [(21, 22)]
+double ratio -11 [(17, 59)]
+PASS two-good and bad, without any absolute calibration
+single-prime triples with weight 2 []
+single prime through 2,4,6,8 75249 900 18 7 solutions [(44, (17, 78), 18), (103, (69, 0), 13), (176, (15, 5), 19), (185, (64, 18), 1), (261, (64, 28), 1), (323, (21, 22), 9), (364, (17, 59), 18)]
+PASS single prime
+single-prime triples skipping weight 2 []
+317 all alternative psi5 rows agree
+1423 all alternative psi5 rows agree
+PASS 317 Kimi exact table including row order

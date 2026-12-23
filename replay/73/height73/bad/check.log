@@ -1,0 +1,29 @@
+positive 31 83 67 108 106 2
+positive 31 83 134 314 310 4
+positive 31 83 201 412 408 4
+positive 43 31 61 39 38 1
+positive 43 31 122 102 100 2
+positive 43 31 206 154 153 1
+positive 43 83 86 60 59 1
+positive 43 83 176 187 185 2
+positive 43 83 217 127 126 1
+All 633 base intersections and 1899 geometric coincidences agree. First collision with zero horizontal [31, 83, 2, 5, 5, 0]
+D j Phi_cyc 2 5 13 20 -7 141 [0, 6, 9, 23]
+D j Phi_cyc 2 5 13 20 -11 48 [9, 0, 61, 227]
+D j Phi_cyc 2 5 13 20 -28 212 [168, 34, 0, 111]
+D j Phi_cyc 2 5 13 20 -43 61 [285, 26, 0, 268]
+D j Phi_cyc 2 5 13 20 -163 88 [79, 18, 0, 60]
+fixed 2 0 1 -8 1 0 36
+fixed 2 1 1 -7 1 2 0
+degree trace 38 -16
+fixed 5 0 1 -20 2 1 37
+fixed 5 3 1 -11 1 2 0
+degree trace 78 -33
+fixed 13 0 1 -52 2 1 37
+fixed 13 1 1 -51 2 2 0
+fixed 13 3 1 -43 1 2 0
+degree trace 82 -27
+fixed 20 0 1 -80 4 1 37
+fixed 20 6 1 -44 3 2 0
+fixed 20 7 1 -31 3 2 0
+degree trace 164 -46

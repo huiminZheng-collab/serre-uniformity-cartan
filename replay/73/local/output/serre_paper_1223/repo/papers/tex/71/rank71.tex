@@ -1,0 +1,111 @@
+\subsection{The modular-symbol rank certificate at level 71}
+\label{sec:rank71}
+Write \(p=71,\ q=569,\ J=J_{\rm ns}^{+}(p)\). By \cite{Chen}
+we use the Fricke-positive new part of \(J_0(p^2)\), of
+dimension \(181\), with its Hecke action away from \(p\).
+The full weight-two modular-symbol space of one complex
+conjugation sign, computed by \texttt{msinit(5041,2,1)} in
+PARI/GP, has dimension \(427\). The Fricke involution \(F\)
+has trace \(17\), hence positive eigenspace of dimension \(222\).
+
+Here is a check that isolates the required summand without a
+choice of newform bases. For \(\ell\ne p\) prime, put
+\(D_0=2,\ D_1=X,\ D_i=XD_{i-1}-\ell D_{i-2}\), and set
+\[
+ R_\ell(X)=O_\ell(X)(D_{70}(X)-1-\ell^{70}),
+\]
+where \(O_\ell\) is the characteristic polynomial of \(T_\ell\)
+on the full symbol space of the same sign at level \(71\).
+The first factor accounts for the old cusp forms, since level
+one has none. The second accounts for the boundary. Indeed
+the two extreme cusps give eigenvalue \(1+\ell\). On the cusps
+\(a/p\) the two permutations \(a\mapsto\ell a,\ell^{-1}a\)
+occur with multiplicities \(\ell,1\), respectively, by the
+usual upper triangular representatives for \(T_\ell\).
+Thus the eigenvalues have the form \(\xi+\ell/\xi\) with
+\(\xi^{70}=1\), giving \(D_{70}=1+\ell^{70}\).
+
+Set \(A=T_{13}\), \(v=R_7(T_7)(1+F)w\) with
+\(w_i=i^2+1\) for \(0\le i<427\). The script
+\path{codex71_rank/ambient.py} verifies that
+\(K=(v,Av,\ldots,A^{180}v)\) has rank \(181\) modulo \(q\),
+that \(FK=K\), and that \(P(A)v=0\) for a monic integral
+polynomial \(P\) of degree \(181\). It checks
+\(\gcd(P,R_{13})=1\) over \(\mathbf Q\). Thus the block has
+zero boundary and no old component, and dimension gives
+the whole Fricke-positive new part. The irreducible factors
+of \(P\) over \(\mathbf Q\) have degrees
+\(4,6,6,10,15,20,60,60\), and \(P\) is squarefree modulo \(q\).
+
+For all primes \(\ell<71\) and \(\ell=283,569,853\) we check
+commutation with \(A,F\) and solve \(Kc_\ell=T_\ell v\),
+verifying all \(427\) equations over \(\mathbf Q\).
+Consequently \(T_\ell=W_\ell(A)\) on the block, where
+\(W_\ell=\sum_i c_{\ell,i}X^i\). For compact storage we use
+\[
+ \mathcal B_\ell=P'W_\ell\bmod P,\qquad
+ a_\ell(x)=\mathcal B_\ell(x)/P'(x)\quad(P(x)=0).
+\]
+Each \(\mathcal B_\ell\) is checked integral, and \(P'\) is a unit
+modulo \((q,P)\). The script \path{bridge.py} checks these
+operators modulo \(q\) on the Cartan curve for
+\(\ell=2,3,5,7,11,13,569\), using commutation and a cyclic
+vector. Hecke recursion also gives agreement in all
+\(177\cdot181\) common coordinates of the height calculation.
+
+By interpolation \(\operatorname{tr} T_\ell=[X^{180}]\mathcal B_\ell\).
+By Eichler--Shimura,
+\[
+ \#J(\mathbf F_q)=
+ \frac{\operatorname{Res}(P,(q+1)P'-\mathcal B_q)}
+      {\operatorname{Res}(P,P')}.
+\]
+We find \(\operatorname{tr} T_q=-301\), giving
+\(\#X_{\rm ns}^{+}(71)(\mathbf F_q)=871\), and
+\(\det T_q\equiv556,\ \det(I-T_q)\equiv358\pmod q\).
+The Frobenius polynomial reduces to
+\(X^{181}\det(XI-T_q)\), so \(J\) is ordinary at \(q\) and
+\(q\nmid\#J(\mathbf F_q)\).
+
+
+We also count points independently in \path{bridge.py}.
+At a nonexceptional invariant let \(t\) be the trace obtained
+by a quadratic character sum and \(d\) the Legendre symbol of
+\(t^2-4\ell\) modulo \(p\). For \(\ell=283,569,853\) scalar
+Frobenius on \(E[p]\) is impossible. Its determinant would
+have to be a square, ruling out \(\ell\equiv-1\), and when
+\(\ell\equiv1\) the curve or its quadratic twist would have
+at least \(p^2\) rational points. Thus the number of fixed
+structures is
+\[
+ {\bf 1}_{d=-1}+{\bf 1}_{p\mid t}(p-d)/2.
+\]
+The first term counts commuting structures. Anticommutation
+requires \(t=0\bmod p\), and in a companion basis the equation
+for a structure is \(a^2+\ell b^2=7\) modulo simultaneous sign,
+giving the second term. At \(0,1728\) we average over sextic
+and quartic twists, respectively. Indeed each Frobenius-stable
+orbit under the geometric automorphism group contributes one
+to the average of the twisted fixed-point counts, and all
+other orbits contribute zero. All \(35\) cusps are rational
+since \(\ell\equiv\pm1\bmod p\). The respective counts
+(generic, \(0\), \(1728\), cusps) are
+\((286,1,35,35)\), \((798,37,1,35)\), and \((578,1,1,35)\),
+giving \(357,871,615\) as predicted by the three traces.
+
+The newforms have functional equation of sign \(-1\).
+Splitting the Mellin integral at \(1/71\) gives, for
+\(c=2\pi/71\),
+\[
+ L'(f,1)=2\sum_{n\ge1}a_n(f)\Gamma(0,cn)/n.
+\]
+Using \(|a_n|\le2n\) and \(\Gamma(0,x)\le e^{-x}/x\),
+the tail from \(n=71\) has absolute value at most
+\(4e^{-71c}/(71c(1-e^{-c}))<0.014037209\).
+The script \path{rank71.py} isolates all \(181\) real roots
+and uses Hecke recursion through \(n=70\). At both \(768\)
+and \(1024\) bits Arb gives \(L'(f,1)>0.459177859\) after
+subtracting the tail in every case. Thus the analytic rank
+is \(181\), and \cite[Proposition 7.1]{DograLeFourn} applied
+to each modular factor gives
+\(\operatorname{rank}J(\mathbf Q)=181\).

@@ -1,5 +1,7 @@
 # Level 79 research data and checks
 
+**Historical snapshot.** For the subsequent seven-disc proof draft, see the [current manuscript](../replay/79/output/serre79_unconditional_review/README.md), [source guide](../replay/79/README.md) and [replay instructions](../REPRODUCING.md#levels-73-and-79). The statement about missing uniqueness below concerns this earlier directory only.
+
 This is a working snapshot of AI-assisted calculations on \(X_{\rm ns}^+(79)\) dated 22 December 2026. Codex produced the two good-prime tables, the relative local test, the small correspondence checks and the outer-packet experiments. Selected inputs and numerical routines come from the project's Kimi workstream. The package contains no human or formal verification of the underlying geometric arguments.
 
 **The finite sieve leaves seven pairs of marked reductions. Uniqueness of a rational point inside each of the seven discs remains unproved in this package.** The calculations do not classify \(X_{\rm ns}^+(79)(\mathbf Q)\) or resolve strong Serre uniformity.

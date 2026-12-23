@@ -1,0 +1,50 @@
+p=79;q=317;lim=300;
+z0=ffgen(Mod(1,p)*('t^2-3),'s);
+ss=select(j->ellissupersingular(j),vector(p^2,k,(k-1)%p+((k-1)\p)*z0));
+w=vector(#ss,i,if(ss[i]==0,3,if(ss[i]==1728%p,2,1)));
+print("SS=",ss);print("E=",w);
+checkok(ok)=if(!ok,error("check failed"));
+checkok(#ss==7 && vecsum(vector(7,i,1/w[i]))==78/12);
+vcm(d)={
+  my(H=Mod(1,p)*polclass(d),v=vector(#ss,i,valuation(subst(H,'x,'x+ss[i]),'x)));
+  checkok(vecsum(v)==poldegree(H));
+  v~;
+};
+ds=[-4,-11,-16,-67];
+for(i=1,#ds,print("CM=",[ds[i],Vec(vcm(ds[i]))]));
+pms=concat(select(n->n!=p,primes([2,lim])),[q]);
+brandt_direct(l)={
+  my(T=Mod(1,p)*polmodular(l),B=matrix(7,7));
+  for(i=1,7,
+    my(F=subst(T,'x,ss[i]));
+    for(j=1,7,B[j,i]=valuation(subst(F,'y,'y+ss[j]),'y));
+    checkok(vecsum(B[,i])==l+1)
+  );
+  checkok(B~*matdiagonal(w)==matdiagonal(w)*B); B;
+};
+brandJL()={
+  my(Z=msinit(p,2,1),U=msnew(Z),A=mshecke(Z,2,U),W=matdiagonal(w));
+  my(G=matconcat([A,matrix(6,1);matrix(1,6),Mat(3)]),B=brandt_direct(2));
+  checkok(charpoly(G)==charpoly(B));
+  my(T=matrix(7,7,i,j,trace(G^(i+j-2)))^(-1),Bvals=vector(q));
+  for(i=1,#pms,
+    my(l=pms[i],X=matconcat([mshecke(Z,l,U),matrix(6,1);matrix(1,6),Mat(l+1)]));
+    my(vv=T*vector(7,k,trace(X*G^(k-1)))~);
+    checkok(sum(k=1,7,vv[k]*G^(k-1))==X);
+    Bvals[l]=sum(k=1,7,vv[k]*B^(k-1));
+    checkok(Bvals[l]~*W==W*Bvals[l]);
+    checkok(vector(7,j,vecsum(Bvals[l][,j]))==vector(7,j,l+1));
+    if(l<=53,checkok(Bvals[l]==brandt_direct(l)));
+    print("BRANDT=",[l,vector(7,j,Vec(Bvals[l][j,]))]);
+  );
+  Bvals
+};
+M=brandJL();M[1]=matid(7);
+tm(n)={
+ if(n==1,return(M[1]));
+ my(r=factor(n)[1,1],k=n/r);
+ M[r]*tm(k)-if(k%r,0,r*tm(k/r))
+};
+for(n=2,53,if(!issquare(n),my(T=sumdiv(n,k,if(issquare(k),moebius(sqrtint(k))*tm(n/k),0)));print("DIAG=",[n,vector(7,i,T[i,i])])));
+print("DONE");
+quit;

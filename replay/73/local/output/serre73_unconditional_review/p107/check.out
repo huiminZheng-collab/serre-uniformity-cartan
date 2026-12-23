@@ -1,0 +1,7 @@
+short True indices 455 Hecke 433 Brandt 10 joint 443 intersection 0
+columns [0, 1, 2, 3, 4, 5, 6, 7, 66, 67] last n 468 determinant 110 holdout [469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480]
+first six [482, 118, 638, 635, 539, 313] nonzero removed contributions 455
+short False indices 450 Hecke 433 Brandt 10 joint 443 intersection 0
+columns [0, 1, 2, 3, 4, 5, 6, 7, 66, 67] last n 621 determinant 459 holdout [623, 624, 627, 629, 630, 632, 636]
+first six [482, 118, 638, 635, 539, 313] nonzero removed contributions 449
+PASS both controls, both row sets, 865 moments and 433x433 matrix agree

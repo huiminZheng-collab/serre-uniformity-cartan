@@ -1,0 +1,6 @@
+pair 19 11 #rows 549 log rank 431 Hecke rank 431 Brandt cols [0, 1, 2, 3, 4, 5, 6, 7, 66, 67]
+pair 19 267 #rows 283 log rank 431 Hecke rank 283 Brandt cols [0, 1, 2, 3, 4, 5, 6, 7, 66, 67]
+rows 832 Hecke 433 Brandt 20 joint 453 unused 379
+det 358 supplementary pivot labels [(267, 2), (267, 3), (267, 5), (267, 6), (267, 7), (267, 8), (267, 10), (267, 11), (267, 12), (267, 13), (267, 14), (267, 15)]
+det K 273 rank beta 433 det beta 81
+PASS beta from projected signed tables matches prior 433x433 entries

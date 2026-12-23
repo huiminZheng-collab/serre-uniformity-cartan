@@ -1,0 +1,11 @@
+-43 [(1, 1, 11)] degree 1
+ j,t,lift 61 -22 23794
+-31 [(1, 1, 8), (2, -1, 4), (2, 1, 4)] degree 3
+ j,t,lift 224 -26 28645
+ j,t,lift 225 -26 43296
+ j,t,lift 249 -26 13141
+-83 [(1, 1, 21), (3, -1, 7), (3, 1, 7)] degree 3
+ j,t,lift 103 -33 69251
+ j,t,lift 122 33 11549
+ j,t,lift 182 33 20692
+CLASS POLYNOMIALS CHECKED at 192 and 384 bits

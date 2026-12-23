@@ -1,0 +1,11 @@
+two-odd-branches n a b x M 12 43 83 296 106580 ideals(r,chi_sum,e) [(2, -2, [1, 1]), (5, -2, [0, 1]), (73, -2, [0, 2])] odd [(2, 1), (2, 1), (5, 1)] excluded 
+b-smaller-than-rational n a b x M 21 43 31 111 143883 ideals(r,chi_sum,e) [(3, -2, [1, 2]), (73, -2, [0, 2])] odd [(3, 1)] R 1
+nonsquarefree-2-part n a b x M 24 43 83 592 426320 ideals(r,chi_sum,e) [(2, -2, [2, 2]), (5, -2, [0, 1]), (73, -2, [0, 2])] odd [(5, 1)] R 1
+ramified n a b x M 28 31 83 498 442307 ideals(r,chi_sum,e) [(73, -2, [0, 2]), (83, -1, [1])] odd [(83, 1)] R 1
+v2 n a b x M 29 43 83 1061 468952 ideals(r,chi_sum,e) [(2, -2, [0, 3]), (11, 2, [0, 1]), (73, -2, [0, 2])] odd [(2, 3)] R 2
+b3 n a b x M 61 43 31 1845 389017 ideals(r,chi_sum,e) [(73, -2, [0, 3])] odd [(73, 3)] R 1
+split-positive-weight n a b x M 66 43 83 1628 3224045 ideals(r,chi_sum,e) [(5, -2, [0, 1]), (11, 2, [1, 1]), (73, -2, [0, 2])] odd [(5, 1)] R 4
+b5 n a b x M 1716980 43 83 44698818 2130875048227619 ideals(r,chi_sum,e) [(73, -2, [0, 5]), (1027883, 2, [0, 1])] odd [(73, 5)] R 2
+first p-contacts 43 31 (m,x,M,b,R) [(2, 52, 657, 1, 1)]
+first p-contacts 43 83 (m,x,M,b,R) [(2, 48, 2993, 1, 2)]
+first p-contacts 31 83 (m,x,M,b,R) [(2, 46, 2044, 1, 4), (2, 100, 73, 1, 1)]

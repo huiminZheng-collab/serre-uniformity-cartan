@@ -1,0 +1,38 @@
+Gamma 9 2 constant-first [30, 54, 19, 25]
+Gamma 9 4 constant-first [8, 43, 57, 31, 42, 17]
+Gamma 9 6 constant-first [50, 71, 12, 32, 27, 59, 42, 31]
+Gamma 9 8 constant-first [44, 57, 17, 70, 66, 9, 46, 27, 63, 28]
+Gamma 9 10 constant-first [28, 62, 71, 18, 58, 47, 57, 8, 10, 0, 69, 53]
+Gamma 9 12 constant-first [4, 60, 0, 24, 30, 66, 28, 57, 21, 34, 10, 57, 54, 17]
+Gamma 56 2 constant-first [15, 9, 50, 3]
+Gamma 56 4 constant-first [9, 5, 9, 10, 20, 25]
+Gamma 56 6 constant-first [18, 59, 19, 20, 72, 69, 57, 14]
+Gamma 56 8 constant-first [12, 5, 61, 36, 44, 40, 27, 33, 32, 19]
+Gamma 56 10 constant-first [9, 1, 29, 22, 53, 4, 2, 42, 2, 27, 37, 1]
+Gamma 56 12 constant-first [53, 49, 68, 49, 10, 12, 27, 66, 23, 63, 59, 59, 1, 70]
+distinct pairs of j and orbit of four readings 436
+-7 primitive reduced [(1, 1, 2)] j -3375 error numerators -2017060971344961207837046600 2017060971344961186280786288 / 10^90
+-11 primitive reduced [(1, 1, 3)] j -32768 error numerators -18564945618160241515758832953 18564945618160241160327878619 / 10^90
+-28 primitive reduced [(1, 0, 7)] j 16581375 error numerators -9326890025135100031063719373796 9326890025135101119334368856298 / 10^90
+-43 primitive reduced [(1, 1, 11)] j -884736000 error numerators -497664219934577757771915908961977 497664219934577749728779152636362 / 10^90
+-163 primitive reduced [(1, 1, 41)] j -262537412640768000 error numerators -147677319814023759164666438751777700749699 147677319814023756414392918025778330878726 / 10^90
+reference 195 {2: 29, 4: 49, 6: 26, 8: 31, 10: 29, 12: 14, 14: 16, 16: 34, 18: 22, 20: 26, 22: 12, 24: 71, 26: 10, 28: 51, 30: 61, 32: 6, 34: 8} {2: 53, 4: 19, 6: 35, 8: 34, 10: 25, 12: 59}
+(2,) 34084
+(2, 4) 630
+(2, 4, 6) 14
+negative control 2,4,6 [(25, '127', 56, 33, 10), (91, '88', 9, 46, 7), (125, '212', 9, 39, 7), (170, '212', 56, 52, 20), (193, '141', 56, 26, 1), (195, '61', 56, 7, 1), (204, '243', 9, 70, 7), (233, '48', 9, 23, 34), (234, '212', 56, 12, 2), (243, '48', 9, 62, 7), (288, '0', 56, 56, 14), (351, '48', 9, 46, 24), (428, '243', 9, 52, 16), (437, '149', 56, 20, 1)]
+(2, 4, 6, 10) 5
+CM -7 row 193 141 56 26 1
+CM -11 row 243 48 9 62 7
+CM -28 row 125 212 9 39 7
+CM -43 row 195 61 56 7 1
+CM -163 row 91 88 9 46 7
+negative control, unrelated scalings through 2 row-branch pairs 33664
+negative control, unrelated scalings through 4 row-branch pairs 8574
+negative control, unrelated scalings through 6 row-branch pairs 1531
+negative control, unrelated scalings through 10 row-branch pairs 689
+PASS independent
+all 8024 entries and labels equal to pinned table
+B(9), B(56), ratio 71 42 66
+reference B^k Gamma {2: 52, 4: 35, 6: 36, 8: 63, 10: 32, 12: 39}
+all 876 entries B^k Gamma match pinned data. Raw Gamma mismatch count 864

@@ -1,0 +1,31 @@
+bits 768 terms 72 tail [0.0144153916476312 +/- 4.83e-17]
+degree 1 minimum lower bound > 3.73130856
+degree 2 minimum lower bound > 3.231119073
+degree 2 minimum lower bound > 2.047257988
+degree 4 minimum lower bound > 0.851375904
+degree 4 minimum lower bound > 1.082652541
+degree 4 minimum lower bound > 1.504658504
+degree 8 minimum lower bound > 1.667083359
+degree 15 minimum lower bound > 0.767588262
+degree 15 minimum lower bound > 0.985665853
+degree 30 minimum lower bound > 0.927217175
+degree 108 minimum lower bound > 0.326573832
+traces [193, -16, -21, 160, -33, -28, -30, -45, 130, -29, -69, -45, -27, -67, -66, 98, -64, -33, -60, -79, -62, -24, -97, -79, 106, -93, -78, -39, -101, -38, -98, -86, -52, -46, -127, 36, -16, -77, -112, -71, -120, -26, -53, -154, -75, -57, -170, -60, 49, -80, -112, -57, -91, -89, -100, -165, -25, 29, -183, -70, -67, -113, -128, 3, -96, -64, -50, -184, -106, 5, -207, -120]
+minimum [0.32657383268775714643 +/- 3.41e-21]
+193/193 verified
+bits 1024 terms 72 tail [0.0144153916476312 +/- 4.83e-17]
+degree 1 minimum lower bound > 3.73130856
+degree 2 minimum lower bound > 3.231119073
+degree 2 minimum lower bound > 2.047257988
+degree 4 minimum lower bound > 0.851375904
+degree 4 minimum lower bound > 1.082652541
+degree 4 minimum lower bound > 1.504658504
+degree 8 minimum lower bound > 1.667083359
+degree 15 minimum lower bound > 0.767588262
+degree 15 minimum lower bound > 0.985665853
+degree 30 minimum lower bound > 0.927217175
+degree 108 minimum lower bound > 0.326573832
+traces [193, -16, -21, 160, -33, -28, -30, -45, 130, -29, -69, -45, -27, -67, -66, 98, -64, -33, -60, -79, -62, -24, -97, -79, 106, -93, -78, -39, -101, -38, -98, -86, -52, -46, -127, 36, -16, -77, -112, -71, -120, -26, -53, -154, -75, -57, -170, -60, 49, -80, -112, -57, -91, -89, -100, -165, -25, 29, -183, -70, -67, -113, -128, 3, -96, -64, -50, -184, -106, 5, -207, -120]
+minimum [0.32657383268775714643 +/- 3.41e-21]
+193/193 verified
+END

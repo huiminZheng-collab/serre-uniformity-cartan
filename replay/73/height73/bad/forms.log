@@ -1,0 +1,11 @@
+Tate ranks 228 648 1068
+424 base kernel, 196 simple base points, 4 x 196 residue tests
+single point checks 5 x 229
+Cartier 6 rows each rank 192, 7 rows each rank 193, all 252 checked
+211 Hecke coordinates checked from cusps, including composite indices
+-7 rho 151 nu [57, 272, 242]
+-11 rho 59 nu [224, 218, 161]
+-28 rho 41 nu [201, 63, 143]
+-43 rho 235 nu [256, 59, 35]
+-163 rho 192 nu [54, 106, 114]
+PASS 15 x 1224 coefficient checks
